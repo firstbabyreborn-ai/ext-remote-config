@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1.0",
-  "updated_at": "2026-11-24T08:17:12.262110+00:00",
+  "updated_at": "2026-11-25T02:07:05.950101+00:00",
   "total_extensions": 216,
   "live_firefox_count": 15,
   "live_edge_count": 1,
@@ -3473,8 +3473,8 @@
     "schedule_days": 180,
     "publisher": "firstbabyreborn-ai",
     "registry_url": "https://open-vsx.org/publisher/firstbabyreborn-ai",
-    "published_count": 72,
-    "current_autopilot_day": 13,
+    "published_count": 78,
+    "current_autopilot_day": 14,
     "extensions": [
       {
         "id": "0001",
@@ -5344,9 +5344,9 @@
         "slug": "tw-glass-blur-hero",
         "displayName": "Blur Hero - Tailwind Frosted Glassmorphism Studios",
         "niche": "Modern Frontend, Tailwind & CSS Systems",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/tw-glass-blur-hero",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0209",
@@ -6244,9 +6244,9 @@
         "slug": "dockerfile-dotnet-core",
         "displayName": "Dotnet Core - Multi-Stage Rootless Dockerfile Generators",
         "niche": "DevOps, Containers, Kubernetes & CI/CD",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/dockerfile-dotnet-core",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0309",
@@ -7144,9 +7144,9 @@
         "slug": "secret-shield-slack-webhook-scan",
         "displayName": "Slack Webhook Scan - .env & Hardcoded Secret Leak Shields",
         "niche": "Security, Secret Scanning & Auth Engineering",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/secret-shield-slack-webhook-scan",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0409",
@@ -8044,9 +8044,9 @@
         "slug": "postgres-cte-upsert-on-conflict",
         "displayName": "Upsert On Conflict - PostgreSQL CTEs & Window Functions",
         "niche": "Backend, Database & SQL Optimization",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/postgres-cte-upsert-on-conflict",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0509",
@@ -8944,9 +8944,9 @@
         "slug": "curl-convert-curl-to-java-okhttp",
         "displayName": "Curl To Java Okhttp - cURL to Fetch, Axios, Python & Go Converters",
         "niche": "REST, GraphQL, gRPC & API Client Engineering",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/curl-convert-curl-to-java-okhttp",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0609",
@@ -9844,9 +9844,9 @@
         "slug": "json-to-ts-record-map-types",
         "displayName": "Record Map Types - JSON to Strict TypeScript Interfaces",
         "niche": "Data Serialization, Schema Validation & Types",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/json-to-ts-record-map-types",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0709",
@@ -12477,7 +12477,7 @@
         "status": "SCHEDULED"
       }
     ],
-    "updated_at": "2026-11-24T08:18:46.011630+00:00"
+    "updated_at": "2026-11-25T02:09:38.476102+00:00"
   },
   "reborn_edge_apis_1000": {
     "total_apis": 1000,
