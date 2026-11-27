@@ -3,13 +3,16 @@
 **1 Master Key unlocks every extension below forever — Zero Subscriptions.**
 
 <!-- LIVE_RELEASES_START -->
-### Live Multi-Store Releases (12 Firefox / 1 Microsoft Edge)
+### Live Multi-Store Releases (15 Firefox / 1 Microsoft Edge)
 
 | ID | Extension | Category | Firefox Store | Microsoft Edge |
 | :--- | :--- | :--- | :--- | :--- |
 | `001` | **WebP to PNG Converter Pro** | `Photos` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/webp-to-png-converter/) | Awaiting Shell |
+| `002` | **PNG to JPG Ultra Compressor** | `Photos` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/png-to-jpg-compressor/) | Awaiting Shell |
 | `021` | **Video Speed Controller Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/video-speed-controller-pro-021/) | Awaiting Shell |
+| `022` | **600% Volume Booster Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/volume-booster-600-022/) | Awaiting Shell |
 | `041` | **HTML Table to CSV & Excel Exporter** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/html-table-to-csv-exporter/) | Awaiting Shell |
+| `042` | **Email & Lead Harvester Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/email-lead-harvester-pro/) | Awaiting Shell |
 | `061` | **Gold XAU/USD Lot & Risk Calc** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/gold-xauusd-lot-calculator/) | Awaiting Shell |
 | `101` | **AI Sidebar Copilot Pro - Instant Summary** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/ai-sidebar-copilot-pro/) | Awaiting Shell |
 | `121` | **Instant AutoPager Data Harvester Pro** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/instant-autopager-scraper/) | Awaiting Shell |

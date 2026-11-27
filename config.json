@@ -1,14 +1,22 @@
 {
-  "version": "5.0.0-ecosystem",
+  "version": "6.2.0-fomo300",
   "daily_free_limit": 5,
   "partner_unlock_days": 3,
-  "lifetime_price": "$7.44",
-  "lifetime_original_price": "$24",
-  "lifetime_discount_note": "69% OFF ($24 -> $7.44)",
+  "lifetime_price": "$9/mo",
+  "single_price": "$3/mo",
+  "lifetime_original_price": "$900/mo",
+  "lifetime_discount_note": "ALL-ACCESS 300 PRO PASS • $9/MO ALL 300 vs $3/MO SINGLE",
   "lifetime_platform": "Dodo Payments",
-  "lifetime_checkout_url": "https://checkout.dodopayments.com/buy/pdt_0NrebLD1tWfogHGqobMpi?quantity=1",
-  "catalog_url": "https://github.com/firstbabyreborn-ai/ext-remote-config#pro-suite-catalog",
-  "support_url": "https://github.com/firstbabyreborn-ai/ext-remote-config",
+  "lifetime_checkout_url": "https://checkout.dodopayments.com/buy/pdt_0Nsq0SW1wacaPqM66RqGA?quantity=1&redirect_url=https%3A%2F%2Fprosuite-300.pages.dev%2F%3Fpaid%3D1%23activate",
+  "single_checkout_url": "https://checkout.dodopayments.com/buy/pdt_0Nsq0CQ7Al24cTgLKwWAO?quantity=1&redirect_url=https%3A%2F%2Fprosuite-300.pages.dev%2F%3Fpaid%3D1%23activate",
+  "annual_price": "$49/yr",
+  "annual_checkout_url": "https://checkout.dodopayments.com/buy/pdt_0Nsq0ga7krUhk4u4kKKej?quantity=1&redirect_url=https%3A%2F%2Fprosuite-300.pages.dev%2F%3Fpaid%3D1%23activate",
+  "license_verify_url": "https://prosuite-license-edge.firstbabyreborn.workers.dev/v1/license/verify",
+  "max_devices_per_key": 3,
+  "catalog_url": "https://prosuite-300.pages.dev/",
+  "support_url": "https://prosuite-300.pages.dev/",
+  "revoked_user_hashes": [],
+  "revoked_key_sha256": [],
   "xm_broker_offer": {
     "badge": "XM $30 BONUS",
     "text": "\ud83c\udf81 Trader Perk: Claim $30 Free No-Deposit Trading Bonus on XM Broker ->",
@@ -17,10 +25,10 @@
     "url": "https://clicks.pipaffiliates.com/c?c=1343616&l=en&p=1"
   },
   "ecosystem_offer": {
-    "badge": "210+ TOOLS",
-    "text": "\ud83c\udf81 1 Master Key Unlocks All 210+ Pro Extensions ($7.44 Once)",
-    "cta": "View 210+ Tools",
-    "url": "https://github.com/firstbabyreborn-ai/ext-remote-config#pro-suite-catalog"
+    "badge": "SAVE 99%",
+    "text": "\ud83d\udd25 1 Tool = $3/mo \u2022 Unlock ALL 300 Pro Extensions = $9/mo!",
+    "cta": "All 300 ($9/mo)",
+    "url": "https://prosuite-300.pages.dev/"
   },
   "valid_key_sha256": [
     "7db361d6fe07da56fe40e825e67a4f2b4e7be487f95feaf67014568536a2f8ef",
