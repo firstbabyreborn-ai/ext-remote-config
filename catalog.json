@@ -13826,10 +13826,10 @@
   "reborn_edge_apis_1000": {
     "total_apis": 1000,
     "schedule_days": 200,
-    "published_count": 80,
-    "current_autopilot_day": 17,
+    "published_count": 85,
+    "current_autopilot_day": 18,
     "base_domain": "cccarlogen.workers.dev",
-    "updated_at": "2026-11-28T15:10:48.932999+00:00",
+    "updated_at": "2026-11-29T01:49:01.364227+00:00",
     "apis": [
       {
         "id": "0001",
@@ -14556,45 +14556,45 @@
         "slug": "og-social-parser-31",
         "title": "Social OpenGraph & Schema Parser #31",
         "category": "Live Web, Scraping & SEO Intelligence",
-        "is_published": false,
+        "is_published": true,
         "endpoint_url": "https://reborn-edge-02.cccarlogen.workers.dev/v1/og-social-parser-31",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0082",
         "slug": "og-social-parser-32",
         "title": "Social OpenGraph & Schema Parser #32",
         "category": "Live Web, Scraping & SEO Intelligence",
-        "is_published": false,
+        "is_published": true,
         "endpoint_url": "https://reborn-edge-02.cccarlogen.workers.dev/v1/og-social-parser-32",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0083",
         "slug": "og-social-parser-33",
         "title": "Social OpenGraph & Schema Parser #33",
         "category": "Live Web, Scraping & SEO Intelligence",
-        "is_published": false,
+        "is_published": true,
         "endpoint_url": "https://reborn-edge-02.cccarlogen.workers.dev/v1/og-social-parser-33",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0084",
         "slug": "og-social-parser-34",
         "title": "Social OpenGraph & Schema Parser #34",
         "category": "Live Web, Scraping & SEO Intelligence",
-        "is_published": false,
+        "is_published": true,
         "endpoint_url": "https://reborn-edge-02.cccarlogen.workers.dev/v1/og-social-parser-34",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0085",
         "slug": "og-social-parser-35",
         "title": "Social OpenGraph & Schema Parser #35",
         "category": "Live Web, Scraping & SEO Intelligence",
-        "is_published": false,
+        "is_published": true,
         "endpoint_url": "https://reborn-edge-02.cccarlogen.workers.dev/v1/og-social-parser-35",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0086",
