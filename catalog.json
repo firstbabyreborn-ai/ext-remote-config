@@ -4817,8 +4817,8 @@
     "schedule_days": 180,
     "publisher": "firstbabyreborn-ai",
     "registry_url": "https://open-vsx.org/publisher/firstbabyreborn-ai",
-    "published_count": 96,
-    "current_autopilot_day": 17,
+    "published_count": 102,
+    "current_autopilot_day": 18,
     "extensions": [
       {
         "id": "0001",
@@ -4915,9 +4915,9 @@
         "slug": "token-counter-gpt4o",
         "displayName": "Gpt4O - AI Prompt Compressors & Tokenizers",
         "niche": "AI, LLM & Cursor Workspace Engineering",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/token-counter-gpt4o",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0012",
@@ -5815,9 +5815,9 @@
         "slug": "pine-volatility-bollinger-squeeze",
         "displayName": "Bollinger Squeeze - Pine Script v5 Volatility & Bands",
         "niche": "Quant, Pine Script v5 & Algorithmic Trading",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/pine-volatility-bollinger-squeeze",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0112",
@@ -10306,9 +10306,9 @@
         "slug": "curl-convert-curl-to-swift-urlsession",
         "displayName": "Curl To Swift Urlsession - cURL to Fetch, Axios, Python & Go Converters",
         "niche": "REST, GraphQL, gRPC & API Client Engineering",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/curl-convert-curl-to-swift-urlsession",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0611",
@@ -11206,9 +11206,9 @@
         "slug": "json-to-ts-json-to-dts-file",
         "displayName": "Json To Dts File - JSON to Strict TypeScript Interfaces",
         "niche": "Data Serialization, Schema Validation & Types",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/json-to-ts-json-to-dts-file",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0711",
@@ -12106,9 +12106,9 @@
         "slug": "git-rebase-reflog-recover-commit",
         "displayName": "Reflog Recover Commit - Git Interactive Rebase & Squashing Command Helpers",
         "niche": "Advanced Git, Branching & Code Review Workflows",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/git-rebase-reflog-recover-commit",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0811",
@@ -13006,9 +13006,9 @@
         "slug": "vitest-jest-test-coverage-threshold",
         "displayName": "Test Coverage Threshold - Vitest & Jest Unit Test Scaffolding & Mocks",
         "niche": "Testing, Benchmarking, Performance & DevTools",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/vitest-jest-test-coverage-threshold",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0911",
@@ -13821,7 +13821,7 @@
         "status": "SCHEDULED"
       }
     ],
-    "updated_at": "2026-11-28T15:10:31.358541+00:00"
+    "updated_at": "2026-11-29T03:42:55.999521+00:00"
   },
   "reborn_edge_apis_1000": {
     "total_apis": 1000,
