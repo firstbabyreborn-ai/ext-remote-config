@@ -4817,8 +4817,8 @@
     "schedule_days": 180,
     "publisher": "firstbabyreborn-ai",
     "registry_url": "https://open-vsx.org/publisher/firstbabyreborn-ai",
-    "published_count": 102,
-    "current_autopilot_day": 18,
+    "published_count": 108,
+    "current_autopilot_day": 19,
     "extensions": [
       {
         "id": "0001",
@@ -6715,9 +6715,9 @@
         "slug": "shadcn-scaffold-button-variants",
         "displayName": "Button Variants - shadcn/ui & Radix Component Scaffolders",
         "niche": "Modern Frontend, Tailwind & CSS Systems",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/shadcn-scaffold-button-variants",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0212",
@@ -7615,9 +7615,9 @@
         "slug": "docker-compose-postgres-redis",
         "displayName": "Postgres Redis - Production Docker Compose Multi-Service Stacks",
         "niche": "DevOps, Containers, Kubernetes & CI/CD",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/docker-compose-postgres-redis",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0312",
@@ -8515,9 +8515,9 @@
         "slug": "jwt-verify-hs256-decode",
         "displayName": "Hs256 Decode - JWT Token Decoders & Signature Verifiers",
         "niche": "Security, Secret Scanning & Auth Engineering",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/jwt-verify-hs256-decode",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0412",
@@ -9415,9 +9415,9 @@
         "slug": "mysql-opt-composite-index",
         "displayName": "Composite Index - MySQL / MariaDB Schema Migration & Indices",
         "niche": "Backend, Database & SQL Optimization",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/mysql-opt-composite-index",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0512",
@@ -10315,9 +10315,9 @@
         "slug": "openapi-spec-petstore-crud-spec",
         "displayName": "Petstore Crud Spec - OpenAPI 3.0 / Swagger Spec Generators",
         "niche": "REST, GraphQL, gRPC & API Client Engineering",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/openapi-spec-petstore-crud-spec",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0612",
@@ -11215,9 +11215,9 @@
         "slug": "json-to-pydantic-pydantic-field-desc",
         "displayName": "Pydantic Field Desc - JSON to Python Pydantic v2 BaseModels",
         "niche": "Data Serialization, Schema Validation & Types",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/json-to-pydantic-pydantic-field-desc",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0712",
@@ -13821,7 +13821,7 @@
         "status": "SCHEDULED"
       }
     ],
-    "updated_at": "2026-11-29T16:03:31.583363+00:00"
+    "updated_at": "2026-11-30T02:48:20.103907+00:00"
   },
   "reborn_edge_apis_1000": {
     "total_apis": 1000,
