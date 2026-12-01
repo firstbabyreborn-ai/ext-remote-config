@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1.0",
-  "updated_at": "2026-12-01T14:30:20.105630+00:00",
+  "updated_at": "2026-12-01T15:30:25.070717+00:00",
   "total_extensions": 300,
   "live_firefox_count": 18,
   "live_edge_count": 1,
@@ -13821,7 +13821,7 @@
         "status": "SCHEDULED"
       }
     ],
-    "updated_at": "2026-12-01T14:32:30.942015+00:00"
+    "updated_at": "2026-12-01T15:32:19.465599+00:00"
   },
   "reborn_edge_apis_1000": {
     "total_apis": 1000,
