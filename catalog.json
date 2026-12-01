@@ -4817,8 +4817,8 @@
     "schedule_days": 180,
     "publisher": "firstbabyreborn-ai",
     "registry_url": "https://open-vsx.org/publisher/firstbabyreborn-ai",
-    "published_count": 108,
-    "current_autopilot_day": 19,
+    "published_count": 114,
+    "current_autopilot_day": 20,
     "extensions": [
       {
         "id": "0001",
@@ -4924,9 +4924,9 @@
         "slug": "token-counter-claude35",
         "displayName": "Claude35 - AI Prompt Compressors & Tokenizers",
         "niche": "AI, LLM & Cursor Workspace Engineering",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/token-counter-claude35",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0013",
@@ -5824,9 +5824,9 @@
         "slug": "pine-volatility-keltner-channel",
         "displayName": "Keltner Channel - Pine Script v5 Volatility & Bands",
         "niche": "Quant, Pine Script v5 & Algorithmic Trading",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/pine-volatility-keltner-channel",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0113",
@@ -6724,9 +6724,9 @@
         "slug": "shadcn-scaffold-dialog-modal",
         "displayName": "Dialog Modal - shadcn/ui & Radix Component Scaffolders",
         "niche": "Modern Frontend, Tailwind & CSS Systems",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/shadcn-scaffold-dialog-modal",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0213",
@@ -7624,9 +7624,9 @@
         "slug": "docker-compose-mysql-rabbitmq",
         "displayName": "Mysql Rabbitmq - Production Docker Compose Multi-Service Stacks",
         "niche": "DevOps, Containers, Kubernetes & CI/CD",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/docker-compose-mysql-rabbitmq",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0313",
@@ -12115,9 +12115,9 @@
         "slug": "conventional-git-feat-new-feature",
         "displayName": "Feat New Feature - Conventional Commits v1.0.0 & Gitmoji Generators",
         "niche": "Advanced Git, Branching & Code Review Workflows",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/conventional-git-feat-new-feature",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0812",
@@ -13015,9 +13015,9 @@
         "slug": "playwright-e2e-page-goto-wait",
         "displayName": "Page Goto Wait - Playwright & Cypress E2E Browser Test Case Forges",
         "niche": "Testing, Benchmarking, Performance & DevTools",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/playwright-e2e-page-goto-wait",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0912",
@@ -13821,7 +13821,7 @@
         "status": "SCHEDULED"
       }
     ],
-    "updated_at": "2026-11-30T12:42:46.365869+00:00"
+    "updated_at": "2026-12-01T01:17:48.007956+00:00"
   },
   "reborn_edge_apis_1000": {
     "total_apis": 1000,
