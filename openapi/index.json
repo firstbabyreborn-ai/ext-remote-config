@@ -1,7 +1,7 @@
 {
   "total_master_bundles": 20,
   "total_endpoints": 1000,
-  "updated_at": "2026-12-01T01:18:25.714062+00:00",
+  "updated_at": "2026-12-02T02:18:24.636230+00:00",
   "master_bundles": [
     {
       "worker_idx": 1,
@@ -372,14 +372,14 @@
       "spec_filename": "master_all_active.json",
       "spec_url": "https://firstbabyreborn-ai.github.io/ext-remote-config/openapi/master_all_active.json",
       "logo_url": "https://firstbabyreborn-ai.github.io/ext-remote-config/openapi/rebornedge_hub_logo.png",
-      "endpoints_count": 90,
+      "endpoints_count": 95,
       "pricing": {
         "BASIC": "$0 / mo",
         "PRO": "$7.99 / mo",
         "ULTRA": "$19.90 / mo",
         "MEGA": "$79.00 / mo"
       },
-      "updated_at": "2026-11-30T02:48:56.532782+00:00"
+      "updated_at": "2026-12-01T01:18:25.779916+00:00"
     },
     "iframe-embed-auditor-v2": {
       "id": "0016",
@@ -1180,6 +1180,56 @@
       "rapidapi_url": "https://rapidapi.com/firstbabyreborn-ai/api/og-social-parser-45",
       "spec_url": "https://firstbabyreborn-ai.github.io/ext-remote-config/openapi/api_0095.json",
       "updated_at": "2026-12-01T01:18:13.533448+00:00"
+    },
+    "og-social-parser-46": {
+      "id": "0096",
+      "title": "Social OpenGraph & Schema Parser #46",
+      "slug": "og-social-parser-46",
+      "category": "Live Web, Scraping & SEO Intelligence",
+      "endpoint_url": "https://reborn-edge-02.cccarlogen.workers.dev/v1/og-social-parser-46",
+      "rapidapi_url": "https://rapidapi.com/firstbabyreborn-ai/api/og-social-parser-46",
+      "spec_url": "https://firstbabyreborn-ai.github.io/ext-remote-config/openapi/api_0096.json",
+      "updated_at": "2026-12-02T02:18:03.714411+00:00"
+    },
+    "og-social-parser-47": {
+      "id": "0097",
+      "title": "Social OpenGraph & Schema Parser #47",
+      "slug": "og-social-parser-47",
+      "category": "Live Web, Scraping & SEO Intelligence",
+      "endpoint_url": "https://reborn-edge-02.cccarlogen.workers.dev/v1/og-social-parser-47",
+      "rapidapi_url": "https://rapidapi.com/firstbabyreborn-ai/api/og-social-parser-47",
+      "spec_url": "https://firstbabyreborn-ai.github.io/ext-remote-config/openapi/api_0097.json",
+      "updated_at": "2026-12-02T02:18:05.555309+00:00"
+    },
+    "og-social-parser-48": {
+      "id": "0098",
+      "title": "Social OpenGraph & Schema Parser #48",
+      "slug": "og-social-parser-48",
+      "category": "Live Web, Scraping & SEO Intelligence",
+      "endpoint_url": "https://reborn-edge-02.cccarlogen.workers.dev/v1/og-social-parser-48",
+      "rapidapi_url": "https://rapidapi.com/firstbabyreborn-ai/api/og-social-parser-48",
+      "spec_url": "https://firstbabyreborn-ai.github.io/ext-remote-config/openapi/api_0098.json",
+      "updated_at": "2026-12-02T02:18:06.437883+00:00"
+    },
+    "og-social-parser-49": {
+      "id": "0099",
+      "title": "Social OpenGraph & Schema Parser #49",
+      "slug": "og-social-parser-49",
+      "category": "Live Web, Scraping & SEO Intelligence",
+      "endpoint_url": "https://reborn-edge-02.cccarlogen.workers.dev/v1/og-social-parser-49",
+      "rapidapi_url": "https://rapidapi.com/firstbabyreborn-ai/api/og-social-parser-49",
+      "spec_url": "https://firstbabyreborn-ai.github.io/ext-remote-config/openapi/api_0099.json",
+      "updated_at": "2026-12-02T02:18:07.306197+00:00"
+    },
+    "og-social-parser-50": {
+      "id": "0100",
+      "title": "Social OpenGraph & Schema Parser #50",
+      "slug": "og-social-parser-50",
+      "category": "Live Web, Scraping & SEO Intelligence",
+      "endpoint_url": "https://reborn-edge-02.cccarlogen.workers.dev/v1/og-social-parser-50",
+      "rapidapi_url": "https://rapidapi.com/firstbabyreborn-ai/api/og-social-parser-50",
+      "spec_url": "https://firstbabyreborn-ai.github.io/ext-remote-config/openapi/api_0100.json",
+      "updated_at": "2026-12-02T02:18:09.092922+00:00"
     }
   },
   "url-to-markdown": {
@@ -1349,14 +1399,14 @@
     "spec_filename": "master_all_active.json",
     "spec_url": "https://firstbabyreborn-ai.github.io/ext-remote-config/openapi/master_all_active.json",
     "logo_url": "https://firstbabyreborn-ai.github.io/ext-remote-config/openapi/rebornedge_hub_logo.png",
-    "endpoints_count": 95,
+    "endpoints_count": 100,
     "pricing": {
       "BASIC": "$0 / mo",
       "PRO": "$7.99 / mo",
       "ULTRA": "$19.90 / mo",
       "MEGA": "$79.00 / mo"
     },
-    "updated_at": "2026-12-01T01:18:25.779916+00:00"
+    "updated_at": "2026-12-02T02:18:24.695144+00:00"
   },
   "iframe-embed-auditor-v2": {
     "id": "0016",
@@ -2157,5 +2207,55 @@
     "rapidapi_url": "https://rapidapi.com/firstbabyreborn-ai/api/og-social-parser-45",
     "spec_url": "https://firstbabyreborn-ai.github.io/ext-remote-config/openapi/api_0095.json",
     "updated_at": "2026-12-01T01:18:13.533448+00:00"
+  },
+  "og-social-parser-46": {
+    "id": "0096",
+    "title": "Social OpenGraph & Schema Parser #46",
+    "slug": "og-social-parser-46",
+    "category": "Live Web, Scraping & SEO Intelligence",
+    "endpoint_url": "https://reborn-edge-02.cccarlogen.workers.dev/v1/og-social-parser-46",
+    "rapidapi_url": "https://rapidapi.com/firstbabyreborn-ai/api/og-social-parser-46",
+    "spec_url": "https://firstbabyreborn-ai.github.io/ext-remote-config/openapi/api_0096.json",
+    "updated_at": "2026-12-02T02:18:03.714411+00:00"
+  },
+  "og-social-parser-47": {
+    "id": "0097",
+    "title": "Social OpenGraph & Schema Parser #47",
+    "slug": "og-social-parser-47",
+    "category": "Live Web, Scraping & SEO Intelligence",
+    "endpoint_url": "https://reborn-edge-02.cccarlogen.workers.dev/v1/og-social-parser-47",
+    "rapidapi_url": "https://rapidapi.com/firstbabyreborn-ai/api/og-social-parser-47",
+    "spec_url": "https://firstbabyreborn-ai.github.io/ext-remote-config/openapi/api_0097.json",
+    "updated_at": "2026-12-02T02:18:05.555309+00:00"
+  },
+  "og-social-parser-48": {
+    "id": "0098",
+    "title": "Social OpenGraph & Schema Parser #48",
+    "slug": "og-social-parser-48",
+    "category": "Live Web, Scraping & SEO Intelligence",
+    "endpoint_url": "https://reborn-edge-02.cccarlogen.workers.dev/v1/og-social-parser-48",
+    "rapidapi_url": "https://rapidapi.com/firstbabyreborn-ai/api/og-social-parser-48",
+    "spec_url": "https://firstbabyreborn-ai.github.io/ext-remote-config/openapi/api_0098.json",
+    "updated_at": "2026-12-02T02:18:06.437883+00:00"
+  },
+  "og-social-parser-49": {
+    "id": "0099",
+    "title": "Social OpenGraph & Schema Parser #49",
+    "slug": "og-social-parser-49",
+    "category": "Live Web, Scraping & SEO Intelligence",
+    "endpoint_url": "https://reborn-edge-02.cccarlogen.workers.dev/v1/og-social-parser-49",
+    "rapidapi_url": "https://rapidapi.com/firstbabyreborn-ai/api/og-social-parser-49",
+    "spec_url": "https://firstbabyreborn-ai.github.io/ext-remote-config/openapi/api_0099.json",
+    "updated_at": "2026-12-02T02:18:07.306197+00:00"
+  },
+  "og-social-parser-50": {
+    "id": "0100",
+    "title": "Social OpenGraph & Schema Parser #50",
+    "slug": "og-social-parser-50",
+    "category": "Live Web, Scraping & SEO Intelligence",
+    "endpoint_url": "https://reborn-edge-02.cccarlogen.workers.dev/v1/og-social-parser-50",
+    "rapidapi_url": "https://rapidapi.com/firstbabyreborn-ai/api/og-social-parser-50",
+    "spec_url": "https://firstbabyreborn-ai.github.io/ext-remote-config/openapi/api_0100.json",
+    "updated_at": "2026-12-02T02:18:09.092922+00:00"
   }
 }
