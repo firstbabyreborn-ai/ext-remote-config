@@ -3,7 +3,7 @@
 **1 Master Key unlocks every extension below forever — Zero Subscriptions.**
 
 <!-- LIVE_RELEASES_START -->
-### Live Multi-Store Releases (19 Firefox / 1 Microsoft Edge)
+### Live Multi-Store Releases (22 Firefox / 1 Microsoft Edge)
 
 | ID | Extension | Category | Firefox Store | Microsoft Edge |
 | :--- | :--- | :--- | :--- | :--- |
@@ -24,8 +24,11 @@
 | `202` | **HLS M3U8 Stream & TS Merger Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/hls-m3u8-stream-merger/) | Awaiting Shell |
 | `211` | **Ultra Dark Mode & Night Shift Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/ultra-dark-mode-night-pro/) | Awaiting Shell |
 | `212` | **Volume Booster 600% & Web Audio Equalizer Pro** | `Photos` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/volume-booster-eq-pro/) | Awaiting Shell |
+| `214` | **Pro JSON Formatter & API Tree Viewer** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/pro-json-formatter-tree/) | Awaiting Shell |
 | `216` | **Smart Page Summarizer Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/smart-page-summarizer-pro/) | Awaiting Shell |
 | `238` | **OneTab Memory Saver & Vault Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/onetab-ram-memory-saver/) | Awaiting Shell |
+| `259` | **GDPR Cookie Banner Auto-Zapper Pro** | `Privacy` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/gdpr-cookie-banner-zapper/) | Awaiting Shell |
+| `280` | **Full-Page Scroll Screenshot Pro** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/fullpage-png-screenshot-pro/) | Awaiting Shell |
 <!-- LIVE_RELEASES_END -->
 
 

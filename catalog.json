@@ -1,8 +1,8 @@
 {
   "schema_version": "2.1.0",
-  "updated_at": "2026-12-02T06:30:24.519642+00:00",
+  "updated_at": "2026-12-02T09:32:47.517390+00:00",
   "total_extensions": 300,
-  "live_firefox_count": 19,
+  "live_firefox_count": 22,
   "live_edge_count": 1,
   "catalog_hub_url": "https://github.com/firstbabyreborn-ai/ext-remote-config#pro-suite-catalog",
   "extensions": [
@@ -3425,10 +3425,10 @@
       "short_description": "Format raw JSON in the browser, validate API payloads, minify JSON & generate TypeScript interfaces instantly.",
       "gecko_id": "pro-json-formatter-tree@amritraj-prosuite.dev",
       "edge_product_id": "",
-      "firefox_url": "",
+      "firefox_url": "https://addons.mozilla.org/en-US/firefox/addon/pro-json-formatter-tree/",
       "edge_url": "",
       "edge_status": "awaiting_product_id",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "215",
@@ -4145,10 +4145,10 @@
       "short_description": "Auto-Reject & Hide Annoying Cookie Consent Popups. Fast, private, zero-bloat browser workstation.",
       "gecko_id": "gdpr-cookie-banner-zapper@amritraj-prosuite.dev",
       "edge_product_id": "",
-      "firefox_url": "",
+      "firefox_url": "https://addons.mozilla.org/en-US/firefox/addon/gdpr-cookie-banner-zapper/",
       "edge_url": "",
       "edge_status": "awaiting_product_id",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "260",
@@ -4481,10 +4481,10 @@
       "short_description": "1-Click Full-Page Scroll-and-Stitch Lossless PNG. Fast, private, zero-bloat browser workstation.",
       "gecko_id": "fullpage-png-screenshot-pro@amritraj-prosuite.dev",
       "edge_product_id": "",
-      "firefox_url": "",
+      "firefox_url": "https://addons.mozilla.org/en-US/firefox/addon/fullpage-png-screenshot-pro/",
       "edge_url": "",
       "edge_status": "awaiting_product_id",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "281",
