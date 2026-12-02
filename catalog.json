@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1.0",
-  "updated_at": "2026-12-01T15:30:25.070717+00:00",
+  "updated_at": "2026-12-02T02:14:39.665635+00:00",
   "total_extensions": 300,
   "live_firefox_count": 18,
   "live_edge_count": 1,
@@ -4817,8 +4817,8 @@
     "schedule_days": 180,
     "publisher": "firstbabyreborn-ai",
     "registry_url": "https://open-vsx.org/publisher/firstbabyreborn-ai",
-    "published_count": 114,
-    "current_autopilot_day": 20,
+    "published_count": 120,
+    "current_autopilot_day": 21,
     "extensions": [
       {
         "id": "0001",
@@ -8524,9 +8524,9 @@
         "slug": "jwt-verify-rs256-verify",
         "displayName": "Rs256 Verify - JWT Token Decoders & Signature Verifiers",
         "niche": "Security, Secret Scanning & Auth Engineering",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/jwt-verify-rs256-verify",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0413",
@@ -9424,9 +9424,9 @@
         "slug": "mysql-opt-innodb-buffer-pool",
         "displayName": "Innodb Buffer Pool - MySQL / MariaDB Schema Migration & Indices",
         "niche": "Backend, Database & SQL Optimization",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/mysql-opt-innodb-buffer-pool",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0513",
@@ -10324,9 +10324,9 @@
         "slug": "openapi-spec-jwt-security-scheme",
         "displayName": "Jwt Security Scheme - OpenAPI 3.0 / Swagger Spec Generators",
         "niche": "REST, GraphQL, gRPC & API Client Engineering",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/openapi-spec-jwt-security-scheme",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0613",
@@ -11224,9 +11224,9 @@
         "slug": "json-to-pydantic-pydantic-email-uuid",
         "displayName": "Pydantic Email Uuid - JSON to Python Pydantic v2 BaseModels",
         "niche": "Data Serialization, Schema Validation & Types",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/json-to-pydantic-pydantic-email-uuid",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0713",
@@ -12124,9 +12124,9 @@
         "slug": "conventional-git-fix-bug-patch",
         "displayName": "Fix Bug Patch - Conventional Commits v1.0.0 & Gitmoji Generators",
         "niche": "Advanced Git, Branching & Code Review Workflows",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/conventional-git-fix-bug-patch",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0813",
@@ -13024,9 +13024,9 @@
         "slug": "playwright-e2e-locator-fill-click",
         "displayName": "Locator Fill Click - Playwright & Cypress E2E Browser Test Case Forges",
         "niche": "Testing, Benchmarking, Performance & DevTools",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/playwright-e2e-locator-fill-click",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0913",
@@ -13821,7 +13821,7 @@
         "status": "SCHEDULED"
       }
     ],
-    "updated_at": "2026-12-01T15:32:19.465599+00:00"
+    "updated_at": "2026-12-02T02:17:46.313300+00:00"
   },
   "reborn_edge_apis_1000": {
     "total_apis": 1000,
