@@ -4817,8 +4817,8 @@
     "schedule_days": 180,
     "publisher": "firstbabyreborn-ai",
     "registry_url": "https://open-vsx.org/publisher/firstbabyreborn-ai",
-    "published_count": 126,
-    "current_autopilot_day": 22,
+    "published_count": 132,
+    "current_autopilot_day": 23,
     "extensions": [
       {
         "id": "0001",
@@ -4942,9 +4942,9 @@
         "slug": "token-counter-llama3",
         "displayName": "Llama3 - AI Prompt Compressors & Tokenizers",
         "niche": "AI, LLM & Cursor Workspace Engineering",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/token-counter-llama3",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0015",
@@ -5842,9 +5842,9 @@
         "slug": "pine-volatility-atr-bands",
         "displayName": "Atr Bands - Pine Script v5 Volatility & Bands",
         "niche": "Quant, Pine Script v5 & Algorithmic Trading",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/pine-volatility-atr-bands",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0115",
@@ -10333,9 +10333,9 @@
         "slug": "openapi-spec-pagination-query-params",
         "displayName": "Pagination Query Params - OpenAPI 3.0 / Swagger Spec Generators",
         "niche": "REST, GraphQL, gRPC & API Client Engineering",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/openapi-spec-pagination-query-params",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0614",
@@ -11233,9 +11233,9 @@
         "slug": "json-to-pydantic-pydantic-datetime-iso",
         "displayName": "Pydantic Datetime Iso - JSON to Python Pydantic v2 BaseModels",
         "niche": "Data Serialization, Schema Validation & Types",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/json-to-pydantic-pydantic-datetime-iso",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0714",
@@ -12133,9 +12133,9 @@
         "slug": "conventional-git-chore-build-deps",
         "displayName": "Chore Build Deps - Conventional Commits v1.0.0 & Gitmoji Generators",
         "niche": "Advanced Git, Branching & Code Review Workflows",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/conventional-git-chore-build-deps",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0814",
@@ -13033,9 +13033,9 @@
         "slug": "playwright-e2e-expect-url-contain",
         "displayName": "Expect Url Contain - Playwright & Cypress E2E Browser Test Case Forges",
         "niche": "Testing, Benchmarking, Performance & DevTools",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/playwright-e2e-expect-url-contain",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0914",
@@ -13821,7 +13821,7 @@
         "status": "SCHEDULED"
       }
     ],
-    "updated_at": "2026-12-03T15:32:37.812879+00:00"
+    "updated_at": "2026-12-04T02:42:44.661061+00:00"
   },
   "reborn_edge_apis_1000": {
     "total_apis": 1000,
