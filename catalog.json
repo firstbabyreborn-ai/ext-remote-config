@@ -1,8 +1,8 @@
 {
   "schema_version": "2.1.0",
-  "updated_at": "2026-12-03T15:30:22.835800+00:00",
+  "updated_at": "2026-12-04T02:39:56.454314+00:00",
   "total_extensions": 300,
-  "live_firefox_count": 24,
+  "live_firefox_count": 28,
   "live_edge_count": 1,
   "catalog_hub_url": "https://github.com/firstbabyreborn-ai/ext-remote-config#pro-suite-catalog",
   "extensions": [
@@ -369,10 +369,10 @@
       "short_description": "Capture pristine full-resolution PNG screenshots from any playing video with a single click.",
       "gecko_id": "video-screenshot-frame-grabber@amritraj-prosuite.dev",
       "edge_product_id": "",
-      "firefox_url": "",
+      "firefox_url": "https://addons.mozilla.org/en-US/firefox/addon/video-screenshot-frame-grabber/",
       "edge_url": "",
       "edge_status": "awaiting_product_id",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "024",
@@ -689,10 +689,10 @@
       "short_description": "Extract all image URLs, dimensions, and alt text tags from any page for easy bulk download and asset auditing.",
       "gecko_id": "bulk-image-url-harvester@amritraj-prosuite.dev",
       "edge_product_id": "",
-      "firefox_url": "",
+      "firefox_url": "https://addons.mozilla.org/en-US/firefox/addon/bulk-image-url-harvester/",
       "edge_url": "",
       "edge_status": "awaiting_product_id",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "044",
@@ -3313,10 +3313,10 @@
       "short_description": "Detect progressive MP4/WebM streams across feeds & blogs with floating IDM video download bar.",
       "gecko_id": "web-mp4-social-video-sniffer@amritraj-prosuite.dev",
       "edge_product_id": "",
-      "firefox_url": "",
+      "firefox_url": "https://addons.mozilla.org/en-US/firefox/addon/web-mp4-social-video-sniffer/",
       "edge_url": "",
       "edge_status": "awaiting_product_id",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "208",
@@ -3441,10 +3441,10 @@
       "short_description": "Re-enable right-click context menu, text selection, copy-paste & image saving on restricted websites.",
       "gecko_id": "universal-copy-unlocker@amritraj-prosuite.dev",
       "edge_product_id": "",
-      "firefox_url": "",
+      "firefox_url": "https://addons.mozilla.org/en-US/firefox/addon/universal-copy-unlocker/",
       "edge_url": "",
       "edge_status": "awaiting_product_id",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "216",
