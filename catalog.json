@@ -1,8 +1,8 @@
 {
   "schema_version": "2.1.0",
-  "updated_at": "2026-12-04T15:30:22.155532+00:00",
+  "updated_at": "2026-12-05T02:25:12.486340+00:00",
   "total_extensions": 300,
-  "live_firefox_count": 28,
+  "live_firefox_count": 33,
   "live_edge_count": 1,
   "catalog_hub_url": "https://github.com/firstbabyreborn-ai/ext-remote-config#pro-suite-catalog",
   "extensions": [
@@ -993,10 +993,10 @@
       "short_description": "Calculate exact liquidation prices, margin requirements, ROE %, and net profit/loss for leveraged crypto trades.",
       "gecko_id": "crypto-futures-liquidation-calc@amritraj-prosuite.dev",
       "edge_product_id": "",
-      "firefox_url": "",
+      "firefox_url": "https://addons.mozilla.org/en-US/firefox/addon/crypto-futures-liquidation-cal/",
       "edge_url": "",
       "edge_status": "awaiting_product_id",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "063",
@@ -1297,10 +1297,10 @@
       "short_description": "Convert complex JSON objects and nested arrays into clean CSV spreadsheets offline without sending data anywhere.",
       "gecko_id": "json-to-csv-converter-pro@amritraj-prosuite.dev",
       "edge_product_id": "",
-      "firefox_url": "",
+      "firefox_url": "https://addons.mozilla.org/en-US/firefox/addon/json-to-csv-converter-pro/",
       "edge_url": "",
       "edge_status": "awaiting_product_id",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "082",
@@ -1633,10 +1633,10 @@
       "short_description": "Shadow-DOM AI page workstation extracting readability scores, JSON briefs & instant action items.",
       "gecko_id": "harpa-web-automation-hud@amritraj-prosuite.dev",
       "edge_product_id": "",
-      "firefox_url": "",
+      "firefox_url": "https://addons.mozilla.org/en-US/firefox/addon/harpa-web-automation-hud/",
       "edge_url": "",
       "edge_status": "awaiting_product_id",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "103",
@@ -1953,10 +1953,10 @@
       "short_description": "Auto-scroll business directories, detect repeating cards & extract phones, emails and URLs.",
       "gecko_id": "google-maps-lead-harvester@amritraj-prosuite.dev",
       "edge_product_id": "",
-      "firefox_url": "",
+      "firefox_url": "https://addons.mozilla.org/en-US/firefox/addon/google-maps-lead-harvester/",
       "edge_url": "",
       "edge_status": "awaiting_product_id",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "123",
@@ -3265,10 +3265,10 @@
       "short_description": "Grab every link, video, PDF or ZIP on a page with wildcard regex filters & 1-click batching.",
       "gecko_id": "downthemall-batch-link-grabber@amritraj-prosuite.dev",
       "edge_product_id": "",
-      "firefox_url": "",
+      "firefox_url": "https://addons.mozilla.org/en-US/firefox/addon/downthemall-batch-link-grabber/",
       "edge_url": "",
       "edge_status": "awaiting_product_id",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "205",

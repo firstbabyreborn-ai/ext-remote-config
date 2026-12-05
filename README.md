@@ -3,7 +3,7 @@
 **1 Master Key unlocks every extension below forever — Zero Subscriptions.**
 
 <!-- LIVE_RELEASES_START -->
-### Live Multi-Store Releases (28 Firefox / 1 Microsoft Edge)
+### Live Multi-Store Releases (33 Firefox / 1 Microsoft Edge)
 
 | ID | Extension | Category | Firefox Store | Microsoft Edge |
 | :--- | :--- | :--- | :--- | :--- |
@@ -17,8 +17,12 @@
 | `042` | **Email & Lead Harvester Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/email-lead-harvester-pro/) | Awaiting Shell |
 | `043` | **Bulk Image URL Harvester** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/bulk-image-url-harvester/) | Awaiting Shell |
 | `061` | **Gold XAU/USD Lot & Risk Calc** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/gold-xauusd-lot-calculator/) | Awaiting Shell |
+| `062` | **Crypto Futures Liquidation Calc** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/crypto-futures-liquidation-cal/) | Awaiting Shell |
+| `081` | **JSON to CSV Converter Pro** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/json-to-csv-converter-pro/) | Awaiting Shell |
 | `101` | **AI Sidebar Copilot Pro - Instant Summary** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/ai-sidebar-copilot-pro/) | Awaiting Shell |
+| `102` | **HARPA Web Copilot & Page Analyzer HUD** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/harpa-web-automation-hud/) | Awaiting Shell |
 | `121` | **Instant AutoPager Data Harvester Pro** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/instant-autopager-scraper/) | Awaiting Shell |
+| `122` | **Maps & Directory Lead Harvester HUD** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/google-maps-lead-harvester/) | Awaiting Shell |
 | `141` | **TradingView Pro Cockpit HUD Overlay** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/tradingview-cockpit-hud-pro/) | Awaiting Shell |
 | `142` | **Gold XAUUSD Live Chart Lot & RR HUD** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/gold-xauusd-chart-hud/) | Awaiting Shell |
 | `161` | **Koala Store Spy & Catalog Inspector** | `Shopping` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/koala-store-spy-inspector/) | Awaiting Shell |
@@ -26,6 +30,7 @@
 | `201` | **IDM Turbo 8x Download Manager Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/idm-turbo-download-manager/) | Awaiting Shell |
 | `202` | **HLS M3U8 Stream & TS Merger Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/hls-m3u8-stream-merger/) | Awaiting Shell |
 | `203` | **Chrono Queue & Speed Manager Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/chrono-smart-download-manager/) | Awaiting Shell |
+| `204` | **DownThemAll Mass Link & File Grabber** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/downthemall-batch-link-grabber/) | Awaiting Shell |
 | `207` | **Web Video MP4 & Clip Sniffer Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/web-mp4-social-video-sniffer/) | Awaiting Shell |
 | `211` | **Ultra Dark Mode & Night Shift Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/ultra-dark-mode-night-pro/) | Awaiting Shell |
 | `212` | **Volume Booster 600% & Web Audio Equalizer Pro** | `Photos` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/volume-booster-eq-pro/) | Awaiting Shell |
