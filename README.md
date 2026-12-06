@@ -3,7 +3,7 @@
 **1 Master Key unlocks every extension below forever — Zero Subscriptions.**
 
 <!-- LIVE_RELEASES_START -->
-### Live Multi-Store Releases (33 Firefox / 1 Microsoft Edge)
+### Live Multi-Store Releases (38 Firefox / 1 Microsoft Edge)
 
 | ID | Extension | Category | Firefox Store | Microsoft Edge |
 | :--- | :--- | :--- | :--- | :--- |
@@ -25,15 +25,20 @@
 | `122` | **Maps & Directory Lead Harvester HUD** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/google-maps-lead-harvester/) | Awaiting Shell |
 | `141` | **TradingView Pro Cockpit HUD Overlay** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/tradingview-cockpit-hud-pro/) | Awaiting Shell |
 | `142` | **Gold XAUUSD Live Chart Lot & RR HUD** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/gold-xauusd-chart-hud/) | Awaiting Shell |
+| `143` | **Prop Firm Daily Drawdown Guard HUD** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/prop-firm-drawdown-hud/) | Awaiting Shell |
 | `161` | **Koala Store Spy & Catalog Inspector** | `Shopping` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/koala-store-spy-inspector/) | Awaiting Shell |
+| `162` | **Shopify Products JSON & Variant Spy** | `Shopping` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/shopify-products-json-spy/) | Awaiting Shell |
 | `181` | **CSS Peeper Live Element Inspector** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/css-peeper-hover-inspector/) | Awaiting Shell |
+| `182` | **GoFullPage Scroll & Stitch Capture** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/gofullpage-canvas-capture/) | Awaiting Shell |
 | `201` | **IDM Turbo 8x Download Manager Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/idm-turbo-download-manager/) | Awaiting Shell |
 | `202` | **HLS M3U8 Stream & TS Merger Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/hls-m3u8-stream-merger/) | Awaiting Shell |
 | `203` | **Chrono Queue & Speed Manager Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/chrono-smart-download-manager/) | Awaiting Shell |
 | `204` | **DownThemAll Mass Link & File Grabber** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/downthemall-batch-link-grabber/) | Awaiting Shell |
+| `205` | **Audio MP3 & Podcast Sniffer Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/audio-mp3-podcast-extractor/) | Awaiting Shell |
 | `207` | **Web Video MP4 & Clip Sniffer Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/web-mp4-social-video-sniffer/) | Awaiting Shell |
 | `211` | **Ultra Dark Mode & Night Shift Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/ultra-dark-mode-night-pro/) | Awaiting Shell |
 | `212` | **Volume Booster 600% & Web Audio Equalizer Pro** | `Photos` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/volume-booster-eq-pro/) | Awaiting Shell |
+| `213` | **YouTube Sponsor Skipper & Cinema Enhancer Pro** | `Photos` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/yt-sponsor-skipper-cinema/) | Awaiting Shell |
 | `214` | **Pro JSON Formatter & API Tree Viewer** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/pro-json-formatter-tree/) | Awaiting Shell |
 | `215` | **Universal Copy & Right-Click Unlocker Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/universal-copy-unlocker/) | Awaiting Shell |
 | `216` | **Smart Page Summarizer Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/smart-page-summarizer-pro/) | Awaiting Shell |

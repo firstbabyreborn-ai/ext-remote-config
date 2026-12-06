@@ -1,8 +1,8 @@
 {
   "schema_version": "2.1.0",
-  "updated_at": "2026-12-05T13:23:38.237604+00:00",
+  "updated_at": "2026-12-06T02:31:14.538169+00:00",
   "total_extensions": 300,
-  "live_firefox_count": 33,
+  "live_firefox_count": 38,
   "live_edge_count": 1,
   "catalog_hub_url": "https://github.com/firstbabyreborn-ai/ext-remote-config#pro-suite-catalog",
   "extensions": [
@@ -2289,10 +2289,10 @@
       "short_description": "Monitor remaining 1R risk bullets & daily max loss live directly on TradingView or cTrader.",
       "gecko_id": "prop-firm-drawdown-hud@amritraj-prosuite.dev",
       "edge_product_id": "",
-      "firefox_url": "",
+      "firefox_url": "https://addons.mozilla.org/en-US/firefox/addon/prop-firm-drawdown-hud/",
       "edge_url": "",
       "edge_status": "awaiting_product_id",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "144",
@@ -2593,10 +2593,10 @@
       "short_description": "Extract hidden store /products.json SKUs, compare-at discounts & export catalog CSV in 1 click.",
       "gecko_id": "shopify-products-json-spy@amritraj-prosuite.dev",
       "edge_product_id": "",
-      "firefox_url": "",
+      "firefox_url": "https://addons.mozilla.org/en-US/firefox/addon/shopify-products-json-spy/",
       "edge_url": "",
       "edge_status": "awaiting_product_id",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "163",
@@ -2913,10 +2913,10 @@
       "short_description": "Automatically scroll webpages slice-by-slice, stitch onto HTML5 Canvas & save crisp PNG.",
       "gecko_id": "gofullpage-canvas-capture@amritraj-prosuite.dev",
       "edge_product_id": "",
-      "firefox_url": "",
+      "firefox_url": "https://addons.mozilla.org/en-US/firefox/addon/gofullpage-canvas-capture/",
       "edge_url": "",
       "edge_status": "awaiting_product_id",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "183",
@@ -3281,10 +3281,10 @@
       "short_description": "Capture MP3, M4A, AAC, FLAC streams via network sniffer or record live tab audio tracks.",
       "gecko_id": "audio-mp3-podcast-extractor@amritraj-prosuite.dev",
       "edge_product_id": "",
-      "firefox_url": "",
+      "firefox_url": "https://addons.mozilla.org/en-US/firefox/addon/audio-mp3-podcast-extractor/",
       "edge_url": "",
       "edge_status": "awaiting_product_id",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "206",
@@ -3409,10 +3409,10 @@
       "short_description": "Skip sponsor segments, force 4K resolution, add cinema ambient glow lighting & capture frame screenshots.",
       "gecko_id": "yt-sponsor-skipper-cinema@amritraj-prosuite.dev",
       "edge_product_id": "",
-      "firefox_url": "",
+      "firefox_url": "https://addons.mozilla.org/en-US/firefox/addon/yt-sponsor-skipper-cinema/",
       "edge_url": "",
       "edge_status": "awaiting_product_id",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "214",
