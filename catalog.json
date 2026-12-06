@@ -4817,8 +4817,8 @@
     "schedule_days": 180,
     "publisher": "firstbabyreborn-ai",
     "registry_url": "https://open-vsx.org/publisher/firstbabyreborn-ai",
-    "published_count": 138,
-    "current_autopilot_day": 24,
+    "published_count": 144,
+    "current_autopilot_day": 25,
     "extensions": [
       {
         "id": "0001",
@@ -4951,9 +4951,9 @@
         "slug": "token-counter-mistral",
         "displayName": "Mistral - AI Prompt Compressors & Tokenizers",
         "niche": "AI, LLM & Cursor Workspace Engineering",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/token-counter-mistral",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0016",
@@ -5851,9 +5851,9 @@
         "slug": "pine-volatility-volatility-stop",
         "displayName": "Volatility Stop - Pine Script v5 Volatility & Bands",
         "niche": "Quant, Pine Script v5 & Algorithmic Trading",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/pine-volatility-volatility-stop",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0116",
@@ -6751,9 +6751,9 @@
         "slug": "shadcn-scaffold-form-zod",
         "displayName": "Form Zod - shadcn/ui & Radix Component Scaffolders",
         "niche": "Modern Frontend, Tailwind & CSS Systems",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/shadcn-scaffold-form-zod",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0216",
@@ -7651,9 +7651,9 @@
         "slug": "docker-compose-elasticsearch-kibana",
         "displayName": "Elasticsearch Kibana - Production Docker Compose Multi-Service Stacks",
         "niche": "DevOps, Containers, Kubernetes & CI/CD",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/docker-compose-elasticsearch-kibana",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0316",
@@ -12142,9 +12142,9 @@
         "slug": "conventional-git-docs-readme-update",
         "displayName": "Docs Readme Update - Conventional Commits v1.0.0 & Gitmoji Generators",
         "niche": "Advanced Git, Branching & Code Review Workflows",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/conventional-git-docs-readme-update",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0815",
@@ -13042,9 +13042,9 @@
         "slug": "playwright-e2e-fixture-auth-storage",
         "displayName": "Fixture Auth Storage - Playwright & Cypress E2E Browser Test Case Forges",
         "niche": "Testing, Benchmarking, Performance & DevTools",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/playwright-e2e-fixture-auth-storage",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0915",
@@ -13821,7 +13821,7 @@
         "status": "SCHEDULED"
       }
     ],
-    "updated_at": "2026-12-05T13:28:04.876222+00:00"
+    "updated_at": "2026-12-06T02:34:01.159204+00:00"
   },
   "reborn_edge_apis_1000": {
     "total_apis": 1000,
