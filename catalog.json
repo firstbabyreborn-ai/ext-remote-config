@@ -4817,8 +4817,8 @@
     "schedule_days": 180,
     "publisher": "firstbabyreborn-ai",
     "registry_url": "https://open-vsx.org/publisher/firstbabyreborn-ai",
-    "published_count": 144,
-    "current_autopilot_day": 25,
+    "published_count": 150,
+    "current_autopilot_day": 26,
     "extensions": [
       {
         "id": "0001",
@@ -8551,9 +8551,9 @@
         "slug": "jwt-verify-nbf-check",
         "displayName": "Nbf Check - JWT Token Decoders & Signature Verifiers",
         "niche": "Security, Secret Scanning & Auth Engineering",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/jwt-verify-nbf-check",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0416",
@@ -9451,9 +9451,9 @@
         "slug": "mysql-opt-foreign-key-cascade",
         "displayName": "Foreign Key Cascade - MySQL / MariaDB Schema Migration & Indices",
         "niche": "Backend, Database & SQL Optimization",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/mysql-opt-foreign-key-cascade",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0516",
@@ -10351,9 +10351,9 @@
         "slug": "openapi-spec-error-envelope-schema",
         "displayName": "Error Envelope Schema - OpenAPI 3.0 / Swagger Spec Generators",
         "niche": "REST, GraphQL, gRPC & API Client Engineering",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/openapi-spec-error-envelope-schema",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0616",
@@ -11251,9 +11251,9 @@
         "slug": "json-to-pydantic-pydantic-validator-mode",
         "displayName": "Pydantic Validator Mode - JSON to Python Pydantic v2 BaseModels",
         "niche": "Data Serialization, Schema Validation & Types",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/json-to-pydantic-pydantic-validator-mode",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0716",
@@ -12151,9 +12151,9 @@
         "slug": "conventional-git-refactor-clean-code",
         "displayName": "Refactor Clean Code - Conventional Commits v1.0.0 & Gitmoji Generators",
         "niche": "Advanced Git, Branching & Code Review Workflows",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/conventional-git-refactor-clean-code",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0816",
@@ -13051,9 +13051,9 @@
         "slug": "playwright-e2e-mock-api-route-fulfill",
         "displayName": "Mock Api Route Fulfill - Playwright & Cypress E2E Browser Test Case Forges",
         "niche": "Testing, Benchmarking, Performance & DevTools",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/playwright-e2e-mock-api-route-fulfill",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0916",
@@ -13821,7 +13821,7 @@
         "status": "SCHEDULED"
       }
     ],
-    "updated_at": "2026-12-06T15:36:02.866896+00:00"
+    "updated_at": "2026-12-07T03:03:44.222510+00:00"
   },
   "reborn_edge_apis_1000": {
     "total_apis": 1000,
