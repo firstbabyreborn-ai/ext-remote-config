@@ -1,8 +1,8 @@
 {
   "schema_version": "2.1.0",
-  "updated_at": "2026-12-06T15:30:22.916109+00:00",
+  "updated_at": "2026-12-07T02:59:59.210823+00:00",
   "total_extensions": 300,
-  "live_firefox_count": 38,
+  "live_firefox_count": 43,
   "live_edge_count": 1,
   "catalog_hub_url": "https://github.com/firstbabyreborn-ai/ext-remote-config#pro-suite-catalog",
   "extensions": [
@@ -3297,10 +3297,10 @@
       "short_description": "Inspect page photo galleries, filter 800px+ HD images, convert to PNG/JPG & batch download.",
       "gecko_id": "bulk-image-gallery-ripper-pro@amritraj-prosuite.dev",
       "edge_product_id": "",
-      "firefox_url": "",
+      "firefox_url": "https://addons.mozilla.org/en-US/firefox/addon/bulk-image-gallery-ripper-pro/",
       "edge_url": "",
       "edge_status": "awaiting_product_id",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "207",
@@ -3473,10 +3473,10 @@
       "short_description": "Distraction-Free Sepia, Paper & OLED Reading Mode. Fast, private, zero-bloat browser workstation.",
       "gecko_id": "clean-article-reader-view@amritraj-prosuite.dev",
       "edge_product_id": "",
-      "firefox_url": "",
+      "firefox_url": "https://addons.mozilla.org/en-US/firefox/addon/clean-article-reader-view/",
       "edge_url": "",
       "edge_status": "awaiting_product_id",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "218",
@@ -3825,10 +3825,10 @@
       "short_description": "Save, Name, Export & Restore Browser Tab Sessions. Fast, private, zero-bloat browser workstation.",
       "gecko_id": "session-buddy-vault-pro@amritraj-prosuite.dev",
       "edge_product_id": "",
-      "firefox_url": "",
+      "firefox_url": "https://addons.mozilla.org/en-US/firefox/addon/session-buddy-vault-pro/",
       "edge_url": "",
       "edge_status": "awaiting_product_id",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "240",
@@ -4161,10 +4161,10 @@
       "short_description": "Strip utm_, fbclid, gclid & Ad Trackers Instantly. Fast, private, zero-bloat browser workstation.",
       "gecko_id": "clearurls-utm-link-cleaner@amritraj-prosuite.dev",
       "edge_product_id": "",
-      "firefox_url": "",
+      "firefox_url": "https://addons.mozilla.org/en-US/firefox/addon/clearurls-utm-link-cleaner/",
       "edge_url": "",
       "edge_status": "awaiting_product_id",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "261",
@@ -4497,10 +4497,10 @@
       "short_description": "Extract, Copy & Download Inline SVGs from Any Site. Fast, private, zero-bloat browser workstation.",
       "gecko_id": "svg-gobbler-vector-ripper@amritraj-prosuite.dev",
       "edge_product_id": "",
-      "firefox_url": "",
+      "firefox_url": "https://addons.mozilla.org/en-US/firefox/addon/svg-gobbler-vector-ripper/",
       "edge_url": "",
       "edge_status": "awaiting_product_id",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "282",
