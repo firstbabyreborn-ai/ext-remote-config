@@ -3,21 +3,25 @@
 **1 Master Key unlocks every extension below forever — Zero Subscriptions.**
 
 <!-- LIVE_RELEASES_START -->
-### Live Multi-Store Releases (43 Firefox / 1 Microsoft Edge)
+### Live Multi-Store Releases (48 Firefox / 1 Microsoft Edge)
 
 | ID | Extension | Category | Firefox Store | Microsoft Edge |
 | :--- | :--- | :--- | :--- | :--- |
 | `001` | **WebP to PNG Converter Pro** | `Photos` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/webp-to-png-converter/) | Awaiting Shell |
 | `002` | **PNG to JPG Ultra Compressor** | `Photos` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/png-to-jpg-compressor/) | Awaiting Shell |
 | `003` | **Image to Favicon ICO Maker** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/image-to-ico-favicon-maker/) | Awaiting Shell |
+| `004` | **Quick EXIF & Metadata Stripper** | `Privacy` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/exif-metadata-stripper/) | Awaiting Shell |
 | `021` | **Video Speed Controller Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/video-speed-controller-pro-021/) | Awaiting Shell |
 | `022` | **600% Volume Booster Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/volume-booster-600-022/) | Awaiting Shell |
 | `023` | **Video Frame Grabber HD** | `Photos` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/video-screenshot-frame-grabber/) | Awaiting Shell |
+| `024` | **A-B Loop Video Repeater** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/ab-loop-video-repeater/) | Awaiting Shell |
 | `041` | **HTML Table to CSV & Excel Exporter** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/html-table-to-csv-exporter/) | Awaiting Shell |
 | `042` | **Email & Lead Harvester Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/email-lead-harvester-pro/) | Awaiting Shell |
 | `043` | **Bulk Image URL Harvester** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/bulk-image-url-harvester/) | Awaiting Shell |
+| `044` | **Broken Link & Anchor Auditor** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/broken-link-anchor-checker/) | Awaiting Shell |
 | `061` | **Gold XAU/USD Lot & Risk Calc** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/gold-xauusd-lot-calculator/) | Awaiting Shell |
 | `062` | **Crypto Futures Liquidation Calc** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/crypto-futures-liquidation-cal/) | Awaiting Shell |
+| `063` | **Prop-Firm Drawdown & Risk Guard** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/prop-firm-drawdown-tracker/) | Awaiting Shell |
 | `081` | **JSON to CSV Converter Pro** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/json-to-csv-converter-pro/) | Awaiting Shell |
 | `101` | **AI Sidebar Copilot Pro - Instant Summary** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/ai-sidebar-copilot-pro/) | Awaiting Shell |
 | `102` | **HARPA Web Copilot & Page Analyzer HUD** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/harpa-web-automation-hud/) | Awaiting Shell |
@@ -37,6 +41,7 @@
 | `205` | **Audio MP3 & Podcast Sniffer Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/audio-mp3-podcast-extractor/) | Awaiting Shell |
 | `206` | **Bulk HD Image Gallery Downloader Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/bulk-image-gallery-ripper-pro/) | Awaiting Shell |
 | `207` | **Web Video MP4 & Clip Sniffer Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/web-mp4-social-video-sniffer/) | Awaiting Shell |
+| `208` | **PDF Doc & Ebook Batch Harvester Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/document-pdf-ebook-harvester/) | Awaiting Shell |
 | `211` | **Ultra Dark Mode & Night Shift Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/ultra-dark-mode-night-pro/) | Awaiting Shell |
 | `212` | **Volume Booster 600% & Web Audio Equalizer Pro** | `Photos` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/volume-booster-eq-pro/) | Awaiting Shell |
 | `213` | **YouTube Sponsor Skipper & Cinema Enhancer Pro** | `Photos` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/yt-sponsor-skipper-cinema/) | Awaiting Shell |
