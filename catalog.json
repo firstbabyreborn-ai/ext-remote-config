@@ -1,8 +1,8 @@
 {
   "schema_version": "2.1.0",
-  "updated_at": "2026-12-08T15:30:22.374501+00:00",
+  "updated_at": "2026-12-09T02:17:35.064695+00:00",
   "total_extensions": 300,
-  "live_firefox_count": 48,
+  "live_firefox_count": 53,
   "live_edge_count": 1,
   "catalog_hub_url": "https://github.com/firstbabyreborn-ai/ext-remote-config#pro-suite-catalog",
   "extensions": [
@@ -1313,10 +1313,10 @@
       "short_description": "Decode and inspect JSON Web Tokens (JWT) payload, header claims, and expiration timestamps locally in your browser.",
       "gecko_id": "jwt-token-debugger-decoder@amritraj-prosuite.dev",
       "edge_product_id": "",
-      "firefox_url": "",
+      "firefox_url": "https://addons.mozilla.org/en-US/firefox/addon/jwt-token-debugger-decoder/",
       "edge_url": "",
       "edge_status": "awaiting_product_id",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "083",
@@ -1649,10 +1649,10 @@
       "short_description": "Highlight any email thread to draft executive replies, adjust tone & pull key next steps fast.",
       "gecko_id": "compose-ai-email-drafter@amritraj-prosuite.dev",
       "edge_product_id": "",
-      "firefox_url": "",
+      "firefox_url": "https://addons.mozilla.org/en-US/firefox/addon/compose-ai-email-drafter/",
       "edge_url": "",
       "edge_status": "awaiting_product_id",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "104",
@@ -1969,10 +1969,10 @@
       "short_description": "Automatically scroll social feeds & catalogs with configurable delay into deduplicated CSV.",
       "gecko_id": "infinite-scroll-web-scraper@amritraj-prosuite.dev",
       "edge_product_id": "",
-      "firefox_url": "",
+      "firefox_url": "https://addons.mozilla.org/en-US/firefox/addon/infinite-scroll-web-scraper/",
       "edge_url": "",
       "edge_status": "awaiting_product_id",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "124",
@@ -2305,10 +2305,10 @@
       "short_description": "Score multi-timeframe alignment, engulfing dominance candles & liquidity sweeps on any chart.",
       "gecko_id": "mtf-dominance-candle-scanner@amritraj-prosuite.dev",
       "edge_product_id": "",
-      "firefox_url": "",
+      "firefox_url": "https://addons.mozilla.org/en-US/firefox/addon/mtf-dominance-candle-scanner/",
       "edge_url": "",
       "edge_status": "awaiting_product_id",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "145",
@@ -3345,10 +3345,10 @@
       "short_description": "Record hidden blob MSE web players, live streams & audio via captureStream WebM DVR.",
       "gecko_id": "blob-stream-live-dvr-recorder@amritraj-prosuite.dev",
       "edge_product_id": "",
-      "firefox_url": "",
+      "firefox_url": "https://addons.mozilla.org/en-US/firefox/addon/blob-stream-live-dvr-recorder/",
       "edge_url": "",
       "edge_status": "awaiting_product_id",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "210",
