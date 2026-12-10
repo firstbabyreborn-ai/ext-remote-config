@@ -4817,8 +4817,8 @@
     "schedule_days": 180,
     "publisher": "firstbabyreborn-ai",
     "registry_url": "https://open-vsx.org/publisher/firstbabyreborn-ai",
-    "published_count": 162,
-    "current_autopilot_day": 28,
+    "published_count": 168,
+    "current_autopilot_day": 29,
     "extensions": [
       {
         "id": "0001",
@@ -6769,9 +6769,9 @@
         "slug": "shadcn-scaffold-dropdown-menu",
         "displayName": "Dropdown Menu - shadcn/ui & Radix Component Scaffolders",
         "niche": "Modern Frontend, Tailwind & CSS Systems",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/shadcn-scaffold-dropdown-menu",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0218",
@@ -7669,9 +7669,9 @@
         "slug": "docker-compose-timescale-grafana",
         "displayName": "Timescale Grafana - Production Docker Compose Multi-Service Stacks",
         "niche": "DevOps, Containers, Kubernetes & CI/CD",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/docker-compose-timescale-grafana",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0318",
@@ -8569,9 +8569,9 @@
         "slug": "jwt-verify-jwks-fetcher",
         "displayName": "Jwks Fetcher - JWT Token Decoders & Signature Verifiers",
         "niche": "Security, Secret Scanning & Auth Engineering",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/jwt-verify-jwks-fetcher",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0418",
@@ -9469,9 +9469,9 @@
         "slug": "mysql-opt-slow-query-log",
         "displayName": "Slow Query Log - MySQL / MariaDB Schema Migration & Indices",
         "niche": "Backend, Database & SQL Optimization",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/mysql-opt-slow-query-log",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0518",
@@ -10369,9 +10369,9 @@
         "slug": "openapi-spec-tags-organization",
         "displayName": "Tags Organization - OpenAPI 3.0 / Swagger Spec Generators",
         "niche": "REST, GraphQL, gRPC & API Client Engineering",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/openapi-spec-tags-organization",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0618",
@@ -11269,9 +11269,9 @@
         "slug": "json-to-pydantic-pydantic-root-model",
         "displayName": "Pydantic Root Model - JSON to Python Pydantic v2 BaseModels",
         "niche": "Data Serialization, Schema Validation & Types",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/json-to-pydantic-pydantic-root-model",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0718",
@@ -13821,7 +13821,7 @@
         "status": "SCHEDULED"
       }
     ],
-    "updated_at": "2026-12-09T15:32:48.289564+00:00"
+    "updated_at": "2026-12-10T02:58:56.098783+00:00"
   },
   "reborn_edge_apis_1000": {
     "total_apis": 1000,
