@@ -13826,10 +13826,10 @@
   "reborn_edge_apis_1000": {
     "total_apis": 1000,
     "schedule_days": 200,
-    "published_count": 135,
-    "current_autopilot_day": 28,
+    "published_count": 140,
+    "current_autopilot_day": 29,
     "base_domain": "cccarlogen.workers.dev",
-    "updated_at": "2026-12-09T15:33:05.325528+00:00",
+    "updated_at": "2026-12-10T02:59:37.055953+00:00",
     "apis": [
       {
         "id": "0001",
@@ -15051,45 +15051,45 @@
         "slug": "seo-technical-audit-36",
         "title": "Technical SEO & Robots Auditor #36",
         "category": "Live Web, Scraping & SEO Intelligence",
-        "is_published": false,
+        "is_published": true,
         "endpoint_url": "https://reborn-edge-03.cccarlogen.workers.dev/v1/seo-technical-audit-36",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0137",
         "slug": "seo-technical-audit-37",
         "title": "Technical SEO & Robots Auditor #37",
         "category": "Live Web, Scraping & SEO Intelligence",
-        "is_published": false,
+        "is_published": true,
         "endpoint_url": "https://reborn-edge-03.cccarlogen.workers.dev/v1/seo-technical-audit-37",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0138",
         "slug": "seo-technical-audit-38",
         "title": "Technical SEO & Robots Auditor #38",
         "category": "Live Web, Scraping & SEO Intelligence",
-        "is_published": false,
+        "is_published": true,
         "endpoint_url": "https://reborn-edge-03.cccarlogen.workers.dev/v1/seo-technical-audit-38",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0139",
         "slug": "seo-technical-audit-39",
         "title": "Technical SEO & Robots Auditor #39",
         "category": "Live Web, Scraping & SEO Intelligence",
-        "is_published": false,
+        "is_published": true,
         "endpoint_url": "https://reborn-edge-03.cccarlogen.workers.dev/v1/seo-technical-audit-39",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0140",
         "slug": "seo-technical-audit-40",
         "title": "Technical SEO & Robots Auditor #40",
         "category": "Live Web, Scraping & SEO Intelligence",
-        "is_published": false,
+        "is_published": true,
         "endpoint_url": "https://reborn-edge-03.cccarlogen.workers.dev/v1/seo-technical-audit-40",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0141",

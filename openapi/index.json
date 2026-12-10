@@ -1,7 +1,7 @@
 {
   "total_master_bundles": 20,
   "total_endpoints": 1000,
-  "updated_at": "2026-12-09T02:21:30.599276+00:00",
+  "updated_at": "2026-12-10T02:59:35.601079+00:00",
   "master_bundles": [
     {
       "worker_idx": 1,
@@ -372,14 +372,14 @@
       "spec_filename": "master_all_active.json",
       "spec_url": "https://firstbabyreborn-ai.github.io/ext-remote-config/openapi/master_all_active.json",
       "logo_url": "https://firstbabyreborn-ai.github.io/ext-remote-config/openapi/rebornedge_hub_logo.png",
-      "endpoints_count": 130,
+      "endpoints_count": 135,
       "pricing": {
         "BASIC": "$0 / mo",
         "PRO": "$7.99 / mo",
         "ULTRA": "$19.90 / mo",
         "MEGA": "$79.00 / mo"
       },
-      "updated_at": "2026-12-08T03:21:31.400635+00:00"
+      "updated_at": "2026-12-09T02:21:30.664964+00:00"
     },
     "iframe-embed-auditor-v2": {
       "id": "0016",
@@ -1580,6 +1580,56 @@
       "rapidapi_url": "https://rapidapi.com/firstbabyreborn-ai/api/seo-technical-audit-35",
       "spec_url": "https://firstbabyreborn-ai.github.io/ext-remote-config/openapi/api_0135.json",
       "updated_at": "2026-12-09T02:21:15.357104+00:00"
+    },
+    "seo-technical-audit-36": {
+      "id": "0136",
+      "title": "Technical SEO & Robots Auditor #36",
+      "slug": "seo-technical-audit-36",
+      "category": "Live Web, Scraping & SEO Intelligence",
+      "endpoint_url": "https://reborn-edge-03.cccarlogen.workers.dev/v1/seo-technical-audit-36",
+      "rapidapi_url": "https://rapidapi.com/firstbabyreborn-ai/api/seo-technical-audit-36",
+      "spec_url": "https://firstbabyreborn-ai.github.io/ext-remote-config/openapi/api_0136.json",
+      "updated_at": "2026-12-10T02:59:14.082644+00:00"
+    },
+    "seo-technical-audit-37": {
+      "id": "0137",
+      "title": "Technical SEO & Robots Auditor #37",
+      "slug": "seo-technical-audit-37",
+      "category": "Live Web, Scraping & SEO Intelligence",
+      "endpoint_url": "https://reborn-edge-03.cccarlogen.workers.dev/v1/seo-technical-audit-37",
+      "rapidapi_url": "https://rapidapi.com/firstbabyreborn-ai/api/seo-technical-audit-37",
+      "spec_url": "https://firstbabyreborn-ai.github.io/ext-remote-config/openapi/api_0137.json",
+      "updated_at": "2026-12-10T02:59:17.424035+00:00"
+    },
+    "seo-technical-audit-38": {
+      "id": "0138",
+      "title": "Technical SEO & Robots Auditor #38",
+      "slug": "seo-technical-audit-38",
+      "category": "Live Web, Scraping & SEO Intelligence",
+      "endpoint_url": "https://reborn-edge-03.cccarlogen.workers.dev/v1/seo-technical-audit-38",
+      "rapidapi_url": "https://rapidapi.com/firstbabyreborn-ai/api/seo-technical-audit-38",
+      "spec_url": "https://firstbabyreborn-ai.github.io/ext-remote-config/openapi/api_0138.json",
+      "updated_at": "2026-12-10T02:59:18.298444+00:00"
+    },
+    "seo-technical-audit-39": {
+      "id": "0139",
+      "title": "Technical SEO & Robots Auditor #39",
+      "slug": "seo-technical-audit-39",
+      "category": "Live Web, Scraping & SEO Intelligence",
+      "endpoint_url": "https://reborn-edge-03.cccarlogen.workers.dev/v1/seo-technical-audit-39",
+      "rapidapi_url": "https://rapidapi.com/firstbabyreborn-ai/api/seo-technical-audit-39",
+      "spec_url": "https://firstbabyreborn-ai.github.io/ext-remote-config/openapi/api_0139.json",
+      "updated_at": "2026-12-10T02:59:20.062445+00:00"
+    },
+    "seo-technical-audit-40": {
+      "id": "0140",
+      "title": "Technical SEO & Robots Auditor #40",
+      "slug": "seo-technical-audit-40",
+      "category": "Live Web, Scraping & SEO Intelligence",
+      "endpoint_url": "https://reborn-edge-03.cccarlogen.workers.dev/v1/seo-technical-audit-40",
+      "rapidapi_url": "https://rapidapi.com/firstbabyreborn-ai/api/seo-technical-audit-40",
+      "spec_url": "https://firstbabyreborn-ai.github.io/ext-remote-config/openapi/api_0140.json",
+      "updated_at": "2026-12-10T02:59:20.921893+00:00"
     }
   },
   "url-to-markdown": {
@@ -1749,14 +1799,14 @@
     "spec_filename": "master_all_active.json",
     "spec_url": "https://firstbabyreborn-ai.github.io/ext-remote-config/openapi/master_all_active.json",
     "logo_url": "https://firstbabyreborn-ai.github.io/ext-remote-config/openapi/rebornedge_hub_logo.png",
-    "endpoints_count": 135,
+    "endpoints_count": 140,
     "pricing": {
       "BASIC": "$0 / mo",
       "PRO": "$7.99 / mo",
       "ULTRA": "$19.90 / mo",
       "MEGA": "$79.00 / mo"
     },
-    "updated_at": "2026-12-09T02:21:30.664964+00:00"
+    "updated_at": "2026-12-10T02:59:35.676482+00:00"
   },
   "iframe-embed-auditor-v2": {
     "id": "0016",
@@ -2957,5 +3007,55 @@
     "rapidapi_url": "https://rapidapi.com/firstbabyreborn-ai/api/seo-technical-audit-35",
     "spec_url": "https://firstbabyreborn-ai.github.io/ext-remote-config/openapi/api_0135.json",
     "updated_at": "2026-12-09T02:21:15.357104+00:00"
+  },
+  "seo-technical-audit-36": {
+    "id": "0136",
+    "title": "Technical SEO & Robots Auditor #36",
+    "slug": "seo-technical-audit-36",
+    "category": "Live Web, Scraping & SEO Intelligence",
+    "endpoint_url": "https://reborn-edge-03.cccarlogen.workers.dev/v1/seo-technical-audit-36",
+    "rapidapi_url": "https://rapidapi.com/firstbabyreborn-ai/api/seo-technical-audit-36",
+    "spec_url": "https://firstbabyreborn-ai.github.io/ext-remote-config/openapi/api_0136.json",
+    "updated_at": "2026-12-10T02:59:14.082644+00:00"
+  },
+  "seo-technical-audit-37": {
+    "id": "0137",
+    "title": "Technical SEO & Robots Auditor #37",
+    "slug": "seo-technical-audit-37",
+    "category": "Live Web, Scraping & SEO Intelligence",
+    "endpoint_url": "https://reborn-edge-03.cccarlogen.workers.dev/v1/seo-technical-audit-37",
+    "rapidapi_url": "https://rapidapi.com/firstbabyreborn-ai/api/seo-technical-audit-37",
+    "spec_url": "https://firstbabyreborn-ai.github.io/ext-remote-config/openapi/api_0137.json",
+    "updated_at": "2026-12-10T02:59:17.424035+00:00"
+  },
+  "seo-technical-audit-38": {
+    "id": "0138",
+    "title": "Technical SEO & Robots Auditor #38",
+    "slug": "seo-technical-audit-38",
+    "category": "Live Web, Scraping & SEO Intelligence",
+    "endpoint_url": "https://reborn-edge-03.cccarlogen.workers.dev/v1/seo-technical-audit-38",
+    "rapidapi_url": "https://rapidapi.com/firstbabyreborn-ai/api/seo-technical-audit-38",
+    "spec_url": "https://firstbabyreborn-ai.github.io/ext-remote-config/openapi/api_0138.json",
+    "updated_at": "2026-12-10T02:59:18.298444+00:00"
+  },
+  "seo-technical-audit-39": {
+    "id": "0139",
+    "title": "Technical SEO & Robots Auditor #39",
+    "slug": "seo-technical-audit-39",
+    "category": "Live Web, Scraping & SEO Intelligence",
+    "endpoint_url": "https://reborn-edge-03.cccarlogen.workers.dev/v1/seo-technical-audit-39",
+    "rapidapi_url": "https://rapidapi.com/firstbabyreborn-ai/api/seo-technical-audit-39",
+    "spec_url": "https://firstbabyreborn-ai.github.io/ext-remote-config/openapi/api_0139.json",
+    "updated_at": "2026-12-10T02:59:20.062445+00:00"
+  },
+  "seo-technical-audit-40": {
+    "id": "0140",
+    "title": "Technical SEO & Robots Auditor #40",
+    "slug": "seo-technical-audit-40",
+    "category": "Live Web, Scraping & SEO Intelligence",
+    "endpoint_url": "https://reborn-edge-03.cccarlogen.workers.dev/v1/seo-technical-audit-40",
+    "rapidapi_url": "https://rapidapi.com/firstbabyreborn-ai/api/seo-technical-audit-40",
+    "spec_url": "https://firstbabyreborn-ai.github.io/ext-remote-config/openapi/api_0140.json",
+    "updated_at": "2026-12-10T02:59:20.921893+00:00"
   }
 }
