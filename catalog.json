@@ -1,8 +1,8 @@
 {
   "schema_version": "2.1.0",
-  "updated_at": "2026-12-09T15:30:22.981466+00:00",
+  "updated_at": "2026-12-10T02:55:51.580446+00:00",
   "total_extensions": 300,
-  "live_firefox_count": 53,
+  "live_firefox_count": 58,
   "live_edge_count": 1,
   "catalog_hub_url": "https://github.com/firstbabyreborn-ai/ext-remote-config#pro-suite-catalog",
   "extensions": [
@@ -2609,10 +2609,10 @@
       "short_description": "Calculate true net profit, platform fee impact & breakeven ROAS directly on Amazon listings.",
       "gecko_id": "amazon-fba-margin-inspector@amritraj-prosuite.dev",
       "edge_product_id": "",
-      "firefox_url": "",
+      "firefox_url": "https://addons.mozilla.org/en-US/firefox/addon/amazon-fba-margin-inspector/",
       "edge_url": "",
       "edge_status": "awaiting_product_id",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "164",
@@ -2929,10 +2929,10 @@
       "short_description": "Detect React, Next.js, Vue, Tailwind, Shopify, WordPress, Stripe & GTM frameworks offline.",
       "gecko_id": "wappalyzer-tech-stack-spy@amritraj-prosuite.dev",
       "edge_product_id": "",
-      "firefox_url": "",
+      "firefox_url": "https://addons.mozilla.org/en-US/firefox/addon/wappalyzer-tech-stack-spy/",
       "edge_url": "",
       "edge_status": "awaiting_product_id",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "184",
@@ -3361,10 +3361,10 @@
       "short_description": "Visual yt-dlp flag builder with Aria2c 16x, Cookies, Subtitles & 1-click .bat script export.",
       "gecko_id": "ytdlp-companion-cli-studio@amritraj-prosuite.dev",
       "edge_product_id": "",
-      "firefox_url": "",
+      "firefox_url": "https://addons.mozilla.org/en-US/firefox/addon/ytdlp-companion-cli-studio/",
       "edge_url": "",
       "edge_status": "awaiting_product_id",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "211",
@@ -3489,10 +3489,10 @@
       "short_description": "Strip Ads & Sidebars Before Printing or Saving PDF. Fast, private, zero-bloat browser workstation.",
       "gecko_id": "print-friendly-clean-pdf@amritraj-prosuite.dev",
       "edge_product_id": "",
-      "firefox_url": "",
+      "firefox_url": "https://addons.mozilla.org/en-US/firefox/addon/print-friendly-clean-pdf/",
       "edge_url": "",
       "edge_status": "awaiting_product_id",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "219",
@@ -3841,10 +3841,10 @@
       "short_description": "1-Click Close All Duplicate Tabs & Free Memory. Fast, private, zero-bloat browser workstation.",
       "gecko_id": "duplicate-tab-zapper-pro@amritraj-prosuite.dev",
       "edge_product_id": "",
-      "firefox_url": "",
+      "firefox_url": "https://addons.mozilla.org/en-US/firefox/addon/duplicate-tab-zapper-pro/",
       "edge_url": "",
       "edge_status": "awaiting_product_id",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "241",

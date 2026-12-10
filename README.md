@@ -3,7 +3,7 @@
 **1 Master Key unlocks every extension below forever — Zero Subscriptions.**
 
 <!-- LIVE_RELEASES_START -->
-### Live Multi-Store Releases (53 Firefox / 1 Microsoft Edge)
+### Live Multi-Store Releases (58 Firefox / 1 Microsoft Edge)
 
 | ID | Extension | Category | Firefox Store | Microsoft Edge |
 | :--- | :--- | :--- | :--- | :--- |
@@ -36,8 +36,10 @@
 | `144` | **MTF 15m 1h 4h Dominance Candle HUD** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/mtf-dominance-candle-scanner/) | Awaiting Shell |
 | `161` | **Koala Store Spy & Catalog Inspector** | `Shopping` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/koala-store-spy-inspector/) | Awaiting Shell |
 | `162` | **Shopify Products JSON & Variant Spy** | `Shopping` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/shopify-products-json-spy/) | Awaiting Shell |
+| `163` | **FBA Margin & Breakeven ROAS Calculator** | `Shopping` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/amazon-fba-margin-inspector/) | Awaiting Shell |
 | `181` | **CSS Peeper Live Element Inspector** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/css-peeper-hover-inspector/) | Awaiting Shell |
 | `182` | **GoFullPage Scroll & Stitch Capture** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/gofullpage-canvas-capture/) | Awaiting Shell |
+| `183` | **Wappalyzer-Lite Tech Stack Auditor** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/wappalyzer-tech-stack-spy/) | Awaiting Shell |
 | `201` | **IDM Turbo 8x Download Manager Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/idm-turbo-download-manager/) | Awaiting Shell |
 | `202` | **HLS M3U8 Stream & TS Merger Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/hls-m3u8-stream-merger/) | Awaiting Shell |
 | `203` | **Chrono Queue & Speed Manager Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/chrono-smart-download-manager/) | Awaiting Shell |
@@ -47,6 +49,7 @@
 | `207` | **Web Video MP4 & Clip Sniffer Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/web-mp4-social-video-sniffer/) | Awaiting Shell |
 | `208` | **PDF Doc & Ebook Batch Harvester Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/document-pdf-ebook-harvester/) | Awaiting Shell |
 | `209` | **Blob Stream Live DVR Recorder Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/blob-stream-live-dvr-recorder/) | Awaiting Shell |
+| `210` | **yt-dlp 4K Playlist & Aria2c Studio** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/ytdlp-companion-cli-studio/) | Awaiting Shell |
 | `211` | **Ultra Dark Mode & Night Shift Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/ultra-dark-mode-night-pro/) | Awaiting Shell |
 | `212` | **Volume Booster 600% & Web Audio Equalizer Pro** | `Photos` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/volume-booster-eq-pro/) | Awaiting Shell |
 | `213` | **YouTube Sponsor Skipper & Cinema Enhancer Pro** | `Photos` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/yt-sponsor-skipper-cinema/) | Awaiting Shell |
@@ -54,8 +57,10 @@
 | `215` | **Universal Copy & Right-Click Unlocker Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/universal-copy-unlocker/) | Awaiting Shell |
 | `216` | **Smart Page Summarizer Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/smart-page-summarizer-pro/) | Awaiting Shell |
 | `217` | **Clean Article Reader View Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/clean-article-reader-view/) | Awaiting Shell |
+| `218` | **Print Friendly & Clean PDF Saver** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/print-friendly-clean-pdf/) | Awaiting Shell |
 | `238` | **OneTab Memory Saver & Vault Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/onetab-ram-memory-saver/) | Awaiting Shell |
 | `239` | **Session Vault & Crash Restore Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/session-buddy-vault-pro/) | Awaiting Shell |
+| `240` | **Duplicate Tab Zapper & Cleaner** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/duplicate-tab-zapper-pro/) | Awaiting Shell |
 | `259` | **GDPR Cookie Banner Auto-Zapper Pro** | `Privacy` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/gdpr-cookie-banner-zapper/) | Awaiting Shell |
 | `260` | **ClearURLs & UTM Link Cleaner Pro** | `Privacy` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/clearurls-utm-link-cleaner/) | Awaiting Shell |
 | `280` | **Full-Page Scroll Screenshot Pro** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/fullpage-png-screenshot-pro/) | Awaiting Shell |
