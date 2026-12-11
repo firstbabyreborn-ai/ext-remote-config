@@ -1,8 +1,8 @@
 {
   "schema_version": "2.1.0",
-  "updated_at": "2026-12-10T12:30:22.320074+00:00",
+  "updated_at": "2026-12-11T03:20:58.940324+00:00",
   "total_extensions": 300,
-  "live_firefox_count": 58,
+  "live_firefox_count": 63,
   "live_edge_count": 1,
   "catalog_hub_url": "https://github.com/firstbabyreborn-ai/ext-remote-config#pro-suite-catalog",
   "extensions": [
@@ -81,10 +81,10 @@
       "short_description": "Resize photos and graphics by exact pixel dimensions or aspect ratio with high quality canvas interpolation.",
       "gecko_id": "bulk-image-resizer@amritraj-prosuite.dev",
       "edge_product_id": "",
-      "firefox_url": "",
+      "firefox_url": "https://addons.mozilla.org/en-US/firefox/addon/bulk-image-resizer/",
       "edge_url": "",
       "edge_status": "awaiting_product_id",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "006",
@@ -401,10 +401,10 @@
       "short_description": "Enhance deep bass frequencies and crisp trebles on YouTube, Spotify web, and Netflix with real-time EQ.",
       "gecko_id": "bass-booster-equalizer-pro@amritraj-prosuite.dev",
       "edge_product_id": "",
-      "firefox_url": "",
+      "firefox_url": "https://addons.mozilla.org/en-US/firefox/addon/bass-booster-equalizer-pro/",
       "edge_url": "",
       "edge_status": "awaiting_product_id",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "026",
@@ -721,10 +721,10 @@
       "short_description": "Audit title, description, canonical link, OpenGraph social cards, and heading hierarchy in real time.",
       "gecko_id": "seo-meta-tag-inspector@amritraj-prosuite.dev",
       "edge_product_id": "",
-      "firefox_url": "",
+      "firefox_url": "https://addons.mozilla.org/en-US/firefox/addon/seo-meta-tag-inspector-045/",
       "edge_url": "",
       "edge_status": "awaiting_product_id",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "046",
@@ -4177,10 +4177,10 @@
       "short_description": "Wipe LocalStorage, SessionStorage & Site Cookies. Fast, private, zero-bloat browser workstation.",
       "gecko_id": "one-click-site-data-nuke@amritraj-prosuite.dev",
       "edge_product_id": "",
-      "firefox_url": "",
+      "firefox_url": "https://addons.mozilla.org/en-US/firefox/addon/one-click-site-data-nuke/",
       "edge_url": "",
       "edge_status": "awaiting_product_id",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "262",
@@ -4513,10 +4513,10 @@
       "short_description": "Inspect Exact Font Families, Weights & Sizes Instantly. Fast, private, zero-bloat browser workstation.",
       "gecko_id": "whatfont-live-type-finder@amritraj-prosuite.dev",
       "edge_product_id": "",
-      "firefox_url": "",
+      "firefox_url": "https://addons.mozilla.org/en-US/firefox/addon/whatfont-live-type-finder/",
       "edge_url": "",
       "edge_status": "awaiting_product_id",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "283",
