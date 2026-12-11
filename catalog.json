@@ -4817,8 +4817,8 @@
     "schedule_days": 180,
     "publisher": "firstbabyreborn-ai",
     "registry_url": "https://open-vsx.org/publisher/firstbabyreborn-ai",
-    "published_count": 168,
-    "current_autopilot_day": 29,
+    "published_count": 174,
+    "current_autopilot_day": 30,
     "extensions": [
       {
         "id": "0001",
@@ -4978,9 +4978,9 @@
         "slug": "token-counter-phi3",
         "displayName": "Phi3 - AI Prompt Compressors & Tokenizers",
         "niche": "AI, LLM & Cursor Workspace Engineering",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/token-counter-phi3",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0019",
@@ -5878,9 +5878,9 @@
         "slug": "pine-volatility-chaikin-vol",
         "displayName": "Chaikin Vol - Pine Script v5 Volatility & Bands",
         "niche": "Quant, Pine Script v5 & Algorithmic Trading",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/pine-volatility-chaikin-vol",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0119",
@@ -6778,9 +6778,9 @@
         "slug": "shadcn-scaffold-toast-notify",
         "displayName": "Toast Notify - shadcn/ui & Radix Component Scaffolders",
         "niche": "Modern Frontend, Tailwind & CSS Systems",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/shadcn-scaffold-toast-notify",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0219",
@@ -7678,9 +7678,9 @@
         "slug": "docker-compose-vault-consul",
         "displayName": "Vault Consul - Production Docker Compose Multi-Service Stacks",
         "niche": "DevOps, Containers, Kubernetes & CI/CD",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/docker-compose-vault-consul",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0319",
@@ -12169,9 +12169,9 @@
         "slug": "conventional-git-test-unit-coverage",
         "displayName": "Test Unit Coverage - Conventional Commits v1.0.0 & Gitmoji Generators",
         "niche": "Advanced Git, Branching & Code Review Workflows",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/conventional-git-test-unit-coverage",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0818",
@@ -13069,9 +13069,9 @@
         "slug": "playwright-e2e-screenshot-visual-diff",
         "displayName": "Screenshot Visual Diff - Playwright & Cypress E2E Browser Test Case Forges",
         "niche": "Testing, Benchmarking, Performance & DevTools",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/playwright-e2e-screenshot-visual-diff",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0918",
@@ -13821,7 +13821,7 @@
         "status": "SCHEDULED"
       }
     ],
-    "updated_at": "2026-12-10T12:33:39.101735+00:00"
+    "updated_at": "2026-12-11T03:24:14.701159+00:00"
   },
   "reborn_edge_apis_1000": {
     "total_apis": 1000,
