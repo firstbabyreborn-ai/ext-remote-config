@@ -4817,8 +4817,8 @@
     "schedule_days": 180,
     "publisher": "firstbabyreborn-ai",
     "registry_url": "https://open-vsx.org/publisher/firstbabyreborn-ai",
-    "published_count": 174,
-    "current_autopilot_day": 30,
+    "published_count": 180,
+    "current_autopilot_day": 31,
     "extensions": [
       {
         "id": "0001",
@@ -8578,9 +8578,9 @@
         "slug": "jwt-verify-refresh-token-loop",
         "displayName": "Refresh Token Loop - JWT Token Decoders & Signature Verifiers",
         "niche": "Security, Secret Scanning & Auth Engineering",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/jwt-verify-refresh-token-loop",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0419",
@@ -9478,9 +9478,9 @@
         "slug": "mysql-opt-fulltext-search-mysql",
         "displayName": "Fulltext Search Mysql - MySQL / MariaDB Schema Migration & Indices",
         "niche": "Backend, Database & SQL Optimization",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/mysql-opt-fulltext-search-mysql",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0519",
@@ -10378,9 +10378,9 @@
         "slug": "openapi-spec-oneof-anyof-schemas",
         "displayName": "Oneof Anyof Schemas - OpenAPI 3.0 / Swagger Spec Generators",
         "niche": "REST, GraphQL, gRPC & API Client Engineering",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/openapi-spec-oneof-anyof-schemas",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0619",
@@ -11278,9 +11278,9 @@
         "slug": "json-to-pydantic-pydantic-computed-field",
         "displayName": "Pydantic Computed Field - JSON to Python Pydantic v2 BaseModels",
         "niche": "Data Serialization, Schema Validation & Types",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/json-to-pydantic-pydantic-computed-field",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0719",
@@ -12178,9 +12178,9 @@
         "slug": "conventional-git-style-format-lint",
         "displayName": "Style Format Lint - Conventional Commits v1.0.0 & Gitmoji Generators",
         "niche": "Advanced Git, Branching & Code Review Workflows",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/conventional-git-style-format-lint",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0819",
@@ -13078,9 +13078,9 @@
         "slug": "playwright-e2e-mobile-device-context",
         "displayName": "Mobile Device Context - Playwright & Cypress E2E Browser Test Case Forges",
         "niche": "Testing, Benchmarking, Performance & DevTools",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/playwright-e2e-mobile-device-context",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0919",
@@ -13821,7 +13821,7 @@
         "status": "SCHEDULED"
       }
     ],
-    "updated_at": "2026-12-11T04:59:54.080596+00:00"
+    "updated_at": "2026-12-12T05:16:46.899914+00:00"
   },
   "reborn_edge_apis_1000": {
     "total_apis": 1000,
