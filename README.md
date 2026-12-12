@@ -3,7 +3,7 @@
 **1 Master Key unlocks every extension below forever — Zero Subscriptions.**
 
 <!-- LIVE_RELEASES_START -->
-### Live Multi-Store Releases (63 Firefox / 1 Microsoft Edge)
+### Live Multi-Store Releases (68 Firefox / 1 Microsoft Edge)
 
 | ID | Extension | Category | Firefox Store | Microsoft Edge |
 | :--- | :--- | :--- | :--- | :--- |
@@ -25,18 +25,23 @@
 | `061` | **Gold XAU/USD Lot & Risk Calc** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/gold-xauusd-lot-calculator/) | Awaiting Shell |
 | `062` | **Crypto Futures Liquidation Calc** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/crypto-futures-liquidation-cal/) | Awaiting Shell |
 | `063` | **Prop-Firm Drawdown & Risk Guard** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/prop-firm-drawdown-tracker/) | Awaiting Shell |
+| `064` | **SaaS Margin & Stripe Fee Calc** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/saas-mrr-stripe-fee-calculator/) | Awaiting Shell |
 | `081` | **JSON to CSV Converter Pro** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/json-to-csv-converter-pro/) | Awaiting Shell |
 | `082` | **JWT Token Debugger & Inspector** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/jwt-token-debugger-decoder/) | Awaiting Shell |
+| `083` | **UTF-8 Base64 & URL Encoder** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/utf8-base64-url-encoder/) | Awaiting Shell |
 | `101` | **AI Sidebar Copilot Pro - Instant Summary** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/ai-sidebar-copilot-pro/) | Awaiting Shell |
 | `102` | **HARPA Web Copilot & Page Analyzer HUD** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/harpa-web-automation-hud/) | Awaiting Shell |
 | `103` | **Compose AI Email & Reply Drafter Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/compose-ai-email-drafter/) | Awaiting Shell |
+| `104` | **Highlight Text Summarizer & TLDR HUD** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/highlight-text-summarizer/) | Awaiting Shell |
 | `121` | **Instant AutoPager Data Harvester Pro** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/instant-autopager-scraper/) | Awaiting Shell |
 | `122` | **Maps & Directory Lead Harvester HUD** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/google-maps-lead-harvester/) | Awaiting Shell |
 | `123` | **Infinite Scroll Table & Feed Scraper** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/infinite-scroll-web-scraper/) | Awaiting Shell |
+| `124` | **RFC-5322 Email & Phone Lead Miner Pro** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/rfc5322-email-phone-miner/) | Awaiting Shell |
 | `141` | **TradingView Pro Cockpit HUD Overlay** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/tradingview-cockpit-hud-pro/) | Awaiting Shell |
 | `142` | **Gold XAUUSD Live Chart Lot & RR HUD** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/gold-xauusd-chart-hud/) | Awaiting Shell |
 | `143` | **Prop Firm Daily Drawdown Guard HUD** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/prop-firm-drawdown-hud/) | Awaiting Shell |
 | `144` | **MTF 15m 1h 4h Dominance Candle HUD** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/mtf-dominance-candle-scanner/) | Awaiting Shell |
+| `145` | **1:1.5 vs 1:2 Risk Reward Chart HUD** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/rr-expectancy-simulator-hud/) | Awaiting Shell |
 | `161` | **Koala Store Spy & Catalog Inspector** | `Shopping` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/koala-store-spy-inspector/) | Awaiting Shell |
 | `162` | **Shopify Products JSON & Variant Spy** | `Shopping` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/shopify-products-json-spy/) | Awaiting Shell |
 | `163` | **FBA Margin & Breakeven ROAS Calculator** | `Shopping` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/amazon-fba-margin-inspector/) | Awaiting Shell |
