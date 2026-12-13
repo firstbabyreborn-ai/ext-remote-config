@@ -4817,8 +4817,8 @@
     "schedule_days": 180,
     "publisher": "firstbabyreborn-ai",
     "registry_url": "https://open-vsx.org/publisher/firstbabyreborn-ai",
-    "published_count": 180,
-    "current_autopilot_day": 31,
+    "published_count": 186,
+    "current_autopilot_day": 32,
     "extensions": [
       {
         "id": "0001",
@@ -4987,9 +4987,9 @@
         "slug": "token-counter-commandr",
         "displayName": "Commandr - AI Prompt Compressors & Tokenizers",
         "niche": "AI, LLM & Cursor Workspace Engineering",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/token-counter-commandr",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0020",
@@ -5887,9 +5887,9 @@
         "slug": "pine-volatility-ulcer-index",
         "displayName": "Ulcer Index - Pine Script v5 Volatility & Bands",
         "niche": "Quant, Pine Script v5 & Algorithmic Trading",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/pine-volatility-ulcer-index",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0120",
@@ -6787,9 +6787,9 @@
         "slug": "shadcn-scaffold-avatar-badge",
         "displayName": "Avatar Badge - shadcn/ui & Radix Component Scaffolders",
         "niche": "Modern Frontend, Tailwind & CSS Systems",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/shadcn-scaffold-avatar-badge",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0220",
@@ -7687,9 +7687,9 @@
         "slug": "docker-compose-traefik-proxy",
         "displayName": "Traefik Proxy - Production Docker Compose Multi-Service Stacks",
         "niche": "DevOps, Containers, Kubernetes & CI/CD",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/docker-compose-traefik-proxy",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0320",
@@ -8587,9 +8587,9 @@
         "slug": "jwt-verify-token-blacklist",
         "displayName": "Token Blacklist - JWT Token Decoders & Signature Verifiers",
         "niche": "Security, Secret Scanning & Auth Engineering",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/jwt-verify-token-blacklist",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0420",
@@ -9487,9 +9487,9 @@
         "slug": "mysql-opt-uuid-binary16-mysql",
         "displayName": "Uuid Binary16 Mysql - MySQL / MariaDB Schema Migration & Indices",
         "niche": "Backend, Database & SQL Optimization",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/mysql-opt-uuid-binary16-mysql",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0520",
@@ -13821,7 +13821,7 @@
         "status": "SCHEDULED"
       }
     ],
-    "updated_at": "2026-12-12T16:16:25.355811+00:00"
+    "updated_at": "2026-12-13T04:17:11.153855+00:00"
   },
   "reborn_edge_apis_1000": {
     "total_apis": 1000,
