@@ -3,7 +3,7 @@
 **1 Master Key unlocks every extension below forever — Zero Subscriptions.**
 
 <!-- LIVE_RELEASES_START -->
-### Live Multi-Store Releases (68 Firefox / 1 Microsoft Edge)
+### Live Multi-Store Releases (70 Firefox / 1 Microsoft Edge)
 
 | ID | Extension | Category | Firefox Store | Microsoft Edge |
 | :--- | :--- | :--- | :--- | :--- |
@@ -45,9 +45,11 @@
 | `161` | **Koala Store Spy & Catalog Inspector** | `Shopping` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/koala-store-spy-inspector/) | Awaiting Shell |
 | `162` | **Shopify Products JSON & Variant Spy** | `Shopping` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/shopify-products-json-spy/) | Awaiting Shell |
 | `163` | **FBA Margin & Breakeven ROAS Calculator** | `Shopping` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/amazon-fba-margin-inspector/) | Awaiting Shell |
+| `164` | **Store Price History & Drop Tracker** | `Shopping` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/keepa-lite-price-tracker/) | Awaiting Shell |
 | `181` | **CSS Peeper Live Element Inspector** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/css-peeper-hover-inspector/) | Awaiting Shell |
 | `182` | **GoFullPage Scroll & Stitch Capture** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/gofullpage-canvas-capture/) | Awaiting Shell |
 | `183` | **Wappalyzer-Lite Tech Stack Auditor** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/wappalyzer-tech-stack-spy/) | Awaiting Shell |
+| `184` | **Brand Color Palette & HEX Extractor** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/brand-color-palette-peeper/) | Awaiting Shell |
 | `201` | **IDM Turbo 8x Download Manager Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/idm-turbo-download-manager/) | Awaiting Shell |
 | `202` | **HLS M3U8 Stream & TS Merger Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/hls-m3u8-stream-merger/) | Awaiting Shell |
 | `203` | **Chrono Queue & Speed Manager Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/chrono-smart-download-manager/) | Awaiting Shell |

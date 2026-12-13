@@ -1,8 +1,8 @@
 {
   "schema_version": "2.1.0",
-  "updated_at": "2026-12-12T16:11:35.901656+00:00",
+  "updated_at": "2026-12-13T04:14:30.922880+00:00",
   "total_extensions": 300,
-  "live_firefox_count": 68,
+  "live_firefox_count": 70,
   "live_edge_count": 1,
   "catalog_hub_url": "https://github.com/firstbabyreborn-ai/ext-remote-config#pro-suite-catalog",
   "extensions": [
@@ -2625,10 +2625,10 @@
       "short_description": "Automatically snapshot product prices in local storage to spot real price drops & discounts.",
       "gecko_id": "keepa-lite-price-tracker@amritraj-prosuite.dev",
       "edge_product_id": "",
-      "firefox_url": "",
+      "firefox_url": "https://addons.mozilla.org/en-US/firefox/addon/keepa-lite-price-tracker/",
       "edge_url": "",
       "edge_status": "awaiting_product_id",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "165",
@@ -2945,10 +2945,10 @@
       "short_description": "Extract ranked HEX/RGB site color palettes & active font stacks with 1-click swatch copy.",
       "gecko_id": "brand-color-palette-peeper@amritraj-prosuite.dev",
       "edge_product_id": "",
-      "firefox_url": "",
+      "firefox_url": "https://addons.mozilla.org/en-US/firefox/addon/brand-color-palette-peeper/",
       "edge_url": "",
       "edge_status": "awaiting_product_id",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "185",
