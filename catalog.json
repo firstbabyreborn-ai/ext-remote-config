@@ -4817,8 +4817,8 @@
     "schedule_days": 180,
     "publisher": "firstbabyreborn-ai",
     "registry_url": "https://open-vsx.org/publisher/firstbabyreborn-ai",
-    "published_count": 186,
-    "current_autopilot_day": 32,
+    "published_count": 192,
+    "current_autopilot_day": 33,
     "extensions": [
       {
         "id": "0001",
@@ -4996,9 +4996,9 @@
         "slug": "token-counter-bpe",
         "displayName": "Bpe - AI Prompt Compressors & Tokenizers",
         "niche": "AI, LLM & Cursor Workspace Engineering",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/token-counter-bpe",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0021",
@@ -5896,9 +5896,9 @@
         "slug": "pine-volatility-mass-index",
         "displayName": "Mass Index - Pine Script v5 Volatility & Bands",
         "niche": "Quant, Pine Script v5 & Algorithmic Trading",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/pine-volatility-mass-index",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0121",
@@ -10387,9 +10387,9 @@
         "slug": "openapi-spec-servers-env-matrix",
         "displayName": "Servers Env Matrix - OpenAPI 3.0 / Swagger Spec Generators",
         "niche": "REST, GraphQL, gRPC & API Client Engineering",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/openapi-spec-servers-env-matrix",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0620",
@@ -11287,9 +11287,9 @@
         "slug": "json-to-pydantic-pydantic-custom-types",
         "displayName": "Pydantic Custom Types - JSON to Python Pydantic v2 BaseModels",
         "niche": "Data Serialization, Schema Validation & Types",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/json-to-pydantic-pydantic-custom-types",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0720",
@@ -12187,9 +12187,9 @@
         "slug": "conventional-git-ci-workflow-actions",
         "displayName": "Ci Workflow Actions - Conventional Commits v1.0.0 & Gitmoji Generators",
         "niche": "Advanced Git, Branching & Code Review Workflows",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/conventional-git-ci-workflow-actions",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0820",
@@ -13087,9 +13087,9 @@
         "slug": "playwright-e2e-trace-viewer-record",
         "displayName": "Trace Viewer Record - Playwright & Cypress E2E Browser Test Case Forges",
         "niche": "Testing, Benchmarking, Performance & DevTools",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/playwright-e2e-trace-viewer-record",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0920",
@@ -13821,7 +13821,7 @@
         "status": "SCHEDULED"
       }
     ],
-    "updated_at": "2026-12-13T12:47:34.133726+00:00"
+    "updated_at": "2026-12-14T03:20:56.198822+00:00"
   },
   "reborn_edge_apis_1000": {
     "total_apis": 1000,
