@@ -13826,10 +13826,10 @@
   "reborn_edge_apis_1000": {
     "total_apis": 1000,
     "schedule_days": 200,
-    "published_count": 155,
-    "current_autopilot_day": 32,
+    "published_count": 160,
+    "current_autopilot_day": 33,
     "base_domain": "cccarlogen.workers.dev",
-    "updated_at": "2026-12-13T12:47:50.254203+00:00",
+    "updated_at": "2026-12-14T03:21:31.584675+00:00",
     "apis": [
       {
         "id": "0001",
@@ -15231,45 +15231,45 @@
         "slug": "http-redirect-security-06",
         "title": "HTTP Redirect & Security Header Auditor #06",
         "category": "Live Web, Scraping & SEO Intelligence",
-        "is_published": false,
+        "is_published": true,
         "endpoint_url": "https://reborn-edge-04.cccarlogen.workers.dev/v1/http-redirect-security-06",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0157",
         "slug": "http-redirect-security-07",
         "title": "HTTP Redirect & Security Header Auditor #07",
         "category": "Live Web, Scraping & SEO Intelligence",
-        "is_published": false,
+        "is_published": true,
         "endpoint_url": "https://reborn-edge-04.cccarlogen.workers.dev/v1/http-redirect-security-07",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0158",
         "slug": "http-redirect-security-08",
         "title": "HTTP Redirect & Security Header Auditor #08",
         "category": "Live Web, Scraping & SEO Intelligence",
-        "is_published": false,
+        "is_published": true,
         "endpoint_url": "https://reborn-edge-04.cccarlogen.workers.dev/v1/http-redirect-security-08",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0159",
         "slug": "http-redirect-security-09",
         "title": "HTTP Redirect & Security Header Auditor #09",
         "category": "Live Web, Scraping & SEO Intelligence",
-        "is_published": false,
+        "is_published": true,
         "endpoint_url": "https://reborn-edge-04.cccarlogen.workers.dev/v1/http-redirect-security-09",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0160",
         "slug": "http-redirect-security-10",
         "title": "HTTP Redirect & Security Header Auditor #10",
         "category": "Live Web, Scraping & SEO Intelligence",
-        "is_published": false,
+        "is_published": true,
         "endpoint_url": "https://reborn-edge-04.cccarlogen.workers.dev/v1/http-redirect-security-10",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0161",
