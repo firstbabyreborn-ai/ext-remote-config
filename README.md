@@ -3,7 +3,7 @@
 **1 Master Key unlocks every extension below forever — Zero Subscriptions.**
 
 <!-- LIVE_RELEASES_START -->
-### Live Multi-Store Releases (70 Firefox / 1 Microsoft Edge)
+### Live Multi-Store Releases (75 Firefox / 1 Microsoft Edge)
 
 | ID | Extension | Category | Firefox Store | Microsoft Edge |
 | :--- | :--- | :--- | :--- | :--- |
@@ -17,11 +17,13 @@
 | `023` | **Video Frame Grabber HD** | `Photos` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/video-screenshot-frame-grabber/) | Awaiting Shell |
 | `024` | **A-B Loop Video Repeater** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/ab-loop-video-repeater/) | Awaiting Shell |
 | `025` | **Bass Booster & Equalizer Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/bass-booster-equalizer-pro/) | Awaiting Shell |
+| `026` | **Podcast Speed Master** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/podcast-speed-master/) | Awaiting Shell |
 | `041` | **HTML Table to CSV & Excel Exporter** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/html-table-to-csv-exporter/) | Awaiting Shell |
 | `042` | **Email & Lead Harvester Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/email-lead-harvester-pro/) | Awaiting Shell |
 | `043` | **Bulk Image URL Harvester** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/bulk-image-url-harvester/) | Awaiting Shell |
 | `044` | **Broken Link & Anchor Auditor** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/broken-link-anchor-checker/) | Awaiting Shell |
 | `045` | **SEO Meta Tag & OG Inspector** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/seo-meta-tag-inspector-045/) | Awaiting Shell |
+| `046` | **Webpage Table to JSON Scraper** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/webpage-table-to-json/) | Awaiting Shell |
 | `061` | **Gold XAU/USD Lot & Risk Calc** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/gold-xauusd-lot-calculator/) | Awaiting Shell |
 | `062` | **Crypto Futures Liquidation Calc** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/crypto-futures-liquidation-cal/) | Awaiting Shell |
 | `063` | **Prop-Firm Drawdown & Risk Guard** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/prop-firm-drawdown-tracker/) | Awaiting Shell |
@@ -68,12 +70,15 @@
 | `216` | **Smart Page Summarizer Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/smart-page-summarizer-pro/) | Awaiting Shell |
 | `217` | **Clean Article Reader View Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/clean-article-reader-view/) | Awaiting Shell |
 | `218` | **Print Friendly & Clean PDF Saver** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/print-friendly-clean-pdf/) | Awaiting Shell |
+| `219` | **Bionic Focus & ADHD Speed Reader** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/bionic-focus-speed-reader/) | Awaiting Shell |
 | `238` | **OneTab Memory Saver & Vault Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/onetab-ram-memory-saver/) | Awaiting Shell |
 | `239` | **Session Vault & Crash Restore Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/session-buddy-vault-pro/) | Awaiting Shell |
 | `240` | **Duplicate Tab Zapper & Cleaner** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/duplicate-tab-zapper-pro/) | Awaiting Shell |
+| `241` | **Smart Tab Auto-Refresher & Monitor** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/smart-tab-auto-refresher/) | Awaiting Shell |
 | `259` | **GDPR Cookie Banner Auto-Zapper Pro** | `Privacy` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/gdpr-cookie-banner-zapper/) | Awaiting Shell |
 | `260` | **ClearURLs & UTM Link Cleaner Pro** | `Privacy` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/clearurls-utm-link-cleaner/) | Awaiting Shell |
 | `261` | **1-Click Site Cookie & Storage Nuke** | `Privacy` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/one-click-site-data-nuke/) | Awaiting Shell |
+| `262` | **Website Tracker & Privacy Auditor** | `Privacy` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/page-tracker-privacy-score/) | Awaiting Shell |
 | `280` | **Full-Page Scroll Screenshot Pro** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/fullpage-png-screenshot-pro/) | Awaiting Shell |
 | `281` | **SVG Gobbler & Vector Icon Ripper** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/svg-gobbler-vector-ripper/) | Awaiting Shell |
 | `282` | **Live Font & Typography Inspector** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/whatfont-live-type-finder/) | Awaiting Shell |
