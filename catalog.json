@@ -1,8 +1,8 @@
 {
   "schema_version": "2.1.0",
-  "updated_at": "2026-12-14T15:30:22.241034+00:00",
+  "updated_at": "2026-12-15T03:55:37.822051+00:00",
   "total_extensions": 300,
-  "live_firefox_count": 75,
+  "live_firefox_count": 80,
   "live_edge_count": 1,
   "catalog_hub_url": "https://github.com/firstbabyreborn-ai/ext-remote-config#pro-suite-catalog",
   "extensions": [
@@ -97,10 +97,10 @@
       "short_description": "Speed up websites by converting JPG and JPEG photos to ultra-compact WebP format right in your browser.",
       "gecko_id": "jpg-to-webp-converter@amritraj-prosuite.dev",
       "edge_product_id": "",
-      "firefox_url": "",
+      "firefox_url": "https://addons.mozilla.org/en-US/firefox/addon/jpg-to-webp-converter/",
       "edge_url": "",
       "edge_status": "awaiting_product_id",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "007",
@@ -1041,10 +1041,10 @@
       "short_description": "Project long term compound interest returns, recurring monthly deposits, and investment wealth growth curves.",
       "gecko_id": "compound-growth-wealth-projector@amritraj-prosuite.dev",
       "edge_product_id": "",
-      "firefox_url": "",
+      "firefox_url": "https://addons.mozilla.org/en-US/firefox/addon/compound-growth-wealth-project/",
       "edge_url": "",
       "edge_status": "awaiting_product_id",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "066",
@@ -1345,10 +1345,10 @@
       "short_description": "Test and debug regular expressions with live match highlights, capture groups, and global/multiline flags.",
       "gecko_id": "regex-tester-pattern-matcher@amritraj-prosuite.dev",
       "edge_product_id": "",
-      "firefox_url": "",
+      "firefox_url": "https://addons.mozilla.org/en-US/firefox/addon/regex-tester-pattern-matcher/",
       "edge_url": "",
       "edge_status": "awaiting_product_id",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "085",
@@ -1681,10 +1681,10 @@
       "short_description": "Rewrite drafts into Executive, Concise, Casual, or Persuasive voices directly in your tab HUD.",
       "gecko_id": "tone-rewriter-sidebar-pro@amritraj-prosuite.dev",
       "edge_product_id": "",
-      "firefox_url": "",
+      "firefox_url": "https://addons.mozilla.org/en-US/firefox/addon/tone-rewriter-sidebar-pro/",
       "edge_url": "",
       "edge_status": "awaiting_product_id",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "106",
@@ -4529,10 +4529,10 @@
       "short_description": "Pick Pixel HEX Colors, Page Swatches & AAA Contrast. Fast, private, zero-bloat browser workstation.",
       "gecko_id": "eyedropper-wcag-color-pro@amritraj-prosuite.dev",
       "edge_product_id": "",
-      "firefox_url": "",
+      "firefox_url": "https://addons.mozilla.org/en-US/firefox/addon/eyedropper-wcag-color-pro/",
       "edge_url": "",
       "edge_status": "awaiting_product_id",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "284",
