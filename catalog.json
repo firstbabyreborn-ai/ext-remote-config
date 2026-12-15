@@ -4817,8 +4817,8 @@
     "schedule_days": 180,
     "publisher": "firstbabyreborn-ai",
     "registry_url": "https://open-vsx.org/publisher/firstbabyreborn-ai",
-    "published_count": 192,
-    "current_autopilot_day": 33,
+    "published_count": 198,
+    "current_autopilot_day": 34,
     "extensions": [
       {
         "id": "0001",
@@ -6796,9 +6796,9 @@
         "slug": "shadcn-scaffold-sheet-drawer",
         "displayName": "Sheet Drawer - shadcn/ui & Radix Component Scaffolders",
         "niche": "Modern Frontend, Tailwind & CSS Systems",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/shadcn-scaffold-sheet-drawer",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0221",
@@ -7696,9 +7696,9 @@
         "slug": "docker-compose-supa-stack",
         "displayName": "Supa Stack - Production Docker Compose Multi-Service Stacks",
         "niche": "DevOps, Containers, Kubernetes & CI/CD",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/docker-compose-supa-stack",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0321",
@@ -8596,9 +8596,9 @@
         "slug": "jwt-verify-stateless-auth",
         "displayName": "Stateless Auth - JWT Token Decoders & Signature Verifiers",
         "niche": "Security, Secret Scanning & Auth Engineering",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/jwt-verify-stateless-auth",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0421",
@@ -9496,9 +9496,9 @@
         "slug": "mysql-opt-generated-columns",
         "displayName": "Generated Columns - MySQL / MariaDB Schema Migration & Indices",
         "niche": "Backend, Database & SQL Optimization",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/mysql-opt-generated-columns",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0521",
@@ -10396,9 +10396,9 @@
         "slug": "openapi-spec-markdown-doc-export",
         "displayName": "Markdown Doc Export - OpenAPI 3.0 / Swagger Spec Generators",
         "niche": "REST, GraphQL, gRPC & API Client Engineering",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/openapi-spec-markdown-doc-export",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0621",
@@ -11296,9 +11296,9 @@
         "slug": "json-to-pydantic-pydantic-to-dict-json",
         "displayName": "Pydantic To Dict Json - JSON to Python Pydantic v2 BaseModels",
         "niche": "Data Serialization, Schema Validation & Types",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/json-to-pydantic-pydantic-to-dict-json",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0721",
@@ -13821,7 +13821,7 @@
         "status": "SCHEDULED"
       }
     ],
-    "updated_at": "2026-12-14T15:32:22.074584+00:00"
+    "updated_at": "2026-12-15T03:58:37.876479+00:00"
   },
   "reborn_edge_apis_1000": {
     "total_apis": 1000,
