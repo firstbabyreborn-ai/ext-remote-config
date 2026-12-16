@@ -3,7 +3,7 @@
 **1 Master Key unlocks every extension below forever — Zero Subscriptions.**
 
 <!-- LIVE_RELEASES_START -->
-### Live Multi-Store Releases (80 Firefox / 1 Microsoft Edge)
+### Live Multi-Store Releases (86 Firefox / 1 Microsoft Edge)
 
 | ID | Extension | Category | Firefox Store | Microsoft Edge |
 | :--- | :--- | :--- | :--- | :--- |
@@ -43,15 +43,18 @@
 | `122` | **Maps & Directory Lead Harvester HUD** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/google-maps-lead-harvester/) | Awaiting Shell |
 | `123` | **Infinite Scroll Table & Feed Scraper** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/infinite-scroll-web-scraper/) | Awaiting Shell |
 | `124` | **RFC-5322 Email & Phone Lead Miner Pro** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/rfc5322-email-phone-miner/) | Awaiting Shell |
+| `125` | **Store Grid Auto-Paginator & CSV Maker** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/ecommerce-catalog-paginator/) | Awaiting Shell |
 | `141` | **TradingView Pro Cockpit HUD Overlay** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/tradingview-cockpit-hud-pro/) | Awaiting Shell |
 | `142` | **Gold XAUUSD Live Chart Lot & RR HUD** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/gold-xauusd-chart-hud/) | Awaiting Shell |
 | `143` | **Prop Firm Daily Drawdown Guard HUD** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/prop-firm-drawdown-hud/) | Awaiting Shell |
 | `144` | **MTF 15m 1h 4h Dominance Candle HUD** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/mtf-dominance-candle-scanner/) | Awaiting Shell |
 | `145` | **1:1.5 vs 1:2 Risk Reward Chart HUD** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/rr-expectancy-simulator-hud/) | Awaiting Shell |
+| `146` | **Double Top & Bottom Checklist HUD** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/double-top-bottom-hud-pro/) | Awaiting Shell |
 | `161` | **Koala Store Spy & Catalog Inspector** | `Shopping` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/koala-store-spy-inspector/) | Awaiting Shell |
 | `162` | **Shopify Products JSON & Variant Spy** | `Shopping` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/shopify-products-json-spy/) | Awaiting Shell |
 | `163` | **FBA Margin & Breakeven ROAS Calculator** | `Shopping` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/amazon-fba-margin-inspector/) | Awaiting Shell |
 | `164` | **Store Price History & Drop Tracker** | `Shopping` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/keepa-lite-price-tracker/) | Awaiting Shell |
+| `165` | **Ad Pixel & Store App Stack Spy** | `Shopping` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/dropship-ad-pixel-detector/) | Awaiting Shell |
 | `181` | **CSS Peeper Live Element Inspector** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/css-peeper-hover-inspector/) | Awaiting Shell |
 | `182` | **GoFullPage Scroll & Stitch Capture** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/gofullpage-canvas-capture/) | Awaiting Shell |
 | `183` | **Wappalyzer-Lite Tech Stack Auditor** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/wappalyzer-tech-stack-spy/) | Awaiting Shell |
@@ -79,14 +82,17 @@
 | `239` | **Session Vault & Crash Restore Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/session-buddy-vault-pro/) | Awaiting Shell |
 | `240` | **Duplicate Tab Zapper & Cleaner** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/duplicate-tab-zapper-pro/) | Awaiting Shell |
 | `241` | **Smart Tab Auto-Refresher & Monitor** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/smart-tab-auto-refresher/) | Awaiting Shell |
+| `242` | **Pomodoro Focus Timer & Tab Guard** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/deep-focus-pomodoro-tabs/) | Awaiting Shell |
 | `259` | **GDPR Cookie Banner Auto-Zapper Pro** | `Privacy` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/gdpr-cookie-banner-zapper/) | Awaiting Shell |
 | `260` | **ClearURLs & UTM Link Cleaner Pro** | `Privacy` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/clearurls-utm-link-cleaner/) | Awaiting Shell |
 | `261` | **1-Click Site Cookie & Storage Nuke** | `Privacy` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/one-click-site-data-nuke/) | Awaiting Shell |
 | `262` | **Website Tracker & Privacy Auditor** | `Privacy` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/page-tracker-privacy-score/) | Awaiting Shell |
+| `263` | **WebCrypto Password & Passphrase Pro** | `Privacy` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/webcrypto-vault-pass-gen/) | Awaiting Shell |
 | `280` | **Full-Page Scroll Screenshot Pro** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/fullpage-png-screenshot-pro/) | Awaiting Shell |
 | `281` | **SVG Gobbler & Vector Icon Ripper** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/svg-gobbler-vector-ripper/) | Awaiting Shell |
 | `282` | **Live Font & Typography Inspector** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/whatfont-live-type-finder/) | Awaiting Shell |
 | `283` | **EyeDropper Palette & WCAG Contrast** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/eyedropper-wcag-color-pro/) | Awaiting Shell |
+| `284` | **CSS Flexbox & Grid Box Outliner** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/pesticide-css-box-outliner/) | Awaiting Shell |
 <!-- LIVE_RELEASES_END -->
 
 

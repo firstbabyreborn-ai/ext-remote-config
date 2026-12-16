@@ -1,8 +1,8 @@
 {
   "schema_version": "2.1.0",
-  "updated_at": "2026-12-15T15:30:23.194450+00:00",
+  "updated_at": "2026-12-16T03:48:08.222175+00:00",
   "total_extensions": 300,
-  "live_firefox_count": 80,
+  "live_firefox_count": 86,
   "live_edge_count": 1,
   "catalog_hub_url": "https://github.com/firstbabyreborn-ai/ext-remote-config#pro-suite-catalog",
   "extensions": [
@@ -2001,10 +2001,10 @@
       "short_description": "Detect product cards with green box highlights, paginate automatically & copy Excel TSV.",
       "gecko_id": "ecommerce-catalog-paginator@amritraj-prosuite.dev",
       "edge_product_id": "",
-      "firefox_url": "",
+      "firefox_url": "https://addons.mozilla.org/en-US/firefox/addon/ecommerce-catalog-paginator/",
       "edge_url": "",
       "edge_status": "awaiting_product_id",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "126",
@@ -2337,10 +2337,10 @@
       "short_description": "Validate M-top & W-bottom necklines alongside 15m/1h/4h confluence before clicking buy/sell.",
       "gecko_id": "double-top-bottom-hud-pro@amritraj-prosuite.dev",
       "edge_product_id": "",
-      "firefox_url": "",
+      "firefox_url": "https://addons.mozilla.org/en-US/firefox/addon/double-top-bottom-hud-pro/",
       "edge_url": "",
       "edge_status": "awaiting_product_id",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "147",
@@ -2641,10 +2641,10 @@
       "short_description": "Detect Meta Pixel, TikTok Pixel, Klaviyo, GA4 & Loox/Judge.me apps on competitor storefronts.",
       "gecko_id": "dropship-ad-pixel-detector@amritraj-prosuite.dev",
       "edge_product_id": "",
-      "firefox_url": "",
+      "firefox_url": "https://addons.mozilla.org/en-US/firefox/addon/dropship-ad-pixel-detector/",
       "edge_url": "",
       "edge_status": "awaiting_product_id",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "166",
@@ -3873,10 +3873,10 @@
       "short_description": "25-Minute Deep Work Sprint Timer + Tab Declutter. Fast, private, zero-bloat browser workstation.",
       "gecko_id": "deep-focus-pomodoro-tabs@amritraj-prosuite.dev",
       "edge_product_id": "",
-      "firefox_url": "",
+      "firefox_url": "https://addons.mozilla.org/en-US/firefox/addon/deep-focus-pomodoro-tabs/",
       "edge_url": "",
       "edge_status": "awaiting_product_id",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "243",
@@ -4209,10 +4209,10 @@
       "short_description": "Offline 256-Bit Password & 6-Word Diceware Generator. Fast, private, zero-bloat browser workstation.",
       "gecko_id": "webcrypto-vault-pass-gen@amritraj-prosuite.dev",
       "edge_product_id": "",
-      "firefox_url": "",
+      "firefox_url": "https://addons.mozilla.org/en-US/firefox/addon/webcrypto-vault-pass-gen/",
       "edge_url": "",
       "edge_status": "awaiting_product_id",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "264",
@@ -4545,10 +4545,10 @@
       "short_description": "1-Click Visual DOM Element Outlines for UI Debugging. Fast, private, zero-bloat browser workstation.",
       "gecko_id": "pesticide-css-box-outliner@amritraj-prosuite.dev",
       "edge_product_id": "",
-      "firefox_url": "",
+      "firefox_url": "https://addons.mozilla.org/en-US/firefox/addon/pesticide-css-box-outliner/",
       "edge_url": "",
       "edge_status": "awaiting_product_id",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "285",
