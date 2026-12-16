@@ -4817,8 +4817,8 @@
     "schedule_days": 180,
     "publisher": "firstbabyreborn-ai",
     "registry_url": "https://open-vsx.org/publisher/firstbabyreborn-ai",
-    "published_count": 198,
-    "current_autopilot_day": 34,
+    "published_count": 204,
+    "current_autopilot_day": 35,
     "extensions": [
       {
         "id": "0001",
@@ -5005,9 +5005,9 @@
         "slug": "rag-chunker-markdown",
         "displayName": "Markdown - RAG & Vector Context Chunkers",
         "niche": "AI, LLM & Cursor Workspace Engineering",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/rag-chunker-markdown",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0022",
@@ -5905,9 +5905,9 @@
         "slug": "pine-smc-fvg-detector",
         "displayName": "Fvg Detector - Pine Script v5 Price Action & Smart Money Concepts",
         "niche": "Quant, Pine Script v5 & Algorithmic Trading",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/pine-smc-fvg-detector",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0122",
@@ -6805,9 +6805,9 @@
         "slug": "grid-flex-holy-grail",
         "displayName": "Holy Grail - CSS Grid & Flexbox Blueprint Generators",
         "niche": "Modern Frontend, Tailwind & CSS Systems",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/grid-flex-holy-grail",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0222",
@@ -7705,9 +7705,9 @@
         "slug": "k8s-manifest-deployment-probes",
         "displayName": "Deployment Probes - Kubernetes Hardened Manifest Builders",
         "niche": "DevOps, Containers, Kubernetes & CI/CD",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/k8s-manifest-deployment-probes",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0322",
@@ -12196,9 +12196,9 @@
         "slug": "conventional-git-breaking-change-exclamation",
         "displayName": "Breaking Change Exclamation - Conventional Commits v1.0.0 & Gitmoji Generators",
         "niche": "Advanced Git, Branching & Code Review Workflows",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/conventional-git-breaking-change-exclamation",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0821",
@@ -13096,9 +13096,9 @@
         "slug": "playwright-e2e-accessibility-axe-core",
         "displayName": "Accessibility Axe Core - Playwright & Cypress E2E Browser Test Case Forges",
         "niche": "Testing, Benchmarking, Performance & DevTools",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/playwright-e2e-accessibility-axe-core",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0921",
@@ -13821,7 +13821,7 @@
         "status": "SCHEDULED"
       }
     ],
-    "updated_at": "2026-12-15T15:32:22.148874+00:00"
+    "updated_at": "2026-12-16T03:50:55.741245+00:00"
   },
   "reborn_edge_apis_1000": {
     "total_apis": 1000,
