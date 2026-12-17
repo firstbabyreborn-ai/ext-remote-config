@@ -1,8 +1,8 @@
 {
   "schema_version": "2.1.0",
-  "updated_at": "2026-12-16T12:30:22.967729+00:00",
+  "updated_at": "2026-12-17T07:42:55.917130+00:00",
   "total_extensions": 300,
-  "live_firefox_count": 86,
+  "live_firefox_count": 87,
   "live_edge_count": 1,
   "catalog_hub_url": "https://github.com/firstbabyreborn-ai/ext-remote-config#pro-suite-catalog",
   "extensions": [
@@ -3521,10 +3521,10 @@
       "short_description": "Clip Clean Headings, Code & Links as .MD Files. Fast, private, zero-bloat browser workstation.",
       "gecko_id": "web-article-to-markdown@amritraj-prosuite.dev",
       "edge_product_id": "",
-      "firefox_url": "",
+      "firefox_url": "https://addons.mozilla.org/en-US/firefox/addon/web-article-to-markdown/",
       "edge_url": "",
       "edge_status": "awaiting_product_id",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "221",
@@ -4817,8 +4817,8 @@
     "schedule_days": 180,
     "publisher": "firstbabyreborn-ai",
     "registry_url": "https://open-vsx.org/publisher/firstbabyreborn-ai",
-    "published_count": 204,
-    "current_autopilot_day": 35,
+    "published_count": 210,
+    "current_autopilot_day": 36,
     "extensions": [
       {
         "id": "0001",
@@ -8605,9 +8605,9 @@
         "slug": "security-headers-strict-csp",
         "displayName": "Strict Csp - HTTP Security Headers & CSP Architects",
         "niche": "Security, Secret Scanning & Auth Engineering",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/security-headers-strict-csp",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0422",
@@ -9505,9 +9505,9 @@
         "slug": "mongo-pipeline-match-group-sum",
         "displayName": "Match Group Sum - MongoDB Aggregation Pipelines & Schemas",
         "niche": "Backend, Database & SQL Optimization",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/mongo-pipeline-match-group-sum",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0522",
@@ -10405,9 +10405,9 @@
         "slug": "graphql-builder-user-post-typedefs",
         "displayName": "User Post Typedefs - GraphQL SDL Types, Queries & Resolvers",
         "niche": "REST, GraphQL, gRPC & API Client Engineering",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/graphql-builder-user-post-typedefs",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0622",
@@ -11305,9 +11305,9 @@
         "slug": "json-to-zod-zod-object-strict",
         "displayName": "Zod Object Strict - JSON to Zod v3 Runtime Validation Schemas",
         "niche": "Data Serialization, Schema Validation & Types",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/json-to-zod-zod-object-strict",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0722",
@@ -12205,9 +12205,9 @@
         "slug": "git-worktree-worktree-add-branch",
         "displayName": "Worktree Add Branch - Git Worktree, Branch Prune & Stash Wizards",
         "niche": "Advanced Git, Branching & Code Review Workflows",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/git-worktree-worktree-add-branch",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0822",
@@ -13105,9 +13105,9 @@
         "slug": "pytest-fixtures-fixture-yield-teardown",
         "displayName": "Fixture Yield Teardown - Pytest Fixtures, Parametrized Tests & Mocks",
         "niche": "Testing, Benchmarking, Performance & DevTools",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/pytest-fixtures-fixture-yield-teardown",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0922",
@@ -13821,7 +13821,7 @@
         "status": "SCHEDULED"
       }
     ],
-    "updated_at": "2026-12-16T12:32:20.625657+00:00"
+    "updated_at": "2026-12-17T07:45:22.924439+00:00"
   },
   "reborn_edge_apis_1000": {
     "total_apis": 1000,
