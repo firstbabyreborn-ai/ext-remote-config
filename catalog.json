@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1.0",
-  "updated_at": "2026-12-17T15:30:25.876006+00:00",
+  "updated_at": "2026-12-18T05:19:16.165671+00:00",
   "total_extensions": 300,
   "live_firefox_count": 87,
   "live_edge_count": 1,
@@ -4817,8 +4817,8 @@
     "schedule_days": 180,
     "publisher": "firstbabyreborn-ai",
     "registry_url": "https://open-vsx.org/publisher/firstbabyreborn-ai",
-    "published_count": 210,
-    "current_autopilot_day": 36,
+    "published_count": 216,
+    "current_autopilot_day": 37,
     "extensions": [
       {
         "id": "0001",
@@ -5014,9 +5014,9 @@
         "slug": "rag-chunker-code",
         "displayName": "Code - RAG & Vector Context Chunkers",
         "niche": "AI, LLM & Cursor Workspace Engineering",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/rag-chunker-code",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0023",
@@ -5914,9 +5914,9 @@
         "slug": "pine-smc-order-blocks",
         "displayName": "Order Blocks - Pine Script v5 Price Action & Smart Money Concepts",
         "niche": "Quant, Pine Script v5 & Algorithmic Trading",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/pine-smc-order-blocks",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0123",
@@ -6814,9 +6814,9 @@
         "slug": "grid-flex-autofit-cards",
         "displayName": "Autofit Cards - CSS Grid & Flexbox Blueprint Generators",
         "niche": "Modern Frontend, Tailwind & CSS Systems",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/grid-flex-autofit-cards",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0223",
@@ -7714,9 +7714,9 @@
         "slug": "k8s-manifest-clusterip-service",
         "displayName": "Clusterip Service - Kubernetes Hardened Manifest Builders",
         "niche": "DevOps, Containers, Kubernetes & CI/CD",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/k8s-manifest-clusterip-service",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0323",
@@ -8614,9 +8614,9 @@
         "slug": "security-headers-hsts-preload",
         "displayName": "Hsts Preload - HTTP Security Headers & CSP Architects",
         "niche": "Security, Secret Scanning & Auth Engineering",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/security-headers-hsts-preload",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0423",
@@ -9514,9 +9514,9 @@
         "slug": "mongo-pipeline-unwind-array",
         "displayName": "Unwind Array - MongoDB Aggregation Pipelines & Schemas",
         "niche": "Backend, Database & SQL Optimization",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/mongo-pipeline-unwind-array",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0523",
@@ -13821,7 +13821,7 @@
         "status": "SCHEDULED"
       }
     ],
-    "updated_at": "2026-12-17T15:32:10.165340+00:00"
+    "updated_at": "2026-12-18T05:22:09.737444+00:00"
   },
   "reborn_edge_apis_1000": {
     "total_apis": 1000,
