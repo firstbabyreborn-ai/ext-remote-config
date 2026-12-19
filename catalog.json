@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1.0",
-  "updated_at": "2026-12-18T15:30:31.707350+00:00",
+  "updated_at": "2026-12-19T05:23:25.516447+00:00",
   "total_extensions": 300,
   "live_firefox_count": 87,
   "live_edge_count": 1,
@@ -4817,8 +4817,8 @@
     "schedule_days": 180,
     "publisher": "firstbabyreborn-ai",
     "registry_url": "https://open-vsx.org/publisher/firstbabyreborn-ai",
-    "published_count": 216,
-    "current_autopilot_day": 37,
+    "published_count": 222,
+    "current_autopilot_day": 38,
     "extensions": [
       {
         "id": "0001",
@@ -5023,9 +5023,9 @@
         "slug": "rag-chunker-semantic",
         "displayName": "Semantic - RAG & Vector Context Chunkers",
         "niche": "AI, LLM & Cursor Workspace Engineering",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/rag-chunker-semantic",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0024",
@@ -5923,9 +5923,9 @@
         "slug": "pine-smc-liquidity-sweeps",
         "displayName": "Liquidity Sweeps - Pine Script v5 Price Action & Smart Money Concepts",
         "niche": "Quant, Pine Script v5 & Algorithmic Trading",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/pine-smc-liquidity-sweeps",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0124",
@@ -10414,9 +10414,9 @@
         "slug": "graphql-builder-input-filter-types",
         "displayName": "Input Filter Types - GraphQL SDL Types, Queries & Resolvers",
         "niche": "REST, GraphQL, gRPC & API Client Engineering",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/graphql-builder-input-filter-types",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0623",
@@ -11314,9 +11314,9 @@
         "slug": "json-to-zod-zod-string-min-max",
         "displayName": "Zod String Min Max - JSON to Zod v3 Runtime Validation Schemas",
         "niche": "Data Serialization, Schema Validation & Types",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/json-to-zod-zod-string-min-max",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0723",
@@ -12214,9 +12214,9 @@
         "slug": "git-worktree-worktree-remove-clean",
         "displayName": "Worktree Remove Clean - Git Worktree, Branch Prune & Stash Wizards",
         "niche": "Advanced Git, Branching & Code Review Workflows",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/git-worktree-worktree-remove-clean",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0823",
@@ -13114,9 +13114,9 @@
         "slug": "pytest-fixtures-parametrize-args-values",
         "displayName": "Parametrize Args Values - Pytest Fixtures, Parametrized Tests & Mocks",
         "niche": "Testing, Benchmarking, Performance & DevTools",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/pytest-fixtures-parametrize-args-values",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0923",
@@ -13821,7 +13821,7 @@
         "status": "SCHEDULED"
       }
     ],
-    "updated_at": "2026-12-18T15:32:00.718513+00:00"
+    "updated_at": "2026-12-19T05:26:27.141079+00:00"
   },
   "reborn_edge_apis_1000": {
     "total_apis": 1000,
