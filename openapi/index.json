@@ -1,7 +1,7 @@
 {
   "total_master_bundles": 20,
   "total_endpoints": 1000,
-  "updated_at": "2026-12-18T05:22:40.988833+00:00",
+  "updated_at": "2026-12-19T05:27:02.070260+00:00",
   "master_bundles": [
     {
       "worker_idx": 1,
@@ -372,14 +372,14 @@
       "spec_filename": "master_all_active.json",
       "spec_url": "https://firstbabyreborn-ai.github.io/ext-remote-config/openapi/master_all_active.json",
       "logo_url": "https://firstbabyreborn-ai.github.io/ext-remote-config/openapi/rebornedge_hub_logo.png",
-      "endpoints_count": 175,
+      "endpoints_count": 180,
       "pricing": {
         "BASIC": "$0 / mo",
         "PRO": "$7.99 / mo",
         "ULTRA": "$19.90 / mo",
         "MEGA": "$79.00 / mo"
       },
-      "updated_at": "2026-12-17T07:46:06.995852+00:00"
+      "updated_at": "2026-12-18T05:22:41.063610+00:00"
     },
     "iframe-embed-auditor-v2": {
       "id": "0016",
@@ -2030,6 +2030,56 @@
       "rapidapi_url": "https://rapidapi.com/firstbabyreborn-ai/api/http-redirect-security-30",
       "spec_url": "https://firstbabyreborn-ai.github.io/ext-remote-config/openapi/api_0180.json",
       "updated_at": "2026-12-18T05:22:32.265150+00:00"
+    },
+    "http-redirect-security-31": {
+      "id": "0181",
+      "title": "HTTP Redirect & Security Header Auditor #31",
+      "slug": "http-redirect-security-31",
+      "category": "Live Web, Scraping & SEO Intelligence",
+      "endpoint_url": "https://reborn-edge-04.cccarlogen.workers.dev/v1/http-redirect-security-31",
+      "rapidapi_url": "https://rapidapi.com/firstbabyreborn-ai/api/http-redirect-security-31",
+      "spec_url": "https://firstbabyreborn-ai.github.io/ext-remote-config/openapi/api_0181.json",
+      "updated_at": "2026-12-19T05:26:45.085544+00:00"
+    },
+    "http-redirect-security-32": {
+      "id": "0182",
+      "title": "HTTP Redirect & Security Header Auditor #32",
+      "slug": "http-redirect-security-32",
+      "category": "Live Web, Scraping & SEO Intelligence",
+      "endpoint_url": "https://reborn-edge-04.cccarlogen.workers.dev/v1/http-redirect-security-32",
+      "rapidapi_url": "https://rapidapi.com/firstbabyreborn-ai/api/http-redirect-security-32",
+      "spec_url": "https://firstbabyreborn-ai.github.io/ext-remote-config/openapi/api_0182.json",
+      "updated_at": "2026-12-19T05:26:48.128764+00:00"
+    },
+    "http-redirect-security-33": {
+      "id": "0183",
+      "title": "HTTP Redirect & Security Header Auditor #33",
+      "slug": "http-redirect-security-33",
+      "category": "Live Web, Scraping & SEO Intelligence",
+      "endpoint_url": "https://reborn-edge-04.cccarlogen.workers.dev/v1/http-redirect-security-33",
+      "rapidapi_url": "https://rapidapi.com/firstbabyreborn-ai/api/http-redirect-security-33",
+      "spec_url": "https://firstbabyreborn-ai.github.io/ext-remote-config/openapi/api_0183.json",
+      "updated_at": "2026-12-19T05:26:49.000214+00:00"
+    },
+    "http-redirect-security-34": {
+      "id": "0184",
+      "title": "HTTP Redirect & Security Header Auditor #34",
+      "slug": "http-redirect-security-34",
+      "category": "Live Web, Scraping & SEO Intelligence",
+      "endpoint_url": "https://reborn-edge-04.cccarlogen.workers.dev/v1/http-redirect-security-34",
+      "rapidapi_url": "https://rapidapi.com/firstbabyreborn-ai/api/http-redirect-security-34",
+      "spec_url": "https://firstbabyreborn-ai.github.io/ext-remote-config/openapi/api_0184.json",
+      "updated_at": "2026-12-19T05:26:49.847601+00:00"
+    },
+    "http-redirect-security-35": {
+      "id": "0185",
+      "title": "HTTP Redirect & Security Header Auditor #35",
+      "slug": "http-redirect-security-35",
+      "category": "Live Web, Scraping & SEO Intelligence",
+      "endpoint_url": "https://reborn-edge-04.cccarlogen.workers.dev/v1/http-redirect-security-35",
+      "rapidapi_url": "https://rapidapi.com/firstbabyreborn-ai/api/http-redirect-security-35",
+      "spec_url": "https://firstbabyreborn-ai.github.io/ext-remote-config/openapi/api_0185.json",
+      "updated_at": "2026-12-19T05:26:51.379032+00:00"
     }
   },
   "url-to-markdown": {
@@ -2199,14 +2249,14 @@
     "spec_filename": "master_all_active.json",
     "spec_url": "https://firstbabyreborn-ai.github.io/ext-remote-config/openapi/master_all_active.json",
     "logo_url": "https://firstbabyreborn-ai.github.io/ext-remote-config/openapi/rebornedge_hub_logo.png",
-    "endpoints_count": 180,
+    "endpoints_count": 185,
     "pricing": {
       "BASIC": "$0 / mo",
       "PRO": "$7.99 / mo",
       "ULTRA": "$19.90 / mo",
       "MEGA": "$79.00 / mo"
     },
-    "updated_at": "2026-12-18T05:22:41.063610+00:00"
+    "updated_at": "2026-12-19T05:27:02.157576+00:00"
   },
   "iframe-embed-auditor-v2": {
     "id": "0016",
@@ -3857,5 +3907,55 @@
     "rapidapi_url": "https://rapidapi.com/firstbabyreborn-ai/api/http-redirect-security-30",
     "spec_url": "https://firstbabyreborn-ai.github.io/ext-remote-config/openapi/api_0180.json",
     "updated_at": "2026-12-18T05:22:32.265150+00:00"
+  },
+  "http-redirect-security-31": {
+    "id": "0181",
+    "title": "HTTP Redirect & Security Header Auditor #31",
+    "slug": "http-redirect-security-31",
+    "category": "Live Web, Scraping & SEO Intelligence",
+    "endpoint_url": "https://reborn-edge-04.cccarlogen.workers.dev/v1/http-redirect-security-31",
+    "rapidapi_url": "https://rapidapi.com/firstbabyreborn-ai/api/http-redirect-security-31",
+    "spec_url": "https://firstbabyreborn-ai.github.io/ext-remote-config/openapi/api_0181.json",
+    "updated_at": "2026-12-19T05:26:45.085544+00:00"
+  },
+  "http-redirect-security-32": {
+    "id": "0182",
+    "title": "HTTP Redirect & Security Header Auditor #32",
+    "slug": "http-redirect-security-32",
+    "category": "Live Web, Scraping & SEO Intelligence",
+    "endpoint_url": "https://reborn-edge-04.cccarlogen.workers.dev/v1/http-redirect-security-32",
+    "rapidapi_url": "https://rapidapi.com/firstbabyreborn-ai/api/http-redirect-security-32",
+    "spec_url": "https://firstbabyreborn-ai.github.io/ext-remote-config/openapi/api_0182.json",
+    "updated_at": "2026-12-19T05:26:48.128764+00:00"
+  },
+  "http-redirect-security-33": {
+    "id": "0183",
+    "title": "HTTP Redirect & Security Header Auditor #33",
+    "slug": "http-redirect-security-33",
+    "category": "Live Web, Scraping & SEO Intelligence",
+    "endpoint_url": "https://reborn-edge-04.cccarlogen.workers.dev/v1/http-redirect-security-33",
+    "rapidapi_url": "https://rapidapi.com/firstbabyreborn-ai/api/http-redirect-security-33",
+    "spec_url": "https://firstbabyreborn-ai.github.io/ext-remote-config/openapi/api_0183.json",
+    "updated_at": "2026-12-19T05:26:49.000214+00:00"
+  },
+  "http-redirect-security-34": {
+    "id": "0184",
+    "title": "HTTP Redirect & Security Header Auditor #34",
+    "slug": "http-redirect-security-34",
+    "category": "Live Web, Scraping & SEO Intelligence",
+    "endpoint_url": "https://reborn-edge-04.cccarlogen.workers.dev/v1/http-redirect-security-34",
+    "rapidapi_url": "https://rapidapi.com/firstbabyreborn-ai/api/http-redirect-security-34",
+    "spec_url": "https://firstbabyreborn-ai.github.io/ext-remote-config/openapi/api_0184.json",
+    "updated_at": "2026-12-19T05:26:49.847601+00:00"
+  },
+  "http-redirect-security-35": {
+    "id": "0185",
+    "title": "HTTP Redirect & Security Header Auditor #35",
+    "slug": "http-redirect-security-35",
+    "category": "Live Web, Scraping & SEO Intelligence",
+    "endpoint_url": "https://reborn-edge-04.cccarlogen.workers.dev/v1/http-redirect-security-35",
+    "rapidapi_url": "https://rapidapi.com/firstbabyreborn-ai/api/http-redirect-security-35",
+    "spec_url": "https://firstbabyreborn-ai.github.io/ext-remote-config/openapi/api_0185.json",
+    "updated_at": "2026-12-19T05:26:51.379032+00:00"
   }
 }
