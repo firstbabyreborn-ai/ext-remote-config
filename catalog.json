@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1.0",
-  "updated_at": "2026-12-19T15:39:43.869122+00:00",
+  "updated_at": "2026-12-20T03:53:29.994675+00:00",
   "total_extensions": 300,
   "live_firefox_count": 87,
   "live_edge_count": 1,
@@ -4817,8 +4817,8 @@
     "schedule_days": 180,
     "publisher": "firstbabyreborn-ai",
     "registry_url": "https://open-vsx.org/publisher/firstbabyreborn-ai",
-    "published_count": 222,
-    "current_autopilot_day": 38,
+    "published_count": 228,
+    "current_autopilot_day": 39,
     "extensions": [
       {
         "id": "0001",
@@ -6823,9 +6823,9 @@
         "slug": "grid-flex-masonry-grid",
         "displayName": "Masonry Grid - CSS Grid & Flexbox Blueprint Generators",
         "niche": "Modern Frontend, Tailwind & CSS Systems",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/grid-flex-masonry-grid",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0224",
@@ -7723,9 +7723,9 @@
         "slug": "k8s-manifest-ingress-tls",
         "displayName": "Ingress Tls - Kubernetes Hardened Manifest Builders",
         "niche": "DevOps, Containers, Kubernetes & CI/CD",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/k8s-manifest-ingress-tls",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0324",
@@ -8623,9 +8623,9 @@
         "slug": "security-headers-x-frame-options",
         "displayName": "X Frame Options - HTTP Security Headers & CSP Architects",
         "niche": "Security, Secret Scanning & Auth Engineering",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/security-headers-x-frame-options",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0424",
@@ -9523,9 +9523,9 @@
         "slug": "mongo-pipeline-lookup-left-join",
         "displayName": "Lookup Left Join - MongoDB Aggregation Pipelines & Schemas",
         "niche": "Backend, Database & SQL Optimization",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/mongo-pipeline-lookup-left-join",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0524",
@@ -10423,9 +10423,9 @@
         "slug": "graphql-builder-pagination-connection",
         "displayName": "Pagination Connection - GraphQL SDL Types, Queries & Resolvers",
         "niche": "REST, GraphQL, gRPC & API Client Engineering",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/graphql-builder-pagination-connection",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0624",
@@ -11323,9 +11323,9 @@
         "slug": "json-to-zod-zod-enum-literals",
         "displayName": "Zod Enum Literals - JSON to Zod v3 Runtime Validation Schemas",
         "niche": "Data Serialization, Schema Validation & Types",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/json-to-zod-zod-enum-literals",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0724",
@@ -13821,7 +13821,7 @@
         "status": "SCHEDULED"
       }
     ],
-    "updated_at": "2026-12-19T15:41:32.409536+00:00"
+    "updated_at": "2026-12-20T03:55:47.558836+00:00"
   },
   "reborn_edge_apis_1000": {
     "total_apis": 1000,
