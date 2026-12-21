@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1.0",
-  "updated_at": "2026-12-21T06:12:19.091854+00:00",
+  "updated_at": "2026-12-21T06:30:25.620609+00:00",
   "total_extensions": 300,
   "live_firefox_count": 87,
   "live_edge_count": 1,
@@ -4817,8 +4817,8 @@
     "schedule_days": 180,
     "publisher": "firstbabyreborn-ai",
     "registry_url": "https://open-vsx.org/publisher/firstbabyreborn-ai",
-    "published_count": 228,
-    "current_autopilot_day": 39,
+    "published_count": 234,
+    "current_autopilot_day": 40,
     "extensions": [
       {
         "id": "0001",
@@ -5032,9 +5032,9 @@
         "slug": "rag-chunker-html",
         "displayName": "Html - RAG & Vector Context Chunkers",
         "niche": "AI, LLM & Cursor Workspace Engineering",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/rag-chunker-html",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0025",
@@ -5932,9 +5932,9 @@
         "slug": "pine-smc-market-structure",
         "displayName": "Market Structure - Pine Script v5 Price Action & Smart Money Concepts",
         "niche": "Quant, Pine Script v5 & Algorithmic Trading",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/pine-smc-market-structure",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0125",
@@ -6832,9 +6832,9 @@
         "slug": "grid-flex-flex-center",
         "displayName": "Flex Center - CSS Grid & Flexbox Blueprint Generators",
         "niche": "Modern Frontend, Tailwind & CSS Systems",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/grid-flex-flex-center",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0225",
@@ -7732,9 +7732,9 @@
         "slug": "k8s-manifest-configmap-secret",
         "displayName": "Configmap Secret - Kubernetes Hardened Manifest Builders",
         "niche": "DevOps, Containers, Kubernetes & CI/CD",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/k8s-manifest-configmap-secret",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0325",
@@ -12223,9 +12223,9 @@
         "slug": "git-worktree-prune-merged-branches",
         "displayName": "Prune Merged Branches - Git Worktree, Branch Prune & Stash Wizards",
         "niche": "Advanced Git, Branching & Code Review Workflows",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/git-worktree-prune-merged-branches",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0824",
@@ -13123,9 +13123,9 @@
         "slug": "pytest-fixtures-mock-patch-object",
         "displayName": "Mock Patch Object - Pytest Fixtures, Parametrized Tests & Mocks",
         "niche": "Testing, Benchmarking, Performance & DevTools",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/pytest-fixtures-mock-patch-object",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0924",
@@ -13821,7 +13821,7 @@
         "status": "SCHEDULED"
       }
     ],
-    "updated_at": "2026-12-20T04:01:28.453900+00:00"
+    "updated_at": "2026-12-21T06:32:48.098468+00:00"
   },
   "reborn_edge_apis_1000": {
     "total_apis": 1000,
