@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1.0",
-  "updated_at": "2026-12-21T15:30:24.757404+00:00",
+  "updated_at": "2026-12-22T08:08:57.917044+00:00",
   "total_extensions": 300,
   "live_firefox_count": 87,
   "live_edge_count": 1,
@@ -4817,8 +4817,8 @@
     "schedule_days": 180,
     "publisher": "firstbabyreborn-ai",
     "registry_url": "https://open-vsx.org/publisher/firstbabyreborn-ai",
-    "published_count": 234,
-    "current_autopilot_day": 40,
+    "published_count": 240,
+    "current_autopilot_day": 41,
     "extensions": [
       {
         "id": "0001",
@@ -8632,9 +8632,9 @@
         "slug": "security-headers-referrer-policy",
         "displayName": "Referrer Policy - HTTP Security Headers & CSP Architects",
         "niche": "Security, Secret Scanning & Auth Engineering",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/security-headers-referrer-policy",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0425",
@@ -9532,9 +9532,9 @@
         "slug": "mongo-pipeline-facet-multi-bucket",
         "displayName": "Facet Multi Bucket - MongoDB Aggregation Pipelines & Schemas",
         "niche": "Backend, Database & SQL Optimization",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/mongo-pipeline-facet-multi-bucket",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0525",
@@ -10432,9 +10432,9 @@
         "slug": "graphql-builder-mutation-resolver-fn",
         "displayName": "Mutation Resolver Fn - GraphQL SDL Types, Queries & Resolvers",
         "niche": "REST, GraphQL, gRPC & API Client Engineering",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/graphql-builder-mutation-resolver-fn",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0625",
@@ -11332,9 +11332,9 @@
         "slug": "json-to-zod-zod-array-nonempty",
         "displayName": "Zod Array Nonempty - JSON to Zod v3 Runtime Validation Schemas",
         "niche": "Data Serialization, Schema Validation & Types",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/json-to-zod-zod-array-nonempty",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0725",
@@ -12232,9 +12232,9 @@
         "slug": "git-worktree-remote-prune-origin",
         "displayName": "Remote Prune Origin - Git Worktree, Branch Prune & Stash Wizards",
         "niche": "Advanced Git, Branching & Code Review Workflows",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/git-worktree-remote-prune-origin",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0825",
@@ -13132,9 +13132,9 @@
         "slug": "pytest-fixtures-monkeypatch-env-var",
         "displayName": "Monkeypatch Env Var - Pytest Fixtures, Parametrized Tests & Mocks",
         "niche": "Testing, Benchmarking, Performance & DevTools",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/pytest-fixtures-monkeypatch-env-var",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0925",
@@ -13821,7 +13821,7 @@
         "status": "SCHEDULED"
       }
     ],
-    "updated_at": "2026-12-21T15:32:53.029890+00:00"
+    "updated_at": "2026-12-22T08:14:29.392390+00:00"
   },
   "reborn_edge_apis_1000": {
     "total_apis": 1000,
