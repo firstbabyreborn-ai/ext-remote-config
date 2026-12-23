@@ -1,8 +1,8 @@
 {
   "schema_version": "2.1.0",
-  "updated_at": "2026-12-23T02:15:12.221822+00:00",
+  "updated_at": "2026-12-23T04:26:14.603120+00:00",
   "total_extensions": 300,
-  "live_firefox_count": 87,
+  "live_firefox_count": 89,
   "live_edge_count": 1,
   "catalog_hub_url": "https://github.com/firstbabyreborn-ai/ext-remote-config#pro-suite-catalog",
   "extensions": [
@@ -113,10 +113,10 @@
       "short_description": "Encode images directly into Base64 Data URI strings for HTML, CSS backgrounds, and inline email graphics.",
       "gecko_id": "image-to-base64-uri@amritraj-prosuite.dev",
       "edge_product_id": "",
-      "firefox_url": "",
+      "firefox_url": "https://addons.mozilla.org/en-US/firefox/addon/image-to-base64-uri/",
       "edge_url": "",
       "edge_status": "awaiting_product_id",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "008",
@@ -131,7 +131,7 @@
       "edge_product_id": "",
       "firefox_url": "",
       "edge_url": "",
-      "edge_status": "unregistered",
+      "edge_status": "awaiting_product_id",
       "status": "scheduled"
     },
     {
@@ -433,10 +433,10 @@
       "short_description": "Pop out any online video into a floating always-on-top Picture-in-Picture window for effortless multitasking.",
       "gecko_id": "picture-in-picture-master@amritraj-prosuite.dev",
       "edge_product_id": "",
-      "firefox_url": "",
+      "firefox_url": "https://addons.mozilla.org/en-US/firefox/addon/picture-in-picture-master/",
       "edge_url": "",
       "edge_status": "awaiting_product_id",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "028",
@@ -451,7 +451,7 @@
       "edge_product_id": "",
       "firefox_url": "",
       "edge_url": "",
-      "edge_status": "unregistered",
+      "edge_status": "awaiting_product_id",
       "status": "scheduled"
     },
     {
@@ -771,7 +771,7 @@
       "edge_product_id": "",
       "firefox_url": "",
       "edge_url": "",
-      "edge_status": "unregistered",
+      "edge_status": "awaiting_product_id",
       "status": "scheduled"
     },
     {
@@ -2355,7 +2355,7 @@
       "edge_product_id": "",
       "firefox_url": "",
       "edge_url": "",
-      "edge_status": "unregistered",
+      "edge_status": "awaiting_product_id",
       "status": "scheduled"
     },
     {
@@ -2659,7 +2659,7 @@
       "edge_product_id": "",
       "firefox_url": "",
       "edge_url": "",
-      "edge_status": "unregistered",
+      "edge_status": "awaiting_product_id",
       "status": "scheduled"
     },
     {
@@ -2979,7 +2979,7 @@
       "edge_product_id": "",
       "firefox_url": "",
       "edge_url": "",
-      "edge_status": "unregistered",
+      "edge_status": "awaiting_product_id",
       "status": "scheduled"
     },
     {
@@ -3539,7 +3539,7 @@
       "edge_product_id": "",
       "firefox_url": "",
       "edge_url": "",
-      "edge_status": "unregistered",
+      "edge_status": "awaiting_product_id",
       "status": "scheduled"
     },
     {
@@ -3891,7 +3891,7 @@
       "edge_product_id": "",
       "firefox_url": "",
       "edge_url": "",
-      "edge_status": "unregistered",
+      "edge_status": "awaiting_product_id",
       "status": "scheduled"
     },
     {
@@ -4227,7 +4227,7 @@
       "edge_product_id": "",
       "firefox_url": "",
       "edge_url": "",
-      "edge_status": "unregistered",
+      "edge_status": "awaiting_product_id",
       "status": "scheduled"
     },
     {
@@ -4563,7 +4563,7 @@
       "edge_product_id": "",
       "firefox_url": "",
       "edge_url": "",
-      "edge_status": "unregistered",
+      "edge_status": "awaiting_product_id",
       "status": "scheduled"
     },
     {

@@ -3,7 +3,7 @@
 **1 Master Key unlocks every extension below forever — Zero Subscriptions.**
 
 <!-- LIVE_RELEASES_START -->
-### Live Multi-Store Releases (86 Firefox / 1 Microsoft Edge)
+### Live Multi-Store Releases (89 Firefox / 1 Microsoft Edge)
 
 | ID | Extension | Category | Firefox Store | Microsoft Edge |
 | :--- | :--- | :--- | :--- | :--- |
@@ -13,12 +13,14 @@
 | `004` | **Quick EXIF & Metadata Stripper** | `Privacy` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/exif-metadata-stripper/) | Awaiting Shell |
 | `005` | **Bulk Image Resizer & Scaler** | `Photos` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/bulk-image-resizer/) | Awaiting Shell |
 | `006` | **JPG to WebP Modern Converter** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/jpg-to-webp-converter/) | Awaiting Shell |
+| `007` | **Image to Base64 URI Encoder** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/image-to-base64-uri/) | Awaiting Shell |
 | `021` | **Video Speed Controller Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/video-speed-controller-pro-021/) | Awaiting Shell |
 | `022` | **600% Volume Booster Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/volume-booster-600-022/) | Awaiting Shell |
 | `023` | **Video Frame Grabber HD** | `Photos` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/video-screenshot-frame-grabber/) | Awaiting Shell |
 | `024` | **A-B Loop Video Repeater** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/ab-loop-video-repeater/) | Awaiting Shell |
 | `025` | **Bass Booster & Equalizer Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/bass-booster-equalizer-pro/) | Awaiting Shell |
 | `026` | **Podcast Speed Master** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/podcast-speed-master/) | Awaiting Shell |
+| `027` | **Picture in Picture Player** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/picture-in-picture-master/) | Awaiting Shell |
 | `041` | **HTML Table to CSV & Excel Exporter** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/html-table-to-csv-exporter/) | Awaiting Shell |
 | `042` | **Email & Lead Harvester Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/email-lead-harvester-pro/) | Awaiting Shell |
 | `043` | **Bulk Image URL Harvester** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/bulk-image-url-harvester/) | Awaiting Shell |
@@ -78,6 +80,7 @@
 | `217` | **Clean Article Reader View Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/clean-article-reader-view/) | Awaiting Shell |
 | `218` | **Print Friendly & Clean PDF Saver** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/print-friendly-clean-pdf/) | Awaiting Shell |
 | `219` | **Bionic Focus & ADHD Speed Reader** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/bionic-focus-speed-reader/) | Awaiting Shell |
+| `220` | **Web Article to Markdown Clipper** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/web-article-to-markdown/) | Awaiting Shell |
 | `238` | **OneTab Memory Saver & Vault Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/onetab-ram-memory-saver/) | Awaiting Shell |
 | `239` | **Session Vault & Crash Restore Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/session-buddy-vault-pro/) | Awaiting Shell |
 | `240` | **Duplicate Tab Zapper & Cleaner** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/duplicate-tab-zapper-pro/) | Awaiting Shell |
