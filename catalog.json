@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1.0",
-  "updated_at": "2026-12-22T15:30:26.600185+00:00",
+  "updated_at": "2026-12-23T02:09:25.754151+00:00",
   "total_extensions": 300,
   "live_firefox_count": 87,
   "live_edge_count": 1,
@@ -4817,8 +4817,8 @@
     "schedule_days": 180,
     "publisher": "firstbabyreborn-ai",
     "registry_url": "https://open-vsx.org/publisher/firstbabyreborn-ai",
-    "published_count": 240,
-    "current_autopilot_day": 41,
+    "published_count": 246,
+    "current_autopilot_day": 42,
     "extensions": [
       {
         "id": "0001",
@@ -5041,9 +5041,9 @@
         "slug": "rag-chunker-latex",
         "displayName": "Latex - RAG & Vector Context Chunkers",
         "niche": "AI, LLM & Cursor Workspace Engineering",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/rag-chunker-latex",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0026",
@@ -5941,9 +5941,9 @@
         "slug": "pine-smc-bos-choch",
         "displayName": "Bos Choch - Pine Script v5 Price Action & Smart Money Concepts",
         "niche": "Quant, Pine Script v5 & Algorithmic Trading",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/pine-smc-bos-choch",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0126",
@@ -6841,9 +6841,9 @@
         "slug": "grid-flex-sticky-footer",
         "displayName": "Sticky Footer - CSS Grid & Flexbox Blueprint Generators",
         "niche": "Modern Frontend, Tailwind & CSS Systems",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/grid-flex-sticky-footer",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0226",
@@ -7741,9 +7741,9 @@
         "slug": "k8s-manifest-hpa-autoscaler",
         "displayName": "Hpa Autoscaler - Kubernetes Hardened Manifest Builders",
         "niche": "DevOps, Containers, Kubernetes & CI/CD",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/k8s-manifest-hpa-autoscaler",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0326",
@@ -8641,9 +8641,9 @@
         "slug": "security-headers-permissions-policy",
         "displayName": "Permissions Policy - HTTP Security Headers & CSP Architects",
         "niche": "Security, Secret Scanning & Auth Engineering",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/security-headers-permissions-policy",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0426",
@@ -9541,9 +9541,9 @@
         "slug": "mongo-pipeline-project-computed",
         "displayName": "Project Computed - MongoDB Aggregation Pipelines & Schemas",
         "niche": "Backend, Database & SQL Optimization",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/mongo-pipeline-project-computed",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0526",
@@ -13821,7 +13821,7 @@
         "status": "SCHEDULED"
       }
     ],
-    "updated_at": "2026-12-22T15:32:57.901360+00:00"
+    "updated_at": "2026-12-23T02:11:56.268845+00:00"
   },
   "reborn_edge_apis_1000": {
     "total_apis": 1000,
