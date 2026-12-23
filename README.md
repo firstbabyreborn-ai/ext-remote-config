@@ -3,7 +3,7 @@
 **1 Master Key unlocks every extension below forever — Zero Subscriptions.**
 
 <!-- LIVE_RELEASES_START -->
-### Live Multi-Store Releases (89 Firefox / 1 Microsoft Edge)
+### Live Multi-Store Releases (92 Firefox / 1 Microsoft Edge)
 
 | ID | Extension | Category | Firefox Store | Microsoft Edge |
 | :--- | :--- | :--- | :--- | :--- |
@@ -27,15 +27,18 @@
 | `044` | **Broken Link & Anchor Auditor** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/broken-link-anchor-checker/) | Awaiting Shell |
 | `045` | **SEO Meta Tag & OG Inspector** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/seo-meta-tag-inspector-045/) | Awaiting Shell |
 | `046` | **Webpage Table to JSON Scraper** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/webpage-table-to-json/) | Awaiting Shell |
+| `047` | **Social Link & Handle Harvester** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/social-link-handle-harvester/) | Awaiting Shell |
 | `061` | **Gold XAU/USD Lot & Risk Calc** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/gold-xauusd-lot-calculator/) | Awaiting Shell |
 | `062` | **Crypto Futures Liquidation Calc** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/crypto-futures-liquidation-cal/) | Awaiting Shell |
 | `063` | **Prop-Firm Drawdown & Risk Guard** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/prop-firm-drawdown-tracker/) | Awaiting Shell |
 | `064` | **SaaS Margin & Stripe Fee Calc** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/saas-mrr-stripe-fee-calculator/) | Awaiting Shell |
 | `065` | **Compound Interest & Wealth Calc** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/compound-growth-wealth-project/) | Awaiting Shell |
+| `066` | **Forex Lot Size & Pip Value Calc** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/forex-pip-value-calculator/) | Awaiting Shell |
 | `081` | **JSON to CSV Converter Pro** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/json-to-csv-converter-pro/) | Awaiting Shell |
 | `082` | **JWT Token Debugger & Inspector** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/jwt-token-debugger-decoder/) | Awaiting Shell |
 | `083` | **UTF-8 Base64 & URL Encoder** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/utf8-base64-url-encoder/) | Awaiting Shell |
 | `084` | **Regex Live Tester & Matcher** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/regex-tester-pattern-matcher/) | Awaiting Shell |
+| `085` | **JSON Beautifier & Minifier Pro** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/json-beautifier-and-minifier/) | Awaiting Shell |
 | `101` | **AI Sidebar Copilot Pro - Instant Summary** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/ai-sidebar-copilot-pro/) | Awaiting Shell |
 | `102` | **HARPA Web Copilot & Page Analyzer HUD** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/harpa-web-automation-hud/) | Awaiting Shell |
 | `103` | **Compose AI Email & Reply Drafter Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/compose-ai-email-drafter/) | Awaiting Shell |
