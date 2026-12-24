@@ -4817,8 +4817,8 @@
     "schedule_days": 180,
     "publisher": "firstbabyreborn-ai",
     "registry_url": "https://open-vsx.org/publisher/firstbabyreborn-ai",
-    "published_count": 246,
-    "current_autopilot_day": 42,
+    "published_count": 252,
+    "current_autopilot_day": 43,
     "extensions": [
       {
         "id": "0001",
@@ -5050,9 +5050,9 @@
         "slug": "rag-chunker-json",
         "displayName": "Json - RAG & Vector Context Chunkers",
         "niche": "AI, LLM & Cursor Workspace Engineering",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/rag-chunker-json",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0027",
@@ -5950,9 +5950,9 @@
         "slug": "pine-smc-breakers",
         "displayName": "Breakers - Pine Script v5 Price Action & Smart Money Concepts",
         "niche": "Quant, Pine Script v5 & Algorithmic Trading",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/pine-smc-breakers",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0127",
@@ -10441,9 +10441,9 @@
         "slug": "graphql-builder-subscription-pubsub",
         "displayName": "Subscription Pubsub - GraphQL SDL Types, Queries & Resolvers",
         "niche": "REST, GraphQL, gRPC & API Client Engineering",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/graphql-builder-subscription-pubsub",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0626",
@@ -11341,9 +11341,9 @@
         "slug": "json-to-zod-zod-coerce-number",
         "displayName": "Zod Coerce Number - JSON to Zod v3 Runtime Validation Schemas",
         "niche": "Data Serialization, Schema Validation & Types",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/json-to-zod-zod-coerce-number",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0726",
@@ -12241,9 +12241,9 @@
         "slug": "git-worktree-stash-push-message",
         "displayName": "Stash Push Message - Git Worktree, Branch Prune & Stash Wizards",
         "niche": "Advanced Git, Branching & Code Review Workflows",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/git-worktree-stash-push-message",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0826",
@@ -13141,9 +13141,9 @@
         "slug": "pytest-fixtures-raises-exception-match",
         "displayName": "Raises Exception Match - Pytest Fixtures, Parametrized Tests & Mocks",
         "niche": "Testing, Benchmarking, Performance & DevTools",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/pytest-fixtures-raises-exception-match",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0926",
@@ -13821,7 +13821,7 @@
         "status": "SCHEDULED"
       }
     ],
-    "updated_at": "2026-12-23T15:56:34.603176+00:00"
+    "updated_at": "2026-12-24T05:40:44.974081+00:00"
   },
   "reborn_edge_apis_1000": {
     "total_apis": 1000,
