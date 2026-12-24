@@ -1,8 +1,8 @@
 {
   "schema_version": "2.1.0",
-  "updated_at": "2026-12-23T15:54:23.869258+00:00",
+  "updated_at": "2026-12-24T05:35:47.503260+00:00",
   "total_extensions": 300,
-  "live_firefox_count": 92,
+  "live_firefox_count": 98,
   "live_edge_count": 1,
   "catalog_hub_url": "https://github.com/firstbabyreborn-ai/ext-remote-config#pro-suite-catalog",
   "extensions": [
@@ -1697,10 +1697,10 @@
       "short_description": "Turn long transcripts & threads into structured checklist action items with deadlines locally.",
       "gecko_id": "meeting-action-extractor-ai@amritraj-prosuite.dev",
       "edge_product_id": "",
-      "firefox_url": "",
+      "firefox_url": "https://addons.mozilla.org/en-US/firefox/addon/meeting-action-extractor-ai/",
       "edge_url": "",
       "edge_status": "awaiting_product_id",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "107",
@@ -2017,10 +2017,10 @@
       "short_description": "Collect multi-page job titles, links & snippets into clean deduplicated JSON or spreadsheet.",
       "gecko_id": "job-board-listing-harvester@amritraj-prosuite.dev",
       "edge_product_id": "",
-      "firefox_url": "",
+      "firefox_url": "https://addons.mozilla.org/en-US/firefox/addon/job-board-listing-harvester/",
       "edge_url": "",
       "edge_status": "awaiting_product_id",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "127",
@@ -2353,10 +2353,10 @@
       "short_description": "Floating BTC/USDT position sizer, RR expectancy simulator & setup confluence cockpit on charts.",
       "gecko_id": "binance-perp-cockpit-hud@amritraj-prosuite.dev",
       "edge_product_id": "",
-      "firefox_url": "",
+      "firefox_url": "https://addons.mozilla.org/en-US/firefox/addon/binance-perp-cockpit-hud/",
       "edge_url": "",
       "edge_status": "awaiting_product_id",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "148",
@@ -2657,10 +2657,10 @@
       "short_description": "Harvest high-resolution product photos & promo videos from Shopify, Amazon, Woo & Etsy.",
       "gecko_id": "product-media-bulk-saver@amritraj-prosuite.dev",
       "edge_product_id": "",
-      "firefox_url": "",
+      "firefox_url": "https://addons.mozilla.org/en-US/firefox/addon/product-media-bulk-saver/",
       "edge_url": "",
       "edge_status": "awaiting_product_id",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "167",
@@ -2977,10 +2977,10 @@
       "short_description": "Inspect live font families, sizes, weights & line-heights via a floating Shadow-DOM HUD.",
       "gecko_id": "font-finder-typography-hud@amritraj-prosuite.dev",
       "edge_product_id": "",
-      "firefox_url": "",
+      "firefox_url": "https://addons.mozilla.org/en-US/firefox/addon/font-finder-typography-hud/",
       "edge_url": "",
       "edge_status": "awaiting_product_id",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "187",
@@ -4225,10 +4225,10 @@
       "short_description": "Hide OneTrust/Cookiebot Modals & Unlock Page Scroll. Fast, private, zero-bloat browser workstation.",
       "gecko_id": "anti-consent-modal-remover@amritraj-prosuite.dev",
       "edge_product_id": "",
-      "firefox_url": "",
+      "firefox_url": "https://addons.mozilla.org/en-US/firefox/addon/anti-consent-modal-remover/",
       "edge_url": "",
       "edge_status": "awaiting_product_id",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "265",
