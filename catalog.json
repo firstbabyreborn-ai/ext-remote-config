@@ -4817,8 +4817,8 @@
     "schedule_days": 180,
     "publisher": "firstbabyreborn-ai",
     "registry_url": "https://open-vsx.org/publisher/firstbabyreborn-ai",
-    "published_count": 252,
-    "current_autopilot_day": 43,
+    "published_count": 258,
+    "current_autopilot_day": 44,
     "extensions": [
       {
         "id": "0001",
@@ -6850,9 +6850,9 @@
         "slug": "grid-flex-split-screen",
         "displayName": "Split Screen - CSS Grid & Flexbox Blueprint Generators",
         "niche": "Modern Frontend, Tailwind & CSS Systems",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/grid-flex-split-screen",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0227",
@@ -7750,9 +7750,9 @@
         "slug": "k8s-manifest-pvc-storage",
         "displayName": "Pvc Storage - Kubernetes Hardened Manifest Builders",
         "niche": "DevOps, Containers, Kubernetes & CI/CD",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/k8s-manifest-pvc-storage",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0327",
@@ -8650,9 +8650,9 @@
         "slug": "security-headers-helmet-express",
         "displayName": "Helmet Express - HTTP Security Headers & CSP Architects",
         "niche": "Security, Secret Scanning & Auth Engineering",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/security-headers-helmet-express",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0427",
@@ -9550,9 +9550,9 @@
         "slug": "mongo-pipeline-sort-skip-paginate",
         "displayName": "Sort Skip Paginate - MongoDB Aggregation Pipelines & Schemas",
         "niche": "Backend, Database & SQL Optimization",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/mongo-pipeline-sort-skip-paginate",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0527",
@@ -10450,9 +10450,9 @@
         "slug": "graphql-builder-apollo-client-usequery",
         "displayName": "Apollo Client Usequery - GraphQL SDL Types, Queries & Resolvers",
         "niche": "REST, GraphQL, gRPC & API Client Engineering",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/graphql-builder-apollo-client-usequery",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0627",
@@ -11350,9 +11350,9 @@
         "slug": "json-to-zod-zod-refine-password",
         "displayName": "Zod Refine Password - JSON to Zod v3 Runtime Validation Schemas",
         "niche": "Data Serialization, Schema Validation & Types",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/json-to-zod-zod-refine-password",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0727",
@@ -13821,7 +13821,7 @@
         "status": "SCHEDULED"
       }
     ],
-    "updated_at": "2026-12-24T15:34:11.025096+00:00"
+    "updated_at": "2026-12-25T11:25:49.344259+00:00"
   },
   "reborn_edge_apis_1000": {
     "total_apis": 1000,
