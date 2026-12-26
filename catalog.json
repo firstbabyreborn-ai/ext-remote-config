@@ -4817,8 +4817,8 @@
     "schedule_days": 180,
     "publisher": "firstbabyreborn-ai",
     "registry_url": "https://open-vsx.org/publisher/firstbabyreborn-ai",
-    "published_count": 258,
-    "current_autopilot_day": 44,
+    "published_count": 264,
+    "current_autopilot_day": 45,
     "extensions": [
       {
         "id": "0001",
@@ -5059,9 +5059,9 @@
         "slug": "rag-chunker-csv",
         "displayName": "Csv - RAG & Vector Context Chunkers",
         "niche": "AI, LLM & Cursor Workspace Engineering",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/rag-chunker-csv",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0028",
@@ -5959,9 +5959,9 @@
         "slug": "pine-smc-session-ranges",
         "displayName": "Session Ranges - Pine Script v5 Price Action & Smart Money Concepts",
         "niche": "Quant, Pine Script v5 & Algorithmic Trading",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/pine-smc-session-ranges",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0128",
@@ -6859,9 +6859,9 @@
         "slug": "grid-flex-sidebar-layout",
         "displayName": "Sidebar Layout - CSS Grid & Flexbox Blueprint Generators",
         "niche": "Modern Frontend, Tailwind & CSS Systems",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/grid-flex-sidebar-layout",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0228",
@@ -7759,9 +7759,9 @@
         "slug": "k8s-manifest-statefulset",
         "displayName": "Statefulset - Kubernetes Hardened Manifest Builders",
         "niche": "DevOps, Containers, Kubernetes & CI/CD",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/k8s-manifest-statefulset",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0328",
@@ -12250,9 +12250,9 @@
         "slug": "git-worktree-stash-pop-apply",
         "displayName": "Stash Pop Apply - Git Worktree, Branch Prune & Stash Wizards",
         "niche": "Advanced Git, Branching & Code Review Workflows",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/git-worktree-stash-pop-apply",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0827",
@@ -13150,9 +13150,9 @@
         "slug": "pytest-fixtures-tmp-path-file-fixture",
         "displayName": "Tmp Path File Fixture - Pytest Fixtures, Parametrized Tests & Mocks",
         "niche": "Testing, Benchmarking, Performance & DevTools",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/pytest-fixtures-tmp-path-file-fixture",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0927",
@@ -13821,7 +13821,7 @@
         "status": "SCHEDULED"
       }
     ],
-    "updated_at": "2026-12-25T15:33:06.856816+00:00"
+    "updated_at": "2026-12-26T03:02:29.815187+00:00"
   },
   "reborn_edge_apis_1000": {
     "total_apis": 1000,
