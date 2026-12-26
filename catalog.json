@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1.0",
-  "updated_at": "2026-12-26T02:56:15.089512+00:00",
+  "updated_at": "2026-12-26T03:30:24.638840+00:00",
   "total_extensions": 300,
   "live_firefox_count": 108,
   "live_edge_count": 1,
@@ -147,7 +147,7 @@
       "edge_product_id": "",
       "firefox_url": "",
       "edge_url": "",
-      "edge_status": "unregistered",
+      "edge_status": "awaiting_product_id",
       "status": "scheduled"
     },
     {
@@ -467,7 +467,7 @@
       "edge_product_id": "",
       "firefox_url": "",
       "edge_url": "",
-      "edge_status": "unregistered",
+      "edge_status": "awaiting_product_id",
       "status": "scheduled"
     },
     {
@@ -787,7 +787,7 @@
       "edge_product_id": "",
       "firefox_url": "",
       "edge_url": "",
-      "edge_status": "unregistered",
+      "edge_status": "awaiting_product_id",
       "status": "scheduled"
     },
     {
@@ -1091,7 +1091,7 @@
       "edge_product_id": "",
       "firefox_url": "",
       "edge_url": "",
-      "edge_status": "unregistered",
+      "edge_status": "awaiting_product_id",
       "status": "scheduled"
     },
     {
@@ -4579,7 +4579,7 @@
       "edge_product_id": "",
       "firefox_url": "",
       "edge_url": "",
-      "edge_status": "unregistered",
+      "edge_status": "awaiting_product_id",
       "status": "scheduled"
     },
     {
