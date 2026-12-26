@@ -3,7 +3,7 @@
 **1 Master Key unlocks every extension below forever — Zero Subscriptions.**
 
 <!-- LIVE_RELEASES_START -->
-### Live Multi-Store Releases (103 Firefox / 1 Microsoft Edge)
+### Live Multi-Store Releases (108 Firefox / 1 Microsoft Edge)
 
 | ID | Extension | Category | Firefox Store | Microsoft Edge |
 | :--- | :--- | :--- | :--- | :--- |
@@ -30,23 +30,27 @@
 | `045` | **SEO Meta Tag & OG Inspector** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/seo-meta-tag-inspector-045/) | Awaiting Shell |
 | `046` | **Webpage Table to JSON Scraper** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/webpage-table-to-json/) | Awaiting Shell |
 | `047` | **Social Link & Handle Harvester** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/social-link-handle-harvester/) | Awaiting Shell |
+| `048` | **Heading Structure & H1 Auditor** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/heading-outline-hierarchy-audi/) | Awaiting Shell |
 | `061` | **Gold XAU/USD Lot & Risk Calc** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/gold-xauusd-lot-calculator/) | Awaiting Shell |
 | `062` | **Crypto Futures Liquidation Calc** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/crypto-futures-liquidation-cal/) | Awaiting Shell |
 | `063` | **Prop-Firm Drawdown & Risk Guard** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/prop-firm-drawdown-tracker/) | Awaiting Shell |
 | `064` | **SaaS Margin & Stripe Fee Calc** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/saas-mrr-stripe-fee-calculator/) | Awaiting Shell |
 | `065` | **Compound Interest & Wealth Calc** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/compound-growth-wealth-project/) | Awaiting Shell |
 | `066` | **Forex Lot Size & Pip Value Calc** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/forex-pip-value-calculator/) | Awaiting Shell |
+| `067` | **Bitcoin Leverage & Margin Calc** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/bitcoin-futures-leverage-calc/) | Awaiting Shell |
 | `081` | **JSON to CSV Converter Pro** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/json-to-csv-converter-pro/) | Awaiting Shell |
 | `082` | **JWT Token Debugger & Inspector** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/jwt-token-debugger-decoder/) | Awaiting Shell |
 | `083` | **UTF-8 Base64 & URL Encoder** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/utf8-base64-url-encoder/) | Awaiting Shell |
 | `084` | **Regex Live Tester & Matcher** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/regex-tester-pattern-matcher/) | Awaiting Shell |
 | `085` | **JSON Beautifier & Minifier Pro** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/json-beautifier-and-minifier/) | Awaiting Shell |
+| `086` | **SQL Query Formatter Pro** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/sql-query-formatter-beautifier/) | Awaiting Shell |
 | `101` | **AI Sidebar Copilot Pro - Instant Summary** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/ai-sidebar-copilot-pro/) | Awaiting Shell |
 | `102` | **HARPA Web Copilot & Page Analyzer HUD** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/harpa-web-automation-hud/) | Awaiting Shell |
 | `103` | **Compose AI Email & Reply Drafter Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/compose-ai-email-drafter/) | Awaiting Shell |
 | `104` | **Highlight Text Summarizer & TLDR HUD** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/highlight-text-summarizer/) | Awaiting Shell |
 | `105` | **Tone Rewriter & Fluff Remover Sidebar** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/tone-rewriter-sidebar-pro/) | Awaiting Shell |
 | `106` | **Meeting Notes & Action Item Extractor** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/meeting-action-extractor-ai/) | Awaiting Shell |
+| `107` | **Code Explainer & PR Reviewer HUD** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/instant-code-explainer-hud/) | Awaiting Shell |
 | `121` | **Instant AutoPager Data Harvester Pro** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/instant-autopager-scraper/) | Awaiting Shell |
 | `122` | **Maps & Directory Lead Harvester HUD** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/google-maps-lead-harvester/) | Awaiting Shell |
 | `123` | **Infinite Scroll Table & Feed Scraper** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/infinite-scroll-web-scraper/) | Awaiting Shell |
@@ -66,6 +70,7 @@
 | `164` | **Store Price History & Drop Tracker** | `Shopping` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/keepa-lite-price-tracker/) | Awaiting Shell |
 | `165` | **Ad Pixel & Store App Stack Spy** | `Shopping` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/dropship-ad-pixel-detector/) | Awaiting Shell |
 | `166` | **Product Image & Video Bulk Collector** | `Shopping` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/product-media-bulk-saver/) | Awaiting Shell |
+| `167` | **WooCommerce & Schema Product Spy** | `Shopping` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/woocommerce-product-inspector/) | Awaiting Shell |
 | `181` | **CSS Peeper Live Element Inspector** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/css-peeper-hover-inspector/) | Awaiting Shell |
 | `182` | **GoFullPage Scroll & Stitch Capture** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/gofullpage-canvas-capture/) | Awaiting Shell |
 | `183` | **Wappalyzer-Lite Tech Stack Auditor** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/wappalyzer-tech-stack-spy/) | Awaiting Shell |
