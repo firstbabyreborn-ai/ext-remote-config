@@ -3,7 +3,7 @@
 **1 Master Key unlocks every extension below forever — Zero Subscriptions.**
 
 <!-- LIVE_RELEASES_START -->
-### Live Multi-Store Releases (108 Firefox / 1 Microsoft Edge)
+### Live Multi-Store Releases (114 Firefox / 1 Microsoft Edge)
 
 | ID | Extension | Category | Firefox Store | Microsoft Edge |
 | :--- | :--- | :--- | :--- | :--- |
@@ -57,6 +57,7 @@
 | `124` | **RFC-5322 Email & Phone Lead Miner Pro** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/rfc5322-email-phone-miner/) | Awaiting Shell |
 | `125` | **Store Grid Auto-Paginator & CSV Maker** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/ecommerce-catalog-paginator/) | Awaiting Shell |
 | `126` | **Job Board & Career Listing Scraper** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/job-board-listing-harvester/) | Awaiting Shell |
+| `127` | **Real Estate Property Grid Extractor** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/real-estate-grid-scraper/) | Awaiting Shell |
 | `141` | **TradingView Pro Cockpit HUD Overlay** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/tradingview-cockpit-hud-pro/) | Awaiting Shell |
 | `142` | **Gold XAUUSD Live Chart Lot & RR HUD** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/gold-xauusd-chart-hud/) | Awaiting Shell |
 | `143` | **Prop Firm Daily Drawdown Guard HUD** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/prop-firm-drawdown-hud/) | Awaiting Shell |
@@ -64,6 +65,7 @@
 | `145` | **1:1.5 vs 1:2 Risk Reward Chart HUD** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/rr-expectancy-simulator-hud/) | Awaiting Shell |
 | `146` | **Double Top & Bottom Checklist HUD** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/double-top-bottom-hud-pro/) | Awaiting Shell |
 | `147` | **Crypto Perp Risk & Chart HUD Overlay** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/binance-perp-cockpit-hud/) | Awaiting Shell |
+| `148` | **Forex Pip & Lot Size Chart Overlay** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/forex-pip-lot-overlay-hud/) | Awaiting Shell |
 | `161` | **Koala Store Spy & Catalog Inspector** | `Shopping` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/koala-store-spy-inspector/) | Awaiting Shell |
 | `162` | **Shopify Products JSON & Variant Spy** | `Shopping` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/shopify-products-json-spy/) | Awaiting Shell |
 | `163` | **FBA Margin & Breakeven ROAS Calculator** | `Shopping` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/amazon-fba-margin-inspector/) | Awaiting Shell |
@@ -76,6 +78,7 @@
 | `183` | **Wappalyzer-Lite Tech Stack Auditor** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/wappalyzer-tech-stack-spy/) | Awaiting Shell |
 | `184` | **Brand Color Palette & HEX Extractor** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/brand-color-palette-peeper/) | Awaiting Shell |
 | `186` | **Font Finder & Type Scale Inspector** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/font-finder-typography-hud/) | Awaiting Shell |
+| `187` | **UI Box-Model & Spacing Peeper HUD** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/box-model-spacing-auditor/) | Awaiting Shell |
 | `201` | **IDM Turbo 8x Download Manager Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/idm-turbo-download-manager/) | Awaiting Shell |
 | `202` | **HLS M3U8 Stream & TS Merger Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/hls-m3u8-stream-merger/) | Awaiting Shell |
 | `203` | **Chrono Queue & Speed Manager Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/chrono-smart-download-manager/) | Awaiting Shell |
@@ -97,12 +100,14 @@
 | `219` | **Bionic Focus & ADHD Speed Reader** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/bionic-focus-speed-reader/) | Awaiting Shell |
 | `220` | **Web Article to Markdown Clipper** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/web-article-to-markdown/) | Awaiting Shell |
 | `221` | **Natural Voice Read-Aloud TTS Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/natural-tts-page-reader/) | Awaiting Shell |
+| `222` | **Obsidian & Notion Markdown Clipper** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/obsidian-notion-md-clipper/) | Awaiting Shell |
 | `238` | **OneTab Memory Saver & Vault Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/onetab-ram-memory-saver/) | Awaiting Shell |
 | `239` | **Session Vault & Crash Restore Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/session-buddy-vault-pro/) | Awaiting Shell |
 | `240` | **Duplicate Tab Zapper & Cleaner** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/duplicate-tab-zapper-pro/) | Awaiting Shell |
 | `241` | **Smart Tab Auto-Refresher & Monitor** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/smart-tab-auto-refresher/) | Awaiting Shell |
 | `242` | **Pomodoro Focus Timer & Tab Guard** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/deep-focus-pomodoro-tabs/) | Awaiting Shell |
 | `243` | **1-Click Domain Tab Sorter Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/domain-tab-organizer-pro/) | Awaiting Shell |
+| `244` | **Copy All Tab URLs as Markdown Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/tab-urls-to-markdown-copy/) | Awaiting Shell |
 | `259` | **GDPR Cookie Banner Auto-Zapper Pro** | `Privacy` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/gdpr-cookie-banner-zapper/) | Awaiting Shell |
 | `260` | **ClearURLs & UTM Link Cleaner Pro** | `Privacy` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/clearurls-utm-link-cleaner/) | Awaiting Shell |
 | `261` | **1-Click Site Cookie & Storage Nuke** | `Privacy` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/one-click-site-data-nuke/) | Awaiting Shell |
@@ -115,6 +120,7 @@
 | `283` | **EyeDropper Palette & WCAG Contrast** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/eyedropper-wcag-color-pro/) | Awaiting Shell |
 | `284` | **CSS Flexbox & Grid Box Outliner** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/pesticide-css-box-outliner/) | Awaiting Shell |
 | `285` | **1-Click HD Viewport Screenshot Pro** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/visible-hd-viewport-snap/) | Awaiting Shell |
+| `286` | **Website HEX Color Palette Extractor** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/website-color-palette-ripper/) | Awaiting Shell |
 <!-- LIVE_RELEASES_END -->
 
 

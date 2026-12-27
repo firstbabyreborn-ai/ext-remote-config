@@ -1,8 +1,8 @@
 {
   "schema_version": "2.1.0",
-  "updated_at": "2026-12-26T15:30:24.163507+00:00",
+  "updated_at": "2026-12-27T08:28:27.666136+00:00",
   "total_extensions": 300,
-  "live_firefox_count": 108,
+  "live_firefox_count": 114,
   "live_edge_count": 1,
   "catalog_hub_url": "https://github.com/firstbabyreborn-ai/ext-remote-config#pro-suite-catalog",
   "extensions": [
@@ -2033,10 +2033,10 @@
       "short_description": "Outline repeating property listings in green, crawl pages & export prices cleanly to CSV.",
       "gecko_id": "real-estate-grid-scraper@amritraj-prosuite.dev",
       "edge_product_id": "",
-      "firefox_url": "",
+      "firefox_url": "https://addons.mozilla.org/en-US/firefox/addon/real-estate-grid-scraper/",
       "edge_url": "",
       "edge_status": "awaiting_product_id",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "128",
@@ -2369,10 +2369,10 @@
       "short_description": "Instant floating pip value & lot sizing cockpit for EUR/USD, GBP/JPY & major pairs on charts.",
       "gecko_id": "forex-pip-lot-overlay-hud@amritraj-prosuite.dev",
       "edge_product_id": "",
-      "firefox_url": "",
+      "firefox_url": "https://addons.mozilla.org/en-US/firefox/addon/forex-pip-lot-overlay-hud/",
       "edge_url": "",
       "edge_status": "awaiting_product_id",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "149",
@@ -2993,10 +2993,10 @@
       "short_description": "Check element width/height, padding, margin & border-radius instantly on live pages.",
       "gecko_id": "box-model-spacing-auditor@amritraj-prosuite.dev",
       "edge_product_id": "",
-      "firefox_url": "",
+      "firefox_url": "https://addons.mozilla.org/en-US/firefox/addon/box-model-spacing-auditor/",
       "edge_url": "",
       "edge_status": "awaiting_product_id",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "188",
@@ -3553,10 +3553,10 @@
       "short_description": "1-Click Clean Markdown Clipper for Second-Brain Vaults. Fast, private, zero-bloat browser workstation.",
       "gecko_id": "obsidian-notion-md-clipper@amritraj-prosuite.dev",
       "edge_product_id": "",
-      "firefox_url": "",
+      "firefox_url": "https://addons.mozilla.org/en-US/firefox/addon/obsidian-notion-md-clipper/",
       "edge_url": "",
       "edge_status": "awaiting_product_id",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "223",
@@ -3905,10 +3905,10 @@
       "short_description": "Export Open Window Links & Titles in 1 Click. Fast, private, zero-bloat browser workstation.",
       "gecko_id": "tab-urls-to-markdown-copy@amritraj-prosuite.dev",
       "edge_product_id": "",
-      "firefox_url": "",
+      "firefox_url": "https://addons.mozilla.org/en-US/firefox/addon/tab-urls-to-markdown-copy/",
       "edge_url": "",
       "edge_status": "awaiting_product_id",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "245",
@@ -4577,10 +4577,10 @@
       "short_description": "Extract Top Brand & UI Colors from Any Live Page. Fast, private, zero-bloat browser workstation.",
       "gecko_id": "website-color-palette-ripper@amritraj-prosuite.dev",
       "edge_product_id": "",
-      "firefox_url": "",
+      "firefox_url": "https://addons.mozilla.org/en-US/firefox/addon/website-color-palette-ripper/",
       "edge_url": "",
       "edge_status": "awaiting_product_id",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "287",
