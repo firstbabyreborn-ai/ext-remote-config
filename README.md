@@ -3,7 +3,7 @@
 **1 Master Key unlocks every extension below forever — Zero Subscriptions.**
 
 <!-- LIVE_RELEASES_START -->
-### Live Multi-Store Releases (114 Firefox / 1 Microsoft Edge)
+### Live Multi-Store Releases (119 Firefox / 1 Microsoft Edge)
 
 | ID | Extension | Category | Firefox Store | Microsoft Edge |
 | :--- | :--- | :--- | :--- | :--- |
@@ -15,6 +15,7 @@
 | `006` | **JPG to WebP Modern Converter** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/jpg-to-webp-converter/) | Awaiting Shell |
 | `007` | **Image to Base64 URI Encoder** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/image-to-base64-uri/) | Awaiting Shell |
 | `008` | **Lossless PNG Optimizer** | `Photos` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/lossless-png-optimizer/) | Awaiting Shell |
+| `009` | **BMP to PNG Lossless Converter** | `Photos` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/bmp-to-png-converter/) | Awaiting Shell |
 | `021` | **Video Speed Controller Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/video-speed-controller-pro-021/) | Awaiting Shell |
 | `022` | **600% Volume Booster Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/volume-booster-600-022/) | Awaiting Shell |
 | `023` | **Video Frame Grabber HD** | `Photos` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/video-screenshot-frame-grabber/) | Awaiting Shell |
@@ -23,6 +24,7 @@
 | `026` | **Podcast Speed Master** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/podcast-speed-master/) | Awaiting Shell |
 | `027` | **Picture in Picture Player** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/picture-in-picture-master/) | Awaiting Shell |
 | `028` | **Night Audio Sound Leveler** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/night-mode-audio-leveler/) | Awaiting Shell |
+| `029` | **Slow Motion Video Player** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/slow-motion-video-player/) | Awaiting Shell |
 | `041` | **HTML Table to CSV & Excel Exporter** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/html-table-to-csv-exporter/) | Awaiting Shell |
 | `042` | **Email & Lead Harvester Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/email-lead-harvester-pro/) | Awaiting Shell |
 | `043` | **Bulk Image URL Harvester** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/bulk-image-url-harvester/) | Awaiting Shell |
@@ -31,6 +33,7 @@
 | `046` | **Webpage Table to JSON Scraper** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/webpage-table-to-json/) | Awaiting Shell |
 | `047` | **Social Link & Handle Harvester** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/social-link-handle-harvester/) | Awaiting Shell |
 | `048` | **Heading Structure & H1 Auditor** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/heading-outline-hierarchy-audi/) | Awaiting Shell |
+| `049` | **Media Asset URL Collector** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/media-asset-url-collector/) | Awaiting Shell |
 | `061` | **Gold XAU/USD Lot & Risk Calc** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/gold-xauusd-lot-calculator/) | Awaiting Shell |
 | `062` | **Crypto Futures Liquidation Calc** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/crypto-futures-liquidation-cal/) | Awaiting Shell |
 | `063` | **Prop-Firm Drawdown & Risk Guard** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/prop-firm-drawdown-tracker/) | Awaiting Shell |
@@ -44,6 +47,7 @@
 | `084` | **Regex Live Tester & Matcher** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/regex-tester-pattern-matcher/) | Awaiting Shell |
 | `085` | **JSON Beautifier & Minifier Pro** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/json-beautifier-and-minifier/) | Awaiting Shell |
 | `086` | **SQL Query Formatter Pro** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/sql-query-formatter-beautifier/) | Awaiting Shell |
+| `087` | **Word & Reading Time Counter** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/word-character-reading-counter/) | Awaiting Shell |
 | `101` | **AI Sidebar Copilot Pro - Instant Summary** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/ai-sidebar-copilot-pro/) | Awaiting Shell |
 | `102` | **HARPA Web Copilot & Page Analyzer HUD** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/harpa-web-automation-hud/) | Awaiting Shell |
 | `103` | **Compose AI Email & Reply Drafter Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/compose-ai-email-drafter/) | Awaiting Shell |
@@ -114,6 +118,7 @@
 | `262` | **Website Tracker & Privacy Auditor** | `Privacy` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/page-tracker-privacy-score/) | Awaiting Shell |
 | `263` | **WebCrypto Password & Passphrase Pro** | `Privacy` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/webcrypto-vault-pass-gen/) | Awaiting Shell |
 | `264` | **Consent Modal & Overlay Remover** | `Privacy` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/anti-consent-modal-remover/) | Awaiting Shell |
+| `265` | **Clean Share URL Sanitizer Pro** | `Privacy` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/clean-share-link-sanitizer/) | Awaiting Shell |
 | `280` | **Full-Page Scroll Screenshot Pro** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/fullpage-png-screenshot-pro/) | Awaiting Shell |
 | `281` | **SVG Gobbler & Vector Icon Ripper** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/svg-gobbler-vector-ripper/) | Awaiting Shell |
 | `282` | **Live Font & Typography Inspector** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/whatfont-live-type-finder/) | Awaiting Shell |
