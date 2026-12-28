@@ -4817,8 +4817,8 @@
     "schedule_days": 180,
     "publisher": "firstbabyreborn-ai",
     "registry_url": "https://open-vsx.org/publisher/firstbabyreborn-ai",
-    "published_count": 270,
-    "current_autopilot_day": 46,
+    "published_count": 276,
+    "current_autopilot_day": 47,
     "extensions": [
       {
         "id": "0001",
@@ -5068,9 +5068,9 @@
         "slug": "rag-chunker-pdf",
         "displayName": "Pdf - RAG & Vector Context Chunkers",
         "niche": "AI, LLM & Cursor Workspace Engineering",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/rag-chunker-pdf",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0029",
@@ -5968,9 +5968,9 @@
         "slug": "pine-smc-daily-pivots",
         "displayName": "Daily Pivots - Pine Script v5 Price Action & Smart Money Concepts",
         "niche": "Quant, Pine Script v5 & Algorithmic Trading",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/pine-smc-daily-pivots",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0129",
@@ -6868,9 +6868,9 @@
         "slug": "grid-flex-dashboard-grid",
         "displayName": "Dashboard Grid - CSS Grid & Flexbox Blueprint Generators",
         "niche": "Modern Frontend, Tailwind & CSS Systems",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/grid-flex-dashboard-grid",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0229",
@@ -7768,9 +7768,9 @@
         "slug": "k8s-manifest-daemonset",
         "displayName": "Daemonset - Kubernetes Hardened Manifest Builders",
         "niche": "DevOps, Containers, Kubernetes & CI/CD",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/k8s-manifest-daemonset",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0329",
@@ -8668,9 +8668,9 @@
         "slug": "security-headers-cors-origin-regex",
         "displayName": "Cors Origin Regex - HTTP Security Headers & CSP Architects",
         "niche": "Security, Secret Scanning & Auth Engineering",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/security-headers-cors-origin-regex",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0429",
@@ -9568,9 +9568,9 @@
         "slug": "mongo-pipeline-bucket-auto-range",
         "displayName": "Bucket Auto Range - MongoDB Aggregation Pipelines & Schemas",
         "niche": "Backend, Database & SQL Optimization",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/mongo-pipeline-bucket-auto-range",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0529",
@@ -13821,7 +13821,7 @@
         "status": "SCHEDULED"
       }
     ],
-    "updated_at": "2026-12-27T15:34:23.070107+00:00"
+    "updated_at": "2026-12-28T02:47:59.931251+00:00"
   },
   "reborn_edge_apis_1000": {
     "total_apis": 1000,
