@@ -4817,8 +4817,8 @@
     "schedule_days": 180,
     "publisher": "firstbabyreborn-ai",
     "registry_url": "https://open-vsx.org/publisher/firstbabyreborn-ai",
-    "published_count": 276,
-    "current_autopilot_day": 47,
+    "published_count": 282,
+    "current_autopilot_day": 48,
     "extensions": [
       {
         "id": "0001",
@@ -5077,9 +5077,9 @@
         "slug": "rag-chunker-table",
         "displayName": "Table - RAG & Vector Context Chunkers",
         "niche": "AI, LLM & Cursor Workspace Engineering",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/rag-chunker-table",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0030",
@@ -5977,9 +5977,9 @@
         "slug": "pine-smc-fib-retracements",
         "displayName": "Fib Retracements - Pine Script v5 Price Action & Smart Money Concepts",
         "niche": "Quant, Pine Script v5 & Algorithmic Trading",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/pine-smc-fib-retracements",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0130",
@@ -10468,9 +10468,9 @@
         "slug": "graphql-builder-directive-auth-role",
         "displayName": "Directive Auth Role - GraphQL SDL Types, Queries & Resolvers",
         "niche": "REST, GraphQL, gRPC & API Client Engineering",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/graphql-builder-directive-auth-role",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0629",
@@ -11368,9 +11368,9 @@
         "slug": "json-to-zod-zod-infer-type",
         "displayName": "Zod Infer Type - JSON to Zod v3 Runtime Validation Schemas",
         "niche": "Data Serialization, Schema Validation & Types",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/json-to-zod-zod-infer-type",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0729",
@@ -12268,9 +12268,9 @@
         "slug": "git-worktree-branch-rename-local-remote",
         "displayName": "Branch Rename Local Remote - Git Worktree, Branch Prune & Stash Wizards",
         "niche": "Advanced Git, Branching & Code Review Workflows",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/git-worktree-branch-rename-local-remote",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0829",
@@ -13168,9 +13168,9 @@
         "slug": "pytest-fixtures-capsys-stdout-assert",
         "displayName": "Capsys Stdout Assert - Pytest Fixtures, Parametrized Tests & Mocks",
         "niche": "Testing, Benchmarking, Performance & DevTools",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/pytest-fixtures-capsys-stdout-assert",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0929",
@@ -13821,7 +13821,7 @@
         "status": "SCHEDULED"
       }
     ],
-    "updated_at": "2026-12-28T03:34:47.233989+00:00"
+    "updated_at": "2026-12-29T15:57:23.795831+00:00"
   },
   "reborn_edge_apis_1000": {
     "total_apis": 1000,
