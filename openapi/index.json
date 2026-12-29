@@ -1,7 +1,7 @@
 {
   "total_master_bundles": 20,
   "total_endpoints": 1000,
-  "updated_at": "2026-12-28T02:49:01.635995+00:00",
+  "updated_at": "2026-12-29T15:58:01.672354+00:00",
   "master_bundles": [
     {
       "worker_idx": 1,
@@ -372,14 +372,14 @@
       "spec_filename": "master_all_active.json",
       "spec_url": "https://firstbabyreborn-ai.github.io/ext-remote-config/openapi/master_all_active.json",
       "logo_url": "https://firstbabyreborn-ai.github.io/ext-remote-config/openapi/rebornedge_hub_logo.png",
-      "endpoints_count": 225,
+      "endpoints_count": 230,
       "pricing": {
         "BASIC": "$0 / mo",
         "PRO": "$7.99 / mo",
         "ULTRA": "$19.90 / mo",
         "MEGA": "$79.00 / mo"
       },
-      "updated_at": "2026-12-27T08:35:50.835949+00:00"
+      "updated_at": "2026-12-28T02:49:01.799771+00:00"
     },
     "iframe-embed-auditor-v2": {
       "id": "0016",
@@ -2530,6 +2530,56 @@
       "rapidapi_url": "https://rapidapi.com/firstbabyreborn-ai/api/asset-style-font-peeper-30",
       "spec_url": "https://firstbabyreborn-ai.github.io/ext-remote-config/openapi/api_0230.json",
       "updated_at": "2026-12-28T02:48:45.626039+00:00"
+    },
+    "asset-style-font-peeper-31": {
+      "id": "0231",
+      "title": "Web Asset & Typography Inspector #31",
+      "slug": "asset-style-font-peeper-31",
+      "category": "Live Web, Scraping & SEO Intelligence",
+      "endpoint_url": "https://reborn-edge-05.cccarlogen.workers.dev/v1/asset-style-font-peeper-31",
+      "rapidapi_url": "https://rapidapi.com/firstbabyreborn-ai/api/asset-style-font-peeper-31",
+      "spec_url": "https://firstbabyreborn-ai.github.io/ext-remote-config/openapi/api_0231.json",
+      "updated_at": "2026-12-29T15:57:39.860794+00:00"
+    },
+    "asset-style-font-peeper-32": {
+      "id": "0232",
+      "title": "Web Asset & Typography Inspector #32",
+      "slug": "asset-style-font-peeper-32",
+      "category": "Live Web, Scraping & SEO Intelligence",
+      "endpoint_url": "https://reborn-edge-05.cccarlogen.workers.dev/v1/asset-style-font-peeper-32",
+      "rapidapi_url": "https://rapidapi.com/firstbabyreborn-ai/api/asset-style-font-peeper-32",
+      "spec_url": "https://firstbabyreborn-ai.github.io/ext-remote-config/openapi/api_0232.json",
+      "updated_at": "2026-12-29T15:57:42.580977+00:00"
+    },
+    "asset-style-font-peeper-33": {
+      "id": "0233",
+      "title": "Web Asset & Typography Inspector #33",
+      "slug": "asset-style-font-peeper-33",
+      "category": "Live Web, Scraping & SEO Intelligence",
+      "endpoint_url": "https://reborn-edge-05.cccarlogen.workers.dev/v1/asset-style-font-peeper-33",
+      "rapidapi_url": "https://rapidapi.com/firstbabyreborn-ai/api/asset-style-font-peeper-33",
+      "spec_url": "https://firstbabyreborn-ai.github.io/ext-remote-config/openapi/api_0233.json",
+      "updated_at": "2026-12-29T15:57:43.420800+00:00"
+    },
+    "asset-style-font-peeper-34": {
+      "id": "0234",
+      "title": "Web Asset & Typography Inspector #34",
+      "slug": "asset-style-font-peeper-34",
+      "category": "Live Web, Scraping & SEO Intelligence",
+      "endpoint_url": "https://reborn-edge-05.cccarlogen.workers.dev/v1/asset-style-font-peeper-34",
+      "rapidapi_url": "https://rapidapi.com/firstbabyreborn-ai/api/asset-style-font-peeper-34",
+      "spec_url": "https://firstbabyreborn-ai.github.io/ext-remote-config/openapi/api_0234.json",
+      "updated_at": "2026-12-29T15:57:46.281972+00:00"
+    },
+    "asset-style-font-peeper-35": {
+      "id": "0235",
+      "title": "Web Asset & Typography Inspector #35",
+      "slug": "asset-style-font-peeper-35",
+      "category": "Live Web, Scraping & SEO Intelligence",
+      "endpoint_url": "https://reborn-edge-05.cccarlogen.workers.dev/v1/asset-style-font-peeper-35",
+      "rapidapi_url": "https://rapidapi.com/firstbabyreborn-ai/api/asset-style-font-peeper-35",
+      "spec_url": "https://firstbabyreborn-ai.github.io/ext-remote-config/openapi/api_0235.json",
+      "updated_at": "2026-12-29T15:57:47.152314+00:00"
     }
   },
   "url-to-markdown": {
@@ -2699,14 +2749,14 @@
     "spec_filename": "master_all_active.json",
     "spec_url": "https://firstbabyreborn-ai.github.io/ext-remote-config/openapi/master_all_active.json",
     "logo_url": "https://firstbabyreborn-ai.github.io/ext-remote-config/openapi/rebornedge_hub_logo.png",
-    "endpoints_count": 230,
+    "endpoints_count": 235,
     "pricing": {
       "BASIC": "$0 / mo",
       "PRO": "$7.99 / mo",
       "ULTRA": "$19.90 / mo",
       "MEGA": "$79.00 / mo"
     },
-    "updated_at": "2026-12-28T02:49:01.799771+00:00"
+    "updated_at": "2026-12-29T15:58:01.754496+00:00"
   },
   "iframe-embed-auditor-v2": {
     "id": "0016",
@@ -4857,5 +4907,55 @@
     "rapidapi_url": "https://rapidapi.com/firstbabyreborn-ai/api/asset-style-font-peeper-30",
     "spec_url": "https://firstbabyreborn-ai.github.io/ext-remote-config/openapi/api_0230.json",
     "updated_at": "2026-12-28T02:48:45.626039+00:00"
+  },
+  "asset-style-font-peeper-31": {
+    "id": "0231",
+    "title": "Web Asset & Typography Inspector #31",
+    "slug": "asset-style-font-peeper-31",
+    "category": "Live Web, Scraping & SEO Intelligence",
+    "endpoint_url": "https://reborn-edge-05.cccarlogen.workers.dev/v1/asset-style-font-peeper-31",
+    "rapidapi_url": "https://rapidapi.com/firstbabyreborn-ai/api/asset-style-font-peeper-31",
+    "spec_url": "https://firstbabyreborn-ai.github.io/ext-remote-config/openapi/api_0231.json",
+    "updated_at": "2026-12-29T15:57:39.860794+00:00"
+  },
+  "asset-style-font-peeper-32": {
+    "id": "0232",
+    "title": "Web Asset & Typography Inspector #32",
+    "slug": "asset-style-font-peeper-32",
+    "category": "Live Web, Scraping & SEO Intelligence",
+    "endpoint_url": "https://reborn-edge-05.cccarlogen.workers.dev/v1/asset-style-font-peeper-32",
+    "rapidapi_url": "https://rapidapi.com/firstbabyreborn-ai/api/asset-style-font-peeper-32",
+    "spec_url": "https://firstbabyreborn-ai.github.io/ext-remote-config/openapi/api_0232.json",
+    "updated_at": "2026-12-29T15:57:42.580977+00:00"
+  },
+  "asset-style-font-peeper-33": {
+    "id": "0233",
+    "title": "Web Asset & Typography Inspector #33",
+    "slug": "asset-style-font-peeper-33",
+    "category": "Live Web, Scraping & SEO Intelligence",
+    "endpoint_url": "https://reborn-edge-05.cccarlogen.workers.dev/v1/asset-style-font-peeper-33",
+    "rapidapi_url": "https://rapidapi.com/firstbabyreborn-ai/api/asset-style-font-peeper-33",
+    "spec_url": "https://firstbabyreborn-ai.github.io/ext-remote-config/openapi/api_0233.json",
+    "updated_at": "2026-12-29T15:57:43.420800+00:00"
+  },
+  "asset-style-font-peeper-34": {
+    "id": "0234",
+    "title": "Web Asset & Typography Inspector #34",
+    "slug": "asset-style-font-peeper-34",
+    "category": "Live Web, Scraping & SEO Intelligence",
+    "endpoint_url": "https://reborn-edge-05.cccarlogen.workers.dev/v1/asset-style-font-peeper-34",
+    "rapidapi_url": "https://rapidapi.com/firstbabyreborn-ai/api/asset-style-font-peeper-34",
+    "spec_url": "https://firstbabyreborn-ai.github.io/ext-remote-config/openapi/api_0234.json",
+    "updated_at": "2026-12-29T15:57:46.281972+00:00"
+  },
+  "asset-style-font-peeper-35": {
+    "id": "0235",
+    "title": "Web Asset & Typography Inspector #35",
+    "slug": "asset-style-font-peeper-35",
+    "category": "Live Web, Scraping & SEO Intelligence",
+    "endpoint_url": "https://reborn-edge-05.cccarlogen.workers.dev/v1/asset-style-font-peeper-35",
+    "rapidapi_url": "https://rapidapi.com/firstbabyreborn-ai/api/asset-style-font-peeper-35",
+    "spec_url": "https://firstbabyreborn-ai.github.io/ext-remote-config/openapi/api_0235.json",
+    "updated_at": "2026-12-29T15:57:47.152314+00:00"
   }
 }
