@@ -4817,8 +4817,8 @@
     "schedule_days": 180,
     "publisher": "firstbabyreborn-ai",
     "registry_url": "https://open-vsx.org/publisher/firstbabyreborn-ai",
-    "published_count": 282,
-    "current_autopilot_day": 48,
+    "published_count": 288,
+    "current_autopilot_day": 49,
     "extensions": [
       {
         "id": "0001",
@@ -6877,9 +6877,9 @@
         "slug": "grid-flex-hero-columns",
         "displayName": "Hero Columns - CSS Grid & Flexbox Blueprint Generators",
         "niche": "Modern Frontend, Tailwind & CSS Systems",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/grid-flex-hero-columns",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0230",
@@ -7777,9 +7777,9 @@
         "slug": "k8s-manifest-network-policy",
         "displayName": "Network Policy - Kubernetes Hardened Manifest Builders",
         "niche": "DevOps, Containers, Kubernetes & CI/CD",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/k8s-manifest-network-policy",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0330",
@@ -8677,9 +8677,9 @@
         "slug": "security-headers-csrf-token-cookie",
         "displayName": "Csrf Token Cookie - HTTP Security Headers & CSP Architects",
         "niche": "Security, Secret Scanning & Auth Engineering",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/security-headers-csrf-token-cookie",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0430",
@@ -9577,9 +9577,9 @@
         "slug": "mongo-pipeline-add-fields-expr",
         "displayName": "Add Fields Expr - MongoDB Aggregation Pipelines & Schemas",
         "niche": "Backend, Database & SQL Optimization",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/mongo-pipeline-add-fields-expr",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0530",
@@ -10477,9 +10477,9 @@
         "slug": "graphql-builder-dataloader-n-plus-1",
         "displayName": "Dataloader N Plus 1 - GraphQL SDL Types, Queries & Resolvers",
         "niche": "REST, GraphQL, gRPC & API Client Engineering",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/graphql-builder-dataloader-n-plus-1",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0630",
@@ -11377,9 +11377,9 @@
         "slug": "json-to-zod-zod-safe-parse-result",
         "displayName": "Zod Safe Parse Result - JSON to Zod v3 Runtime Validation Schemas",
         "niche": "Data Serialization, Schema Validation & Types",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/json-to-zod-zod-safe-parse-result",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0730",
@@ -13821,7 +13821,7 @@
         "status": "SCHEDULED"
       }
     ],
-    "updated_at": "2026-12-29T15:57:23.795831+00:00"
+    "updated_at": "2026-12-30T15:42:29.279852+00:00"
   },
   "reborn_edge_apis_1000": {
     "total_apis": 1000,
