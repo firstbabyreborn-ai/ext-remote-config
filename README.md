@@ -3,7 +3,7 @@
 **1 Master Key unlocks every extension below forever — Zero Subscriptions.**
 
 <!-- LIVE_RELEASES_START -->
-### Live Multi-Store Releases (122 Firefox / 1 Microsoft Edge)
+### Live Multi-Store Releases (123 Firefox / 1 Microsoft Edge)
 
 | ID | Extension | Category | Firefox Store | Microsoft Edge |
 | :--- | :--- | :--- | :--- | :--- |
@@ -18,6 +18,7 @@
 | `009` | **BMP to PNG Lossless Converter** | `Photos` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/bmp-to-png-converter/) | Awaiting Shell |
 | `010` | **WebP to JPG Quick Converter** | `Photos` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/webp-to-jpg-converter/) | Awaiting Shell |
 | `011` | **Social Media Image Scaler** | `Photos` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/social-media-image-scaler/) | Awaiting Shell |
+| `012` | **Avatar & Profile Pic Resizer** | `Photos` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/avatar-profile-cropper/) | Awaiting Shell |
 | `021` | **Video Speed Controller Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/video-speed-controller-pro-021/) | Awaiting Shell |
 | `022` | **600% Volume Booster Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/volume-booster-600-022/) | Awaiting Shell |
 | `023` | **Video Frame Grabber HD** | `Photos` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/video-screenshot-frame-grabber/) | Awaiting Shell |

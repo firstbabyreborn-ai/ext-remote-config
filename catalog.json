@@ -1,8 +1,8 @@
 {
   "schema_version": "2.1.0",
-  "updated_at": "2026-12-30T15:38:23.182730+00:00",
+  "updated_at": "2026-12-31T14:35:04.462748+00:00",
   "total_extensions": 300,
-  "live_firefox_count": 122,
+  "live_firefox_count": 123,
   "live_edge_count": 1,
   "catalog_hub_url": "https://github.com/firstbabyreborn-ai/ext-remote-config#pro-suite-catalog",
   "extensions": [
@@ -193,10 +193,10 @@
       "short_description": "Instant 1:1 square profile picture resizer and circle-friendly scaler for Discord, Slack, and LinkedIn.",
       "gecko_id": "avatar-profile-cropper@amritraj-prosuite.dev",
       "edge_product_id": "",
-      "firefox_url": "",
+      "firefox_url": "https://addons.mozilla.org/en-US/firefox/addon/avatar-profile-cropper/",
       "edge_url": "",
       "edge_status": "unregistered",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "013",
