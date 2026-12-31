@@ -4817,8 +4817,8 @@
     "schedule_days": 180,
     "publisher": "firstbabyreborn-ai",
     "registry_url": "https://open-vsx.org/publisher/firstbabyreborn-ai",
-    "published_count": 288,
-    "current_autopilot_day": 49,
+    "published_count": 294,
+    "current_autopilot_day": 50,
     "extensions": [
       {
         "id": "0001",
@@ -5086,9 +5086,9 @@
         "slug": "rag-chunker-doc",
         "displayName": "Doc - RAG & Vector Context Chunkers",
         "niche": "AI, LLM & Cursor Workspace Engineering",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/rag-chunker-doc",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0031",
@@ -5986,9 +5986,9 @@
         "slug": "pine-smc-supply-demand",
         "displayName": "Supply Demand - Pine Script v5 Price Action & Smart Money Concepts",
         "niche": "Quant, Pine Script v5 & Algorithmic Trading",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/pine-smc-supply-demand",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0131",
@@ -6886,9 +6886,9 @@
         "slug": "grid-flex-media-grid",
         "displayName": "Media Grid - CSS Grid & Flexbox Blueprint Generators",
         "niche": "Modern Frontend, Tailwind & CSS Systems",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/grid-flex-media-grid",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0231",
@@ -7786,9 +7786,9 @@
         "slug": "k8s-manifest-cronjob-worker",
         "displayName": "Cronjob Worker - Kubernetes Hardened Manifest Builders",
         "niche": "DevOps, Containers, Kubernetes & CI/CD",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/k8s-manifest-cronjob-worker",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0331",
@@ -12277,9 +12277,9 @@
         "slug": "git-worktree-delete-remote-branch-tag",
         "displayName": "Delete Remote Branch Tag - Git Worktree, Branch Prune & Stash Wizards",
         "niche": "Advanced Git, Branching & Code Review Workflows",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/git-worktree-delete-remote-branch-tag",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0830",
@@ -13177,9 +13177,9 @@
         "slug": "pytest-fixtures-custom-marker-skip",
         "displayName": "Custom Marker Skip - Pytest Fixtures, Parametrized Tests & Mocks",
         "niche": "Testing, Benchmarking, Performance & DevTools",
-        "is_published": false,
+        "is_published": true,
         "openvsx_url": "https://open-vsx.org/extension/firstbabyreborn-ai/pytest-fixtures-custom-marker-skip",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0930",
@@ -13821,7 +13821,7 @@
         "status": "SCHEDULED"
       }
     ],
-    "updated_at": "2026-12-30T15:42:29.279852+00:00"
+    "updated_at": "2026-12-31T14:37:33.519511+00:00"
   },
   "reborn_edge_apis_1000": {
     "total_apis": 1000,
