@@ -13826,10 +13826,10 @@
   "reborn_edge_apis_1000": {
     "total_apis": 1000,
     "schedule_days": 200,
-    "published_count": 240,
-    "current_autopilot_day": 49,
+    "published_count": 245,
+    "current_autopilot_day": 50,
     "base_domain": "cccarlogen.workers.dev",
-    "updated_at": "2026-12-30T15:43:08.278013+00:00",
+    "updated_at": "2026-12-31T14:37:47.670423+00:00",
     "apis": [
       {
         "id": "0001",
@@ -15996,45 +15996,45 @@
         "slug": "asset-style-font-peeper-41",
         "title": "Web Asset & Typography Inspector #41",
         "category": "Live Web, Scraping & SEO Intelligence",
-        "is_published": false,
+        "is_published": true,
         "endpoint_url": "https://reborn-edge-05.cccarlogen.workers.dev/v1/asset-style-font-peeper-41",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0242",
         "slug": "asset-style-font-peeper-42",
         "title": "Web Asset & Typography Inspector #42",
         "category": "Live Web, Scraping & SEO Intelligence",
-        "is_published": false,
+        "is_published": true,
         "endpoint_url": "https://reborn-edge-05.cccarlogen.workers.dev/v1/asset-style-font-peeper-42",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0243",
         "slug": "asset-style-font-peeper-43",
         "title": "Web Asset & Typography Inspector #43",
         "category": "Live Web, Scraping & SEO Intelligence",
-        "is_published": false,
+        "is_published": true,
         "endpoint_url": "https://reborn-edge-05.cccarlogen.workers.dev/v1/asset-style-font-peeper-43",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0244",
         "slug": "asset-style-font-peeper-44",
         "title": "Web Asset & Typography Inspector #44",
         "category": "Live Web, Scraping & SEO Intelligence",
-        "is_published": false,
+        "is_published": true,
         "endpoint_url": "https://reborn-edge-05.cccarlogen.workers.dev/v1/asset-style-font-peeper-44",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0245",
         "slug": "asset-style-font-peeper-45",
         "title": "Web Asset & Typography Inspector #45",
         "category": "Live Web, Scraping & SEO Intelligence",
-        "is_published": false,
+        "is_published": true,
         "endpoint_url": "https://reborn-edge-05.cccarlogen.workers.dev/v1/asset-style-font-peeper-45",
-        "status": "SCHEDULED"
+        "status": "PUBLIC_LIVE"
       },
       {
         "id": "0246",
