@@ -1,8 +1,8 @@
 {
   "schema_version": "2.1.0",
-  "updated_at": "2026-12-31T15:30:22.521036+00:00",
+  "updated_at": "2027-01-01T05:20:38.351127+00:00",
   "total_extensions": 300,
-  "live_firefox_count": 123,
+  "live_firefox_count": 126,
   "live_edge_count": 1,
   "catalog_hub_url": "https://github.com/firstbabyreborn-ai/ext-remote-config#pro-suite-catalog",
   "extensions": [
@@ -209,10 +209,10 @@
       "short_description": "Compress bulky desktop screenshots and strip device metadata before uploading to Slack, Jira, or email.",
       "gecko_id": "screenshot-cleaner-compressor@amritraj-prosuite.dev",
       "edge_product_id": "",
-      "firefox_url": "",
+      "firefox_url": "https://addons.mozilla.org/en-US/firefox/addon/screenshot-cleaner-compressor/",
       "edge_url": "",
       "edge_status": "unregistered",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "014",
@@ -225,10 +225,10 @@
       "short_description": "Format and optimize clean white-background product catalog images for Shopify, Amazon, and eBay stores.",
       "gecko_id": "ecommerce-product-image-scaler@amritraj-prosuite.dev",
       "edge_product_id": "",
-      "firefox_url": "",
+      "firefox_url": "https://addons.mozilla.org/en-US/firefox/addon/ecommerce-product-image-scaler/",
       "edge_url": "",
       "edge_status": "unregistered",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "015",
@@ -497,10 +497,10 @@
       "short_description": "Skim through surveillance footage, recorded webinars, and timelapses at up to 16x playback speed.",
       "gecko_id": "ultra-fast-video-speeder@amritraj-prosuite.dev",
       "edge_product_id": "",
-      "firefox_url": "",
+      "firefox_url": "https://addons.mozilla.org/en-US/firefox/addon/ultra-fast-video-speeder/",
       "edge_url": "",
       "edge_status": "unregistered",
-      "status": "scheduled"
+      "status": "live"
     },
     {
       "id": "032",

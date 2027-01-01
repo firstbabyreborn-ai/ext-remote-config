@@ -3,7 +3,7 @@
 **1 Master Key unlocks every extension below forever — Zero Subscriptions.**
 
 <!-- LIVE_RELEASES_START -->
-### Live Multi-Store Releases (123 Firefox / 1 Microsoft Edge)
+### Live Multi-Store Releases (126 Firefox / 1 Microsoft Edge)
 
 | ID | Extension | Category | Firefox Store | Microsoft Edge |
 | :--- | :--- | :--- | :--- | :--- |
@@ -19,6 +19,8 @@
 | `010` | **WebP to JPG Quick Converter** | `Photos` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/webp-to-jpg-converter/) | Awaiting Shell |
 | `011` | **Social Media Image Scaler** | `Photos` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/social-media-image-scaler/) | Awaiting Shell |
 | `012` | **Avatar & Profile Pic Resizer** | `Photos` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/avatar-profile-cropper/) | Awaiting Shell |
+| `013` | **Screenshot Cleaner & Shaper** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/screenshot-cleaner-compressor/) | Awaiting Shell |
+| `014` | **E-Commerce Product Scaler** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/ecommerce-product-image-scaler/) | Awaiting Shell |
 | `021` | **Video Speed Controller Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/video-speed-controller-pro-021/) | Awaiting Shell |
 | `022` | **600% Volume Booster Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/volume-booster-600-022/) | Awaiting Shell |
 | `023` | **Video Frame Grabber HD** | `Photos` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/video-screenshot-frame-grabber/) | Awaiting Shell |
@@ -29,6 +31,7 @@
 | `028` | **Night Audio Sound Leveler** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/night-mode-audio-leveler/) | Awaiting Shell |
 | `029` | **Slow Motion Video Player** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/slow-motion-video-player/) | Awaiting Shell |
 | `030` | **Voice Clarity & Treble Booster** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/treble-voice-clarity-booster/) | Awaiting Shell |
+| `031` | **Ultra Fast Video Speeder 16x** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/ultra-fast-video-speeder/) | Awaiting Shell |
 | `041` | **HTML Table to CSV & Excel Exporter** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/html-table-to-csv-exporter/) | Awaiting Shell |
 | `042` | **Email & Lead Harvester Pro** | `Productivity` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/email-lead-harvester-pro/) | Awaiting Shell |
 | `043` | **Bulk Image URL Harvester** | `Developer Tools` | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/bulk-image-url-harvester/) | Awaiting Shell |
